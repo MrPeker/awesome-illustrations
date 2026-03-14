@@ -1,0 +1,60 @@
+name: Stubborn Generator
+url: https://stubborn.fun
+slug: stubborn-generator
+pitch: Free browser-based character illustration generator with mix-and-match body parts and accessories.
+summary: >
+  Stubborn Generator is an interactive web tool that lets you create character illustrations by
+  combining different body parts, poses, hairstyles, and backgrounds. Built by the same team
+  behind Stubborn Illustrations, the generator produces consistent-looking characters in a bold,
+  modern style. You can customize colors and export the result as SVG or PNG. The tool is free
+  to use, though the related premium illustration pack (Stubborn Illustrations) offers pre-built
+  scenes using the same character system.
+status: active
+
+priceModel: free
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: generator-builder
+formats:
+  - svg
+  - png
+customization: modular-composition
+styleTags:
+  - playful
+  - character-driven
+  - geometric
+useCases:
+  - hero
+  - onboarding
+  - landing-page
+  - presentation
+  - startup
+workflows:
+  - web-app
+  - landing-page
+  - presentation
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: false
+
+bestFor: Founders and solo designers who need unique character illustrations quickly without opening a design tool.
+watchOut: Limited to single-character compositions. The style is distinctive and may not blend with all brand aesthetics.
+verdict: A fun, fast way to generate unique character illustrations for free. Pairs well with the premium Stubborn Illustrations pack.
+
+previewImage: /previews/stubborn-generator.svg
+previewAlt: Browser-based character generator showing a customizable illustrated person
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - humaaans
+  - blush
+  - stubborn-illustrations
+dateAdded: 2020-05-12

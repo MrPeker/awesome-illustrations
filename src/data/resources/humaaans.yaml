@@ -1,0 +1,65 @@
+name: Humaaans
+url: https://www.humaaans.com
+slug: humaaans
+pitch: Mix-and-match modular illustration library of people with customizable hairstyles, clothing, and poses.
+summary: >
+  Humaaans by Pablo Stanley is a modular design library that lets you mix and match components to
+  create illustrations of people. You can swap hairstyles, upper bodies, lower bodies, and
+  accessories to build unique characters and scenes. The library ships as a Figma and Sketch file,
+  making it easy to customize directly in your design tool. All illustrations are free for
+  commercial use under a CC0-like license. It is one of the most popular illustration libraries
+  in the design community.
+status: active
+
+priceModel: free
+license: CC0
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+  - png
+  - figma
+  - ai-sketch-source
+customization: modular-composition
+styleTags:
+  - minimal
+  - character-driven
+  - corporate
+useCases:
+  - hero
+  - onboarding
+  - landing-page
+  - presentation
+  - marketing
+  - saas
+workflows:
+  - web-app
+  - landing-page
+  - presentation
+  - figma-ready
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: true
+sourceFilesAvailable: true
+
+bestFor: Designers who want full control over character composition in Figma or Sketch without drawing from scratch.
+watchOut: The minimal flat style is recognizable and widely used, so your product may look similar to many other sites.
+verdict: A gold-standard free modular illustration library. The mix-and-match system is genuinely useful and the CC0 license is unbeatable.
+
+previewImage: /previews/humaaans.svg
+previewAlt: Modular mix-and-match illustration of diverse people in various poses
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - blush
+  - undraw
+  - black-illustrations
+  - storyset
+dateAdded: 2020-05-12

@@ -1,0 +1,64 @@
+name: Juicy Illustrations
+url: https://craftwork.design/juicy-illustrations
+slug: juicy-illustrations
+pitch: 80 customizable, vibrant illustrations by Craftwork with bold colors and energetic compositions.
+summary: >
+  Juicy Illustrations by Craftwork Design is a set of 80 vibrant, colorful illustrations with
+  bold compositions and energetic character poses. The style is more dynamic and expressive than
+  its sibling pack Handsome Illustrations, making it suitable for consumer-facing products,
+  startups, and marketing campaigns. All assets include editable source files in Figma, Sketch,
+  and AI formats for full customization. The pack covers common product scenarios including
+  onboarding, features, team, and lifestyle.
+status: active
+
+priceModel: paid
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+  - png
+  - figma
+  - ai-sketch-source
+customization: editable-vector
+styleTags:
+  - playful
+  - character-driven
+  - high-contrast
+useCases:
+  - hero
+  - onboarding
+  - landing-page
+  - startup
+  - marketing
+  - presentation
+workflows:
+  - web-app
+  - landing-page
+  - presentation
+  - figma-ready
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: true
+sourceFilesAvailable: true
+
+bestFor: Consumer apps and startups that want bold, energetic illustrations that pop off the page.
+watchOut: The vibrant style may be too loud for conservative brands. Paid only, no free samples available.
+verdict: A strong Craftwork pack with more personality than most illustration sets. The bold colors and dynamic poses create genuine visual impact.
+
+previewImage: /previews/juicy-illustrations.svg
+previewAlt: Vibrant and colorful character illustrations with bold compositions
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - handsome-illustrations
+  - get-illustrations-bundle
+  - storytale
+dateAdded: 2020-05-12

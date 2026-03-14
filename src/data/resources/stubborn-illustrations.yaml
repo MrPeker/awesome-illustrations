@@ -1,0 +1,61 @@
+name: Stubborn Illustrations
+url: https://stubborn.rocks
+slug: stubborn-illustrations
+pitch: 30 narrative illustrations telling little exciting stories from the startup world.
+summary: >
+  Stubborn Illustrations is a paid pack of 30 illustrations depicting scenes from startup life,
+  including pitching, fundraising, product launches, team building, and growth milestones. The
+  illustrations use the same bold character style as the free Stubborn Generator tool, creating
+  a consistent visual language. Each illustration tells a story rather than representing an
+  abstract concept, making them more engaging for startup-focused content. Source files are
+  included for customization of colors and elements.
+status: active
+
+priceModel: paid
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+  - png
+  - ai-sketch-source
+customization: editable-vector
+styleTags:
+  - playful
+  - character-driven
+  - geometric
+useCases:
+  - hero
+  - landing-page
+  - startup
+  - presentation
+  - marketing
+workflows:
+  - web-app
+  - landing-page
+  - presentation
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: true
+
+bestFor: Startups and venture-backed companies that want illustrations reflecting the startup journey and culture.
+watchOut: Only 30 illustrations, narrowly focused on startup themes. Paid only with no free tier.
+verdict: A charming, narrative-driven pack that pairs perfectly with the free Stubborn Generator. Ideal for startup landing pages and pitch decks.
+
+previewImage: /previews/stubborn-illustrations.svg
+previewAlt: Illustrations depicting startup scenes like pitching and product launches
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - struct-illustrations
+  - stubborn-generator
+  - get-illustrations-bundle
+dateAdded: 2020-05-12

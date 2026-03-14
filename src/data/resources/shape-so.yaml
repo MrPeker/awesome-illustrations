@@ -1,0 +1,65 @@
+name: Shape.so
+url: https://shape.so
+slug: shape-so
+pitch: 4,300+ icons and illustrations exportable to SVG, React components, and Lottie animations.
+summary: >
+  Shape.so is a large library of 4,300+ icons and illustrations that can be exported in multiple
+  developer-friendly formats including SVG, React JSX components, and Lottie JSON animations.
+  The collection covers a wide range of categories and features a consistent geometric style.
+  You can customize colors directly on the platform before exporting. The free tier provides
+  access to a subset of the library, while the premium plan unlocks all assets and export
+  formats. The React and Lottie export options make it particularly appealing for frontend
+  developers.
+status: active
+
+priceModel: freemium
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: icon-illustration-hybrid
+formats:
+  - svg
+  - png
+  - lottie-json
+customization: color-swap
+styleTags:
+  - geometric
+  - minimal
+  - corporate
+useCases:
+  - hero
+  - onboarding
+  - empty-state
+  - dashboard
+  - landing-page
+  - saas
+  - ai-devtools
+workflows:
+  - web-app
+  - landing-page
+  - dashboard
+  - developer-ready
+
+animationSupport: true
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: false
+
+bestFor: Frontend developers who want icons and illustrations that export directly to React components or Lottie animations.
+watchOut: Free tier is limited. The geometric style leans more toward icons than full-scene illustrations.
+verdict: A uniquely developer-focused resource. The React and Lottie export paths are a genuine differentiator over traditional illustration libraries.
+
+previewImage: /previews/shape-so.svg
+previewAlt: A grid of geometric icons and illustrations with color customization options
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - lottiefiles
+  - iconz
+  - undraw
+dateAdded: 2020-05-12

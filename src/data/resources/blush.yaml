@@ -1,0 +1,67 @@
+name: Blush
+url: https://blush.design
+slug: blush
+pitch: Create, mix, and customize illustrations from collections by artists worldwide, with a Figma plugin.
+summary: >
+  Blush is an illustration platform that aggregates collections from independent artists around
+  the world and provides a unified customization interface. You can mix and match elements like
+  characters, backgrounds, and objects, then adjust colors and composition. Blush offers a Figma
+  plugin for in-tool customization and exports in PNG and SVG. The free tier gives access to
+  selected collections with limited resolution, while premium unlocks high-res exports and the
+  full catalog. Founded by Pablo Stanley (creator of Humaaans).
+status: active
+
+priceModel: freemium
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: generator-builder
+formats:
+  - svg
+  - png
+  - figma
+customization: modular-composition
+styleTags:
+  - playful
+  - character-driven
+  - minimal
+  - hand-drawn
+useCases:
+  - hero
+  - onboarding
+  - empty-state
+  - landing-page
+  - presentation
+  - marketing
+  - social-content
+workflows:
+  - web-app
+  - landing-page
+  - presentation
+  - social-content
+  - figma-ready
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: true
+sourceFilesAvailable: false
+
+bestFor: Designers who want variety across multiple artist styles with an easy Figma-integrated customization workflow.
+watchOut: Free tier limits export resolution. The breadth of styles means visual consistency may suffer if you mix collections.
+verdict: The best illustration marketplace for customizable content. The Figma plugin and artist variety make it a powerhouse for design teams.
+
+previewImage: /previews/blush.svg
+previewAlt: Customizable illustration showing mix-and-match character components
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - humaaans
+  - storyset
+  - ouch-by-icons8
+  - stubborn-generator
+dateAdded: 2020-05-12

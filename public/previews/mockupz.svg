@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#581c87"/>
+      <stop offset="100%" stop-color="#7e22ce"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="140" cy="100" r="42" fill="#9333ea" opacity="0.28"/>
+  <circle cx="670" cy="400" r="50" fill="#a855f7" opacity="0.2"/>
+  <rect x="590" y="70" width="76" height="76" rx="15" fill="#c084fc" opacity="0.1" transform="rotate(18 628 108)"/>
+  <rect x="85" y="360" width="64" height="64" rx="13" fill="#9333ea" opacity="0.18" transform="rotate(-14 117 392)"/>
+  <circle cx="450" cy="440" r="20" fill="#d8b4fe" opacity="0.08"/>
+  <circle cx="260" cy="85" r="13" fill="#a855f7" opacity="0.16"/>
+  <text x="400" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" fill="#f3e8ff" letter-spacing="0.5">Mockupz</text>
+  <rect x="335" y="260" width="130" height="3" rx="1.5" fill="#a855f7" opacity="0.5"/>
+  <text x="400" y="295" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#c084fc" opacity="0.7">3D illustration resource</text>
+</svg>

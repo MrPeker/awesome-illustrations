@@ -1,0 +1,42 @@
+---
+import { getCollection } from 'astro:content';
+import Card from '@/components/ui/Card.astro';
+
+const allResources = await getCollection('resources');
+const featured = allResources
+  .filter((r) => r.data.status === 'active')
+  .sort((a, b) => {
+    const order: Record<string, number> = { free: 0, 'open-source': 1, freemium: 2, paid: 3 };
+    return (order[a.data.priceModel] ?? 3) - (order[b.data.priceModel] ?? 3);
+  })
+  .slice(0, 6);
+---
+
+<section class="container-page py-12 md:py-16">
+  <div class="flex items-center justify-between mb-6">
+    <h2 class="text-lg font-semibold text-surface-900 dark:text-surface-50">Featured resources</h2>
+    <a href="/browse" class="text-sm font-medium text-brand-600 dark:text-brand-400 hover:underline">
+      View all &rarr;
+    </a>
+  </div>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+    {featured.map((resource) => (
+      <Card
+        name={resource.data.name}
+        slug={resource.data.slug}
+        pitch={resource.data.pitch}
+        priceModel={resource.data.priceModel}
+        formats={resource.data.formats}
+        styleTags={resource.data.styleTags}
+        bestFor={resource.data.bestFor}
+        previewImage={resource.data.previewImage}
+        previewAlt={resource.data.previewAlt}
+        animationSupport={resource.data.animationSupport}
+        threeDSupport={resource.data.threeDSupport}
+        figmaSupport={resource.data.figmaSupport}
+        commercialUse={resource.data.commercialUse}
+      />
+    ))}
+  </div>
+</section>

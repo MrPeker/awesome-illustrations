@@ -1,0 +1,61 @@
+name: Designs.ai Graphicmaker
+url: https://designs.ai/graphicmaker
+slug: designs-ai-graphicmaker
+pitch: Browse and customize SVG illustrations with instant color changes to match your brand identity.
+summary: >
+  Designs.ai Graphicmaker is part of the Designs.ai suite and offers a searchable library of SVG
+  illustrations that you can customize with color adjustments directly in the browser. The tool
+  is designed for quick asset creation, letting you find an illustration, tweak its palette, and
+  download it in seconds. Categories span business, technology, people, and abstract concepts.
+  The free tier provides access to a substantial portion of the library, though some assets and
+  features require a Designs.ai subscription.
+status: active
+
+priceModel: free
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+  - png
+customization: color-swap
+styleTags:
+  - minimal
+  - corporate
+  - geometric
+useCases:
+  - hero
+  - landing-page
+  - presentation
+  - marketing
+  - social-content
+workflows:
+  - web-app
+  - landing-page
+  - presentation
+  - social-content
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: false
+
+bestFor: Marketers and content creators who need quick, brandable illustrations without leaving the browser.
+watchOut: Part of a larger AI platform; the free tier may have limitations. Some illustrations feel generic compared to curated libraries.
+verdict: A convenient free option for quick illustration needs, especially if you already use other Designs.ai tools.
+
+previewImage: /previews/designs-ai-graphicmaker.svg
+previewAlt: SVG illustrations with a color customization interface
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - undraw
+  - manypixels-gallery
+  - storyset
+dateAdded: 2020-05-12

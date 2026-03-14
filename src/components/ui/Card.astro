@@ -1,0 +1,71 @@
+---
+import PriceBadge from './PriceBadge.astro';
+import FormatBadge from './FormatBadge.astro';
+import Badge from './Badge.astro';
+
+interface Props {
+  name: string;
+  slug: string;
+  pitch: string;
+  priceModel: string;
+  formats: string[];
+  styleTags: string[];
+  bestFor: string;
+  previewImage: string;
+  previewAlt: string;
+  animationSupport?: boolean;
+  threeDSupport?: boolean;
+  figmaSupport?: boolean;
+  commercialUse?: boolean;
+}
+
+const {
+  name, slug, pitch, priceModel, formats, styleTags, bestFor,
+  previewImage, previewAlt, animationSupport, threeDSupport,
+  figmaSupport, commercialUse,
+} = Astro.props;
+---
+
+<a href={`/resource/${slug}`} class="group block rounded-xl border border-surface-200 dark:border-surface-800 bg-surface-0 dark:bg-surface-900 shadow-card hover:shadow-card-hover transition-all duration-200 overflow-hidden">
+  <div class="aspect-[16/10] bg-surface-100 dark:bg-surface-800 overflow-hidden">
+    <img
+      src={previewImage}
+      alt={previewAlt}
+      class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
+      loading="lazy"
+    />
+  </div>
+
+  <div class="p-4">
+    <div class="flex items-start justify-between gap-2 mb-2">
+      <h3 class="font-semibold text-surface-900 dark:text-surface-50 group-hover:text-brand-600 dark:group-hover:text-brand-400 transition-colors leading-tight">
+        {name}
+      </h3>
+      <PriceBadge priceModel={priceModel} />
+    </div>
+
+    <p class="text-sm text-surface-500 dark:text-surface-400 leading-relaxed mb-3 line-clamp-2">
+      {pitch}
+    </p>
+
+    <div class="flex flex-wrap gap-1 mb-3">
+      {formats.slice(0, 4).map((f) => (
+        <FormatBadge format={f} />
+      ))}
+      {formats.length > 4 && (
+        <span class="text-xs text-surface-400 dark:text-surface-500 self-center">+{formats.length - 4}</span>
+      )}
+    </div>
+
+    <div class="flex flex-wrap gap-1">
+      {animationSupport && <Badge variant="brand" size="sm">Animated</Badge>}
+      {threeDSupport && <Badge variant="brand" size="sm">3D</Badge>}
+      {figmaSupport && <Badge variant="brand" size="sm">Figma</Badge>}
+      {commercialUse && <Badge variant="success" size="sm">Commercial OK</Badge>}
+    </div>
+
+    <p class="mt-3 text-xs text-surface-400 dark:text-surface-500 line-clamp-1">
+      {bestFor}
+    </p>
+  </div>
+</a>

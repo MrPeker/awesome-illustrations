@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#065f46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="700" cy="100" r="44" fill="#10b981" opacity="0.28"/>
+  <circle cx="100" cy="410" r="36" fill="#34d399" opacity="0.22"/>
+  <rect x="580" y="370" width="70" height="70" rx="14" fill="#6ee7b7" opacity="0.1" transform="rotate(15 615 405)"/>
+  <rect x="110" y="80" width="62" height="62" rx="12" fill="#10b981" opacity="0.18" transform="rotate(-20 141 111)"/>
+  <circle cx="420" cy="435" r="22" fill="#a7f3d0" opacity="0.08"/>
+  <circle cx="300" cy="75" r="14" fill="#34d399" opacity="0.14"/>
+  <text x="400" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" fill="#d1fae5" letter-spacing="0.5">Handz</text>
+  <rect x="345" y="260" width="110" height="3" rx="1.5" fill="#34d399" opacity="0.5"/>
+  <text x="400" y="295" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#6ee7b7" opacity="0.7">3D illustration resource</text>
+</svg>

@@ -1,0 +1,27 @@
+---
+interface Props {
+  format: string;
+}
+
+const { format } = Astro.props;
+
+const labels: Record<string, string> = {
+  'svg': 'SVG',
+  'png': 'PNG',
+  'gif': 'GIF',
+  'jpg': 'JPG',
+  'lottie-json': 'Lottie',
+  'dotlottie': 'dotLottie',
+  'rive': 'Rive',
+  'mp4': 'MP4',
+  'mov': 'MOV',
+  'figma': 'Figma',
+  'ai-sketch-source': 'AI/Sketch',
+  'blender-3d-source': 'Blender',
+  'spline': 'Spline',
+};
+---
+
+<span class="inline-flex items-center rounded-md px-2 py-0.5 text-xs font-medium bg-surface-100 text-surface-600 dark:bg-surface-800 dark:text-surface-400 whitespace-nowrap">
+  {labels[format] ?? format.toUpperCase()}
+</span>

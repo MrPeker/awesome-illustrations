@@ -1,0 +1,70 @@
+name: Get Illustrations Bundle
+url: https://getillustrations.com
+slug: get-illustrations-bundle
+pitch: Mega-bundle of 34+ vector illustration packs with 2,800+ items spanning dozens of themes and styles.
+summary: >
+  Get Illustrations offers a massive bundle of 34+ curated vector illustration packs totaling
+  over 2,800 individual illustrations. The bundle spans multiple visual styles and themes
+  including business, technology, healthcare, education, finance, and lifestyle. Each pack
+  maintains internal style consistency. Assets are available in SVG, PNG, AI, and Figma formats.
+  The bundle pricing model means you get access to all current and often future packs for a
+  one-time purchase, making it cost-effective for teams that need variety across many projects.
+status: active
+
+priceModel: paid
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+  - png
+  - ai-sketch-source
+  - figma
+customization: editable-vector
+styleTags:
+  - minimal
+  - corporate
+  - playful
+  - character-driven
+  - geometric
+useCases:
+  - hero
+  - onboarding
+  - empty-state
+  - landing-page
+  - marketing
+  - saas
+  - finance
+  - education
+  - health
+  - startup
+workflows:
+  - web-app
+  - landing-page
+  - presentation
+  - figma-ready
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: true
+sourceFilesAvailable: true
+
+bestFor: Agencies and teams that work across multiple projects and need a deep, varied illustration library for a one-time cost.
+watchOut: Large bundle means you may not use most of it. Quality varies across packs. Upfront cost is significant.
+verdict: The best value-for-money option if you need illustration variety at scale. The bundle model beats buying individual packs.
+
+previewImage: /previews/get-illustrations-bundle.svg
+previewAlt: A collage of diverse illustration styles from multiple themed packs
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - storytale
+  - handsome-illustrations
+  - juicy-illustrations
+dateAdded: 2020-05-12

@@ -1,0 +1,92 @@
+---
+import PageLayout from '@/layouts/PageLayout.astro';
+---
+
+<PageLayout
+  title="About & Methodology"
+  description="How we curate, verify, and maintain the Awesome Illustrations directory."
+>
+  <section class="container-page py-10 md:py-14 max-w-3xl">
+    <h1 class="text-3xl md:text-4xl font-bold text-surface-900 dark:text-surface-50 tracking-tight mb-4">
+      About & Methodology
+    </h1>
+    <p class="text-lg text-surface-500 dark:text-surface-400 leading-relaxed mb-10">
+      We do not host illustration files. We help you discover, compare, and choose the right sources faster.
+    </p>
+
+    <div class="prose prose-surface dark:prose-invert max-w-none space-y-8">
+      <div>
+        <h2 class="text-xl font-semibold text-surface-900 dark:text-surface-50 mb-3">Project story</h2>
+        <p class="text-surface-600 dark:text-surface-400 leading-relaxed">
+          Awesome Illustrations started as a curated awesome-list on GitHub — a simple README linking to illustration resources. As the design tool and asset landscape grew, a flat list became harder to navigate. This rebuild transforms the project into a structured discovery platform where every resource has verified metadata, editorial context, and clear comparison dimensions.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="text-xl font-semibold text-surface-900 dark:text-surface-50 mb-3">How resources are reviewed</h2>
+        <ul class="space-y-2 text-surface-600 dark:text-surface-400">
+          <li>Every resource is manually visited and evaluated before inclusion</li>
+          <li>Pricing, licensing, and format information is verified against the source</li>
+          <li>Editorial notes (best for, watch out, verdict) are written to help real decision-making</li>
+          <li>Resources that become inactive or misleading are marked and eventually removed</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="text-xl font-semibold text-surface-900 dark:text-surface-50 mb-3">Curation criteria</h2>
+        <ul class="space-y-2 text-surface-600 dark:text-surface-400">
+          <li><strong>Quality:</strong> Illustrations should meet a professional standard suitable for real products</li>
+          <li><strong>Usefulness:</strong> The resource should solve a real design or development need</li>
+          <li><strong>Clarity:</strong> Licensing and pricing must be clearly stated on the source website</li>
+          <li><strong>Distinctiveness:</strong> Resources should be meaningfully different from existing entries</li>
+          <li><strong>Maintenance:</strong> Active projects are preferred over abandoned ones</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="text-xl font-semibold text-surface-900 dark:text-surface-50 mb-3">Verification signals</h2>
+        <p class="text-surface-600 dark:text-surface-400 leading-relaxed mb-3">
+          Each resource entry includes trust indicators:
+        </p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="flex items-start gap-2 p-3 rounded-lg bg-surface-50 dark:bg-surface-800/50 border border-surface-100 dark:border-surface-800">
+            <span class="text-emerald-500 mt-0.5 shrink-0">&#10003;</span>
+            <div>
+              <p class="text-sm font-medium text-surface-800 dark:text-surface-200">Link healthy</p>
+              <p class="text-xs text-surface-500">The resource URL loads successfully</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-2 p-3 rounded-lg bg-surface-50 dark:bg-surface-800/50 border border-surface-100 dark:border-surface-800">
+            <span class="text-emerald-500 mt-0.5 shrink-0">&#10003;</span>
+            <div>
+              <p class="text-sm font-medium text-surface-800 dark:text-surface-200">Pricing verified</p>
+              <p class="text-xs text-surface-500">Price model matches the source</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-2 p-3 rounded-lg bg-surface-50 dark:bg-surface-800/50 border border-surface-100 dark:border-surface-800">
+            <span class="text-emerald-500 mt-0.5 shrink-0">&#10003;</span>
+            <div>
+              <p class="text-sm font-medium text-surface-800 dark:text-surface-200">License verified</p>
+              <p class="text-xs text-surface-500">License type confirmed on source</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-2 p-3 rounded-lg bg-surface-50 dark:bg-surface-800/50 border border-surface-100 dark:border-surface-800">
+            <span class="text-emerald-500 mt-0.5 shrink-0">&#10003;</span>
+            <div>
+              <p class="text-sm font-medium text-surface-800 dark:text-surface-200">Last verified date</p>
+              <p class="text-xs text-surface-500">When the entry was last checked</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="text-xl font-semibold text-surface-900 dark:text-surface-50 mb-3">Open source</h2>
+        <p class="text-surface-600 dark:text-surface-400 leading-relaxed">
+          This project is open source under the MIT license. The directory content is contributed by the community and maintained by the project team. Contributions are welcome via
+          <a href="https://github.com/MrPeker/awesome-illustrations" target="_blank" rel="noopener noreferrer" class="text-brand-600 dark:text-brand-400 hover:underline">GitHub</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+</PageLayout>

@@ -1,0 +1,64 @@
+name: Dropshipping Illustrations
+url: https://outlane.co/graphics/dropshipping-illustrations
+slug: dropshipping-illustrations
+pitch: Animated vector illustrations designed specifically for e-commerce, dropshipping, and online store projects.
+summary: >
+  Dropshipping Illustrations by Outlane is a paid illustration pack featuring animated vector
+  illustrations tailored for e-commerce and dropshipping businesses. The collection includes
+  scenes covering online shopping, delivery, payments, product browsing, and customer support.
+  Illustrations come with smooth animations and are available in multiple formats for both static
+  and animated use. The focused e-commerce theme and included animations make this pack
+  particularly valuable for online store landing pages, marketing materials, and product
+  explainers.
+status: active
+
+priceModel: paid
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: animated-illustration
+formats:
+  - svg
+  - png
+  - lottie-json
+  - figma
+  - ai-sketch-source
+customization: editable-vector
+styleTags:
+  - playful
+  - character-driven
+  - corporate
+useCases:
+  - hero
+  - landing-page
+  - ecommerce
+  - marketing
+  - onboarding
+workflows:
+  - web-app
+  - landing-page
+  - figma-ready
+
+animationSupport: true
+threeDSupport: false
+figmaSupport: true
+sourceFilesAvailable: true
+
+bestFor: E-commerce and dropshipping businesses that need animated illustrations matching their domain perfectly.
+watchOut: Narrow e-commerce focus limits general use. Paid only with no free samples. Animation quality varies by scene.
+verdict: A well-targeted pack for e-commerce projects. The included animations add significant value over static alternatives.
+
+previewImage: /previews/dropshipping-illustrations.svg
+previewAlt: Animated illustrations showing e-commerce scenes like shopping and delivery
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - storytale
+  - get-illustrations-bundle
+  - storyset
+dateAdded: 2020-05-12

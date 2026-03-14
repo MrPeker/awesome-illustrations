@@ -1,0 +1,62 @@
+name: Flowbite Illustrations
+url: https://flowbite.com/illustrations/
+slug: flowbite-illustrations
+pitch: Open-source 3D-style SVG illustrations available in both dark and light mode for web projects.
+summary: >
+  Flowbite Illustrations is a free, open-source collection of 3D-style SVG illustrations designed
+  to integrate with the Flowbite ecosystem (built on Tailwind CSS). Each illustration comes in
+  both dark and light variants, making them ideal for projects with theme switching. The
+  illustrations cover common web scenarios like empty states, error pages, onboarding, and feature
+  highlights. They can be used independently of the Flowbite component library and are available
+  under an open-source license for personal and commercial use.
+status: active
+
+priceModel: free
+license: MIT
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+customization: color-swap
+styleTags:
+  - soft-3d
+  - corporate
+  - minimal
+useCases:
+  - hero
+  - onboarding
+  - empty-state
+  - "404"
+  - dashboard
+  - landing-page
+  - saas
+workflows:
+  - web-app
+  - landing-page
+  - dashboard
+  - developer-ready
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: false
+
+bestFor: Tailwind CSS and Flowbite users who want dark/light mode illustrations that match their design system out of the box.
+watchOut: Smaller collection compared to unDraw or ManyPixels. The 3D style may not fit every aesthetic.
+verdict: A well-executed free set, especially valuable for Tailwind-based projects. Dark/light variants are a thoughtful touch.
+
+previewImage: /previews/flowbite-illustrations.svg
+previewAlt: 3D-style SVG illustrations shown in both dark and light mode variants
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - undraw
+  - manypixels-gallery
+  - handz
+dateAdded: 2020-05-12

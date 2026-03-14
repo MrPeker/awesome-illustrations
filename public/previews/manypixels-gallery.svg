@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c2d12"/>
+      <stop offset="100%" stop-color="#c2410c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="160" cy="120" r="42" fill="#f97316" opacity="0.25"/>
+  <circle cx="650" cy="400" r="50" fill="#fb923c" opacity="0.2"/>
+  <rect x="600" y="60" width="72" height="72" rx="14" fill="#fdba74" opacity="0.12" transform="rotate(30 636 96)"/>
+  <rect x="90" y="340" width="60" height="60" rx="12" fill="#f97316" opacity="0.18" transform="rotate(-12 120 370)"/>
+  <circle cx="380" cy="440" r="24" fill="#fed7aa" opacity="0.1"/>
+  <circle cx="520" cy="80" r="17" fill="#fb923c" opacity="0.15"/>
+  <text x="400" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" fill="#ffedd5" letter-spacing="0.5">ManyPixels</text>
+  <rect x="315" y="260" width="170" height="3" rx="1.5" fill="#fb923c" opacity="0.5"/>
+  <text x="400" y="295" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#fdba74" opacity="0.7">illustration resource</text>
+</svg>

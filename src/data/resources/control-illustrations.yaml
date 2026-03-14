@@ -1,0 +1,63 @@
+name: Control Illustrations
+url: https://control.rocks
+slug: control-illustrations
+pitch: Combo set of 108 customizable illustrations for web and mobile products in a clean, modern style.
+summary: >
+  Control Illustrations offers a set of 108 illustrations designed for tech products, websites,
+  and mobile apps. The collection features a clean, modern flat style with customizable color
+  accents. Free access provides a selection of illustrations, while the premium tier unlocks the
+  full set along with source files. The illustrations cover common product scenarios like
+  onboarding, empty states, error pages, and feature highlights, making them practical for
+  everyday product design needs.
+status: active
+
+priceModel: freemium
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+  - png
+  - figma
+customization: color-swap
+styleTags:
+  - minimal
+  - corporate
+  - geometric
+useCases:
+  - hero
+  - onboarding
+  - empty-state
+  - landing-page
+  - saas
+  - dashboard
+workflows:
+  - web-app
+  - landing-page
+  - dashboard
+  - figma-ready
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: true
+sourceFilesAvailable: true
+
+bestFor: SaaS and product teams that need a focused, professional illustration set covering common UI scenarios.
+watchOut: The free tier is limited. At 108 illustrations, the total count is modest compared to unDraw or ManyPixels.
+verdict: A well-curated set for product design. The quality is high and the style is versatile enough for most tech products.
+
+previewImage: /previews/control-illustrations.svg
+previewAlt: Clean modern illustrations showing technology and business concepts
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - undraw
+  - manypixels-gallery
+  - ouch-by-icons8
+dateAdded: 2020-05-12

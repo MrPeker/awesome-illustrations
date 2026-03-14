@@ -1,0 +1,68 @@
+name: LottieFiles
+url: https://lottiefiles.com
+slug: lottiefiles
+pitch: The largest collection of free and premium Lottie animations with a built-in editor and team collaboration.
+summary: >
+  LottieFiles is the leading platform for Lottie animations, offering a massive community-driven
+  library of free and premium animations. Beyond hosting, it provides a web-based editor for
+  tweaking colors, speed, and layers without opening After Effects. The platform includes team
+  collaboration features, a Figma plugin, and SDKs for web, iOS, and Android integration.
+  Animations cover categories like loading spinners, icons, illustrations, transitions, and
+  micro-interactions. The free tier is generous, with premium plans unlocking advanced editing,
+  private hosting, and team features.
+status: active
+
+priceModel: freemium
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: motion-library
+formats:
+  - lottie-json
+  - dotlottie
+  - gif
+  - mp4
+customization: animated-customization
+styleTags:
+  - minimal
+  - playful
+  - geometric
+  - abstract
+useCases:
+  - onboarding
+  - empty-state
+  - dashboard
+  - landing-page
+  - saas
+  - marketing
+  - social-content
+workflows:
+  - web-app
+  - dashboard
+  - onboarding
+  - figma-ready
+  - developer-ready
+
+animationSupport: true
+threeDSupport: false
+figmaSupport: true
+sourceFilesAvailable: true
+
+bestFor: Teams that need ready-made Lottie animations with a web editor, Figma plugin, and cross-platform SDKs.
+watchOut: Quality varies widely in the community library. Premium animations and team features require a paid plan.
+verdict: The essential companion to the Lottie library. The built-in editor and Figma plugin make it invaluable for animation workflows.
+
+previewImage: /previews/lottiefiles.svg
+previewAlt: The LottieFiles platform showing a collection of animated Lottie illustrations
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - lottie
+  - shape-so
+  - storyset
+dateAdded: 2020-05-12

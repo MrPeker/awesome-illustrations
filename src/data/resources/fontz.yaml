@@ -1,0 +1,60 @@
+name: Fontz
+url: https://fontz.design
+slug: fontz
+pitch: Free and premium 3D fonts with Blender source files for eye-catching typographic design.
+summary: >
+  Fontz offers a collection of 3D-rendered font packs with a bold, eye-catching aesthetic. Each
+  pack includes pre-rendered PNG images of letters and numbers, along with Blender source files
+  for full customization. The 3D fonts feature materials like glass, metal, clay, and gradient
+  finishes. Free packs are available alongside premium options. The Blender source files let
+  designers modify materials, lighting, and camera angles to create truly custom typographic
+  elements for hero sections, social media, and marketing materials.
+status: active
+
+priceModel: freemium
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 3d-illustration
+formats:
+  - png
+  - blender-3d-source
+customization: full-3d-editing
+styleTags:
+  - realistic-3d
+  - soft-3d
+  - playful
+useCases:
+  - hero
+  - landing-page
+  - social-content
+  - marketing
+  - presentation
+workflows:
+  - landing-page
+  - social-content
+  - presentation
+
+animationSupport: false
+threeDSupport: true
+figmaSupport: false
+sourceFilesAvailable: true
+
+bestFor: Designers who want 3D typographic elements and are comfortable editing Blender files for full customization.
+watchOut: Requires Blender knowledge for customization. Pre-rendered PNGs are fixed-angle; no SVG or vector output.
+verdict: A niche but high-quality resource for 3D typography. The Blender source files are a big plus for experienced 3D designers.
+
+previewImage: /previews/fontz.svg
+previewAlt: 3D-rendered typographic letters with glossy and metallic materials
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - handz
+  - characterz
+  - iconz
+dateAdded: 2020-05-12

@@ -1,0 +1,59 @@
+name: Delicious Illustrations
+url: https://deliciousdesign.store/food.html
+slug: delicious-illustrations
+pitch: Appetizing food illustrations and icons designed for restaurant, recipe, and food delivery apps.
+summary: >
+  Delicious Illustrations is a themed illustration pack focused entirely on food and culinary
+  content. The collection includes illustrations of dishes, ingredients, kitchen tools, and
+  dining scenes, along with matching icons. The colorful, appetizing style is tailored for
+  food-related apps, restaurant websites, recipe platforms, and delivery services. A free
+  selection is available, with the premium pack providing the full set in multiple formats.
+  Part of the Delicious Design Store family, which also offers pandemic-themed illustrations.
+status: active
+
+priceModel: freemium
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+  - png
+  - figma
+customization: color-swap
+styleTags:
+  - playful
+  - character-driven
+  - minimal
+useCases:
+  - hero
+  - landing-page
+  - ecommerce
+  - marketing
+workflows:
+  - web-app
+  - landing-page
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: true
+sourceFilesAvailable: true
+
+bestFor: Food delivery, restaurant, and recipe platforms that need themed illustrations matching their culinary domain.
+watchOut: Extremely niche; only useful for food-related projects. The free selection is quite limited.
+verdict: If you are building a food-related product, this is a delightful, purpose-built resource. Otherwise, skip it.
+
+previewImage: /previews/delicious-illustrations.svg
+previewAlt: Colorful illustrations of food dishes, ingredients, and kitchen scenes
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - pandemic-illustrations
+  - ouch-by-icons8
+  - storytale
+dateAdded: 2020-05-12

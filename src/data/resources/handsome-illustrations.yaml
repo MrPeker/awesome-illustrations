@@ -1,0 +1,65 @@
+name: Handsome Illustrations
+url: https://craftwork.design/handsome-illustrations
+slug: handsome-illustrations
+pitch: 80 customizable character illustrations and 20 backgrounds by Craftwork with editable vector source files.
+summary: >
+  Handsome Illustrations by Craftwork Design offers 80 character illustrations and 20 background
+  scenes in a polished, modern style. The illustrations feature clean lines, warm colors, and
+  professional compositions suitable for SaaS, fintech, and corporate products. All assets come
+  with editable source files in Figma, Sketch, and AI formats, allowing full customization of
+  colors, elements, and composition. The included backgrounds make it easy to create complete
+  scenes without additional assets.
+status: active
+
+priceModel: paid
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+  - png
+  - figma
+  - ai-sketch-source
+customization: editable-vector
+styleTags:
+  - corporate
+  - character-driven
+  - minimal
+useCases:
+  - hero
+  - onboarding
+  - landing-page
+  - saas
+  - finance
+  - presentation
+  - marketing
+workflows:
+  - web-app
+  - landing-page
+  - presentation
+  - figma-ready
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: true
+sourceFilesAvailable: true
+
+bestFor: SaaS and corporate products that need polished, professional character illustrations with matching backgrounds.
+watchOut: Paid only with no free tier. 80 illustrations may not cover all scenarios for large projects.
+verdict: High-quality Craftwork production. The included backgrounds and multi-format source files justify the price for professional teams.
+
+previewImage: /previews/handsome-illustrations.svg
+previewAlt: Polished character illustrations with matching background scenes
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - juicy-illustrations
+  - get-illustrations-bundle
+  - storytale
+dateAdded: 2020-05-12

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#115e59"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="140" cy="95" r="44" fill="#14b8a6" opacity="0.28"/>
+  <circle cx="680" cy="405" r="52" fill="#2dd4bf" opacity="0.18"/>
+  <rect x="600" y="65" width="76" height="76" rx="15" fill="#5eead4" opacity="0.1" transform="rotate(16 638 103)"/>
+  <rect x="85" y="360" width="62" height="62" rx="12" fill="#14b8a6" opacity="0.2" transform="rotate(-22 116 391)"/>
+  <circle cx="460" cy="440" r="22" fill="#99f6e4" opacity="0.08"/>
+  <circle cx="300" cy="80" r="14" fill="#2dd4bf" opacity="0.14"/>
+  <text x="400" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" fill="#ccfbf1" letter-spacing="0.5">LottieFiles</text>
+  <rect x="325" y="260" width="150" height="3" rx="1.5" fill="#2dd4bf" opacity="0.5"/>
+  <text x="400" y="295" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#5eead4" opacity="0.7">animation resource</text>
+</svg>

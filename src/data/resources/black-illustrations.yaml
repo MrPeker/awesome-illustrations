@@ -1,0 +1,59 @@
+name: Black Illustrations
+url: https://blackillustrations.com
+slug: black-illustrations
+pitch: Beautiful, diverse illustrations of Black people for digital products, websites, and marketing materials.
+summary: >
+  Black Illustrations offers a growing library of hand-crafted illustrations featuring Black people
+  in everyday and professional scenarios. The collection fills a long-standing gap in the design
+  industry by providing authentic, positive representation. Free packs are available alongside
+  premium options, and assets ship in PNG format suitable for web and print use. The illustrations
+  work well for hero sections, onboarding flows, and marketing pages.
+status: active
+
+priceModel: free
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - png
+  - svg
+customization: none
+styleTags:
+  - character-driven
+  - corporate
+  - playful
+useCases:
+  - hero
+  - onboarding
+  - landing-page
+  - marketing
+  - presentation
+workflows:
+  - web-app
+  - landing-page
+  - presentation
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: false
+
+bestFor: Teams seeking authentic, inclusive representation of Black people in their products and marketing.
+watchOut: Limited number of free illustrations; premium packs required for full breadth. No vector source files in free tier.
+verdict: An important resource for inclusive design. The quality is high and the representation gap it fills is significant.
+
+previewImage: /previews/black-illustrations.svg
+previewAlt: Illustration of Black professionals in a modern workplace setting
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - humaaans
+  - blush
+  - undraw
+dateAdded: 2020-05-12

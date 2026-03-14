@@ -1,0 +1,60 @@
+name: Absurd Design
+url: https://absurd.design
+slug: absurd-design
+pitch: Surrealist, hand-drawn illustrations that stand out from the typical flat-vector crowd.
+summary: >
+  Absurd Design by Diana Valeanu offers a unique collection of surrealist, hand-drawn illustrations
+  that deliberately break conventional design rules. The black-and-white ink-style artwork features
+  impossible objects, strange perspectives, and dreamlike compositions. A small free set is
+  available for download, while premium packs unlock the full library. The distinctive style makes
+  these illustrations ideal for creative agencies, editorial content, and brands that want to
+  stand out from the sea of flat vector art.
+status: active
+
+priceModel: freemium
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - png
+customization: none
+styleTags:
+  - hand-drawn
+  - abstract
+  - editorial
+  - high-contrast
+useCases:
+  - hero
+  - landing-page
+  - marketing
+  - presentation
+  - startup
+workflows:
+  - web-app
+  - landing-page
+  - presentation
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: false
+
+bestFor: Creative brands and editorial projects that want to break away from generic, corporate illustration styles.
+watchOut: Very distinctive style that polarizes; not suitable for conservative or corporate brands. Free set is small.
+verdict: A breath of fresh air in the illustration world. If the surrealist style fits your brand, nothing else compares.
+
+previewImage: /previews/absurd-design.svg
+previewAlt: A surrealist hand-drawn illustration with impossible geometry and dreamlike elements
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - blush
+  - ouch-by-icons8
+  - storytale
+dateAdded: 2020-05-12

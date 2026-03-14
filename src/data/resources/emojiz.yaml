@@ -1,0 +1,59 @@
+name: Emojiz
+url: https://emojiz.design
+slug: emojiz
+pitch: 77+ animated 3D emoji illustrations with Blender source files for apps, websites, and social content.
+summary: >
+  Emojiz offers a collection of 77+ 3D emoji illustrations with smooth animations. Each emoji is
+  rendered in a soft, glossy 3D style and comes with looping animations suitable for web, app, and
+  social media use. Blender source files are included for customizing materials, colors, and
+  animation timing. Export formats include animated GIF and PNG sequences. The collection covers
+  common emoji expressions like happy, sad, thinking, thumbs up, and celebration, providing a
+  modern 3D alternative to standard flat emoji.
+status: active
+
+priceModel: paid
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: animated-illustration
+formats:
+  - png
+  - gif
+  - blender-3d-source
+customization: full-3d-editing
+styleTags:
+  - soft-3d
+  - playful
+useCases:
+  - onboarding
+  - empty-state
+  - social-content
+  - marketing
+  - landing-page
+workflows:
+  - web-app
+  - social-content
+
+animationSupport: true
+threeDSupport: true
+figmaSupport: false
+sourceFilesAvailable: true
+
+bestFor: Apps and social content that need expressive, animated 3D emoji to add personality and delight.
+watchOut: Relatively small set at 77+ items. Animations are pre-rendered, not code-driven (no Lottie or Rive).
+verdict: A polished 3D emoji set with nice animations. The Blender source files let you tweak everything, which justifies the paid pricing.
+
+previewImage: /previews/emojiz.svg
+previewAlt: Animated 3D emoji with glossy materials showing various expressions
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - iconz
+  - illustrationz
+  - handz
+dateAdded: 2020-05-12

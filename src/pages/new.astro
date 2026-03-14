@@ -1,0 +1,78 @@
+---
+import { getCollection } from 'astro:content';
+import PageLayout from '@/layouts/PageLayout.astro';
+import Card from '@/components/ui/Card.astro';
+
+const allResources = await getCollection('resources');
+
+const active = allResources
+  .filter((r) => r.data.status === 'active')
+  .sort((a, b) => new Date(b.data.dateAdded).getTime() - new Date(a.data.dateAdded).getTime());
+
+const recentlyVerified = [...allResources]
+  .filter((r) => r.data.status === 'active')
+  .sort((a, b) => new Date(b.data.lastVerified).getTime() - new Date(a.data.lastVerified).getTime())
+  .slice(0, 8);
+---
+
+<PageLayout
+  title="New & Updated"
+  description="Recently added and recently verified illustration resources."
+>
+  <section class="container-page py-10 md:py-14">
+    <div class="mb-8">
+      <h1 class="text-3xl md:text-4xl font-bold text-surface-900 dark:text-surface-50 tracking-tight">
+        New & Updated
+      </h1>
+      <p class="mt-2 text-surface-500 dark:text-surface-400">
+        The latest additions and recently re-verified resources.
+      </p>
+    </div>
+
+    <div class="mb-12">
+      <h2 class="text-xl font-semibold text-surface-900 dark:text-surface-50 mb-4">Recently added</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        {active.slice(0, 9).map((resource) => (
+          <Card
+            name={resource.data.name}
+            slug={resource.data.slug}
+            pitch={resource.data.pitch}
+            priceModel={resource.data.priceModel}
+            formats={resource.data.formats}
+            styleTags={resource.data.styleTags}
+            bestFor={resource.data.bestFor}
+            previewImage={resource.data.previewImage}
+            previewAlt={resource.data.previewAlt}
+            animationSupport={resource.data.animationSupport}
+            threeDSupport={resource.data.threeDSupport}
+            figmaSupport={resource.data.figmaSupport}
+            commercialUse={resource.data.commercialUse}
+          />
+        ))}
+      </div>
+    </div>
+
+    <div>
+      <h2 class="text-xl font-semibold text-surface-900 dark:text-surface-50 mb-4">Recently verified</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        {recentlyVerified.map((resource) => (
+          <Card
+            name={resource.data.name}
+            slug={resource.data.slug}
+            pitch={resource.data.pitch}
+            priceModel={resource.data.priceModel}
+            formats={resource.data.formats}
+            styleTags={resource.data.styleTags}
+            bestFor={resource.data.bestFor}
+            previewImage={resource.data.previewImage}
+            previewAlt={resource.data.previewAlt}
+            animationSupport={resource.data.animationSupport}
+            threeDSupport={resource.data.threeDSupport}
+            figmaSupport={resource.data.figmaSupport}
+            commercialUse={resource.data.commercialUse}
+          />
+        ))}
+      </div>
+    </div>
+  </section>
+</PageLayout>

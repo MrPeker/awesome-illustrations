@@ -1,0 +1,22 @@
+---
+import { getCollection } from 'astro:content';
+import PageLayout from '@/layouts/PageLayout.astro';
+import Hero from '@/components/sections/Hero.astro';
+import QuickEntryGrid from '@/components/sections/QuickEntryGrid.astro';
+import FeaturedResources from '@/components/sections/FeaturedResources.astro';
+import RecentlyAdded from '@/components/sections/RecentlyAdded.astro';
+import TrustBar from '@/components/sections/TrustBar.astro';
+import SubmitCTA from '@/components/sections/SubmitCTA.astro';
+
+const allResources = await getCollection('resources');
+const activeCount = allResources.filter((r) => r.data.status === 'active').length;
+---
+
+<PageLayout title="Find the right illustration resource for your next product">
+  <Hero resourceCount={activeCount} />
+  <QuickEntryGrid />
+  <FeaturedResources />
+  <TrustBar />
+  <RecentlyAdded />
+  <SubmitCTA />
+</PageLayout>

@@ -1,0 +1,63 @@
+name: Illustrationz
+url: https://illustrationz.design
+slug: illustrationz
+pitch: 100+ 3D character illustration packs with 167M+ possible combinations through modular customization.
+summary: >
+  Illustrationz offers over 100 3D character illustration packs with an extraordinary number of
+  possible combinations (167M+) through its modular system. Characters can be customized by
+  swapping body parts, clothing, skin tones, hairstyles, accessories, and poses. Blender source
+  files are included for full 3D editing. The collection features diverse representation across
+  ethnicity, body type, and style. The soft 3D rendering is modern and approachable. Part of
+  the ThreeDee Design ecosystem, Illustrationz focuses on character scene compositions
+  rather than isolated figures.
+status: active
+
+priceModel: paid
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 3d-illustration
+formats:
+  - png
+  - blender-3d-source
+customization: full-3d-editing
+styleTags:
+  - soft-3d
+  - character-driven
+  - playful
+useCases:
+  - hero
+  - onboarding
+  - landing-page
+  - presentation
+  - marketing
+  - saas
+  - education
+workflows:
+  - web-app
+  - landing-page
+  - presentation
+
+animationSupport: false
+threeDSupport: true
+figmaSupport: false
+sourceFilesAvailable: true
+
+bestFor: Teams needing massive 3D character variety with diversity and full Blender customization for unique brand looks.
+watchOut: The "167M+ combinations" count comes from permutations; actual unique base components are fewer. Blender required.
+verdict: An impressive 3D character system with genuine depth. The combination count is marketing-inflated but the underlying asset quality is high.
+
+previewImage: /previews/illustrationz.svg
+previewAlt: Diverse 3D character illustrations with modular customization options
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - characterz
+  - chibiz
+  - handz
+dateAdded: 2020-05-12

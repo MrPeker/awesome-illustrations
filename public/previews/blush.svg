@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9f1239"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="140" cy="105" r="46" fill="#fb7185" opacity="0.25"/>
+  <circle cx="680" cy="395" r="52" fill="#fda4af" opacity="0.18"/>
+  <rect x="610" y="75" width="72" height="72" rx="14" fill="#fecdd3" opacity="0.1" transform="rotate(16 646 111)"/>
+  <rect x="75" y="365" width="58" height="58" rx="12" fill="#fb7185" opacity="0.2" transform="rotate(-20 104 394)"/>
+  <circle cx="360" cy="440" r="21" fill="#ffe4e6" opacity="0.1"/>
+  <circle cx="500" cy="70" r="13" fill="#fda4af" opacity="0.15"/>
+  <text x="400" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" fill="#ffe4e6" letter-spacing="0.5">Blush</text>
+  <rect x="345" y="260" width="110" height="3" rx="1.5" fill="#fda4af" opacity="0.5"/>
+  <text x="400" y="295" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#fecdd3" opacity="0.7">illustration resource</text>
+</svg>

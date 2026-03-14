@@ -1,0 +1,194 @@
+---
+import { getCollection } from 'astro:content';
+import PageLayout from '@/layouts/PageLayout.astro';
+import PriceBadge from '@/components/ui/PriceBadge.astro';
+import FormatBadge from '@/components/ui/FormatBadge.astro';
+import Badge from '@/components/ui/Badge.astro';
+import MetadataItem from '@/components/ui/MetadataItem.astro';
+import Card from '@/components/ui/Card.astro';
+
+export async function getStaticPaths() {
+  const resources = await getCollection('resources');
+  return resources.map((resource) => ({
+    params: { slug: resource.data.slug },
+    props: { resource },
+  }));
+}
+
+const { resource } = Astro.props;
+const data = resource.data;
+
+const allResources = await getCollection('resources');
+const alternatives = data.alternatives
+  .map((slug: string) => allResources.find((r) => r.data.slug === slug))
+  .filter(Boolean);
+
+const licenseLabels: Record<string, string> = {
+  'MIT': 'MIT License', 'Apache-2.0': 'Apache 2.0', 'CC0': 'CC0 (Public Domain)',
+  'CC-BY-4.0': 'CC BY 4.0', 'CC-BY-SA-4.0': 'CC BY-SA 4.0',
+  'custom-commercial': 'Custom Commercial', 'proprietary': 'Proprietary',
+  'attribution-required': 'Attribution Required', 'unknown': 'Unknown',
+};
+
+const typeLabels: Record<string, string> = {
+  '2d-illustration': '2D Illustration', '3d-illustration': '3D Illustration',
+  'animated-illustration': 'Animated Illustration', 'icon-illustration-hybrid': 'Icon + Illustration',
+  'generator-builder': 'Generator / Builder', 'template-ui-kit': 'Template / UI Kit',
+  'motion-library': 'Motion Library', 'mockup-scene-builder': 'Mockup / Scene Builder',
+};
+
+const customizationLabels: Record<string, string> = {
+  'none': 'No customization', 'color-swap': 'Color customization',
+  'modular-composition': 'Modular composition', 'editable-vector': 'Editable vectors',
+  'scene-builder': 'Scene builder', 'animated-customization': 'Animated customization',
+  'full-3d-editing': 'Full 3D editing',
+};
+
+const lastVerified = new Date(data.lastVerified).toLocaleDateString('en-US', {
+  year: 'numeric', month: 'long', day: 'numeric',
+});
+---
+
+<PageLayout title={data.name} description={data.pitch}>
+  <article class="container-page py-10 md:py-14">
+    <nav class="flex items-center gap-2 text-sm text-surface-400 dark:text-surface-500 mb-8">
+      <a href="/" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Home</a>
+      <span>/</span>
+      <a href="/browse" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Browse</a>
+      <span>/</span>
+      <span class="text-surface-600 dark:text-surface-300">{data.name}</span>
+    </nav>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+      <div>
+        <div class="flex items-start gap-3 mb-4">
+          <h1 class="text-3xl md:text-4xl font-bold text-surface-900 dark:text-surface-50 tracking-tight">
+            {data.name}
+          </h1>
+          <PriceBadge priceModel={data.priceModel} />
+        </div>
+
+        <p class="text-lg text-surface-500 dark:text-surface-400 leading-relaxed mb-6">
+          {data.summary}
+        </p>
+
+        <div class="flex flex-wrap gap-2 mb-6">
+          {data.formats.map((f: string) => <FormatBadge format={f} />)}
+          {data.animationSupport && <Badge variant="brand">Animated</Badge>}
+          {data.threeDSupport && <Badge variant="brand">3D</Badge>}
+          {data.figmaSupport && <Badge variant="brand">Figma</Badge>}
+          {data.commercialUse && <Badge variant="success">Commercial OK</Badge>}
+          {data.attributionRequired && <Badge variant="warning">Attribution Required</Badge>}
+        </div>
+
+        <div class="flex gap-3">
+          <a
+            href={data.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm transition-colors"
+          >
+            Visit {data.name}
+            <svg class="ml-2 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+            </svg>
+          </a>
+          <a
+            href={`/compare?slugs=${data.slug}`}
+            class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg border border-surface-200 dark:border-surface-700 text-surface-700 dark:text-surface-300 font-semibold text-sm hover:bg-surface-50 dark:hover:bg-surface-800 transition-colors"
+          >
+            Compare
+          </a>
+        </div>
+      </div>
+
+      <div class="rounded-xl overflow-hidden border border-surface-200 dark:border-surface-800 bg-surface-100 dark:bg-surface-800">
+        <img src={data.previewImage} alt={data.previewAlt} class="w-full h-full object-cover" />
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-12">
+      <div class="p-5 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-800">
+        <h3 class="text-sm font-semibold text-emerald-800 dark:text-emerald-300 mb-2">Best for</h3>
+        <p class="text-sm text-emerald-700 dark:text-emerald-400 leading-relaxed">{data.bestFor}</p>
+      </div>
+      <div class="p-5 rounded-xl bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800">
+        <h3 class="text-sm font-semibold text-amber-800 dark:text-amber-300 mb-2">Watch out</h3>
+        <p class="text-sm text-amber-700 dark:text-amber-400 leading-relaxed">{data.watchOut}</p>
+      </div>
+      <div class="p-5 rounded-xl bg-brand-50 dark:bg-brand-900/20 border border-brand-200 dark:border-brand-800">
+        <h3 class="text-sm font-semibold text-brand-800 dark:text-brand-300 mb-2">Verdict</h3>
+        <p class="text-sm text-brand-700 dark:text-brand-400 leading-relaxed">{data.verdict}</p>
+      </div>
+    </div>
+
+    <div class="mb-12">
+      <h2 class="text-xl font-semibold text-surface-900 dark:text-surface-50 mb-4">Details</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        <MetadataItem label="Price Model" value={data.priceModel} />
+        <MetadataItem label="License" value={licenseLabels[data.license] ?? data.license} />
+        <MetadataItem label="Commercial Use" value={data.commercialUse ? 'Yes' : 'No'} />
+        <MetadataItem label="Attribution" value={data.attributionRequired ? 'Yes' : 'No'} />
+        <MetadataItem label="Type" value={typeLabels[data.type] ?? data.type} />
+        <MetadataItem label="Customization" value={customizationLabels[data.customization] ?? data.customization} />
+        <MetadataItem label="Animation" value={data.animationSupport ? 'Supported' : 'Not available'} />
+        <MetadataItem label="3D" value={data.threeDSupport ? 'Supported' : 'Not available'} />
+        <MetadataItem label="Figma" value={data.figmaSupport ? 'Ready' : 'Not available'} />
+        <MetadataItem label="Source Files" value={data.sourceFilesAvailable ? 'Available' : 'Not available'} />
+      </div>
+    </div>
+
+    <div class="mb-12 grid grid-cols-1 sm:grid-cols-3 gap-6">
+      <div>
+        <h3 class="text-sm font-semibold text-surface-600 dark:text-surface-400 mb-2 uppercase tracking-wider">Style</h3>
+        <div class="flex flex-wrap gap-1.5">
+          {data.styleTags.map((tag: string) => <Badge>{tag.replace(/-/g, ' ')}</Badge>)}
+        </div>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold text-surface-600 dark:text-surface-400 mb-2 uppercase tracking-wider">Use Cases</h3>
+        <div class="flex flex-wrap gap-1.5">
+          {data.useCases.map((tag: string) => <Badge>{tag.replace(/-/g, ' ')}</Badge>)}
+        </div>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold text-surface-600 dark:text-surface-400 mb-2 uppercase tracking-wider">Workflows</h3>
+        <div class="flex flex-wrap gap-1.5">
+          {data.workflows.map((tag: string) => <Badge>{tag.replace(/-/g, ' ')}</Badge>)}
+        </div>
+      </div>
+    </div>
+
+    {alternatives.length > 0 && (
+      <div class="mb-12">
+        <h2 class="text-xl font-semibold text-surface-900 dark:text-surface-50 mb-4">Alternatives</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          {alternatives.slice(0, 3).map((alt: any) => (
+            <Card
+              name={alt.data.name}
+              slug={alt.data.slug}
+              pitch={alt.data.pitch}
+              priceModel={alt.data.priceModel}
+              formats={alt.data.formats}
+              styleTags={alt.data.styleTags}
+              bestFor={alt.data.bestFor}
+              previewImage={alt.data.previewImage}
+              previewAlt={alt.data.previewAlt}
+              animationSupport={alt.data.animationSupport}
+              threeDSupport={alt.data.threeDSupport}
+              figmaSupport={alt.data.figmaSupport}
+              commercialUse={alt.data.commercialUse}
+            />
+          ))}
+        </div>
+      </div>
+    )}
+
+    <div class="pt-6 border-t border-surface-200 dark:border-surface-800 flex flex-wrap items-center gap-4 text-xs text-surface-400 dark:text-surface-500">
+      <span>Last verified: {lastVerified}</span>
+      {data.pricingVerified && <span class="flex items-center gap-1"><span class="text-emerald-500">&#10003;</span> Pricing verified</span>}
+      {data.licenseVerified && <span class="flex items-center gap-1"><span class="text-emerald-500">&#10003;</span> License verified</span>}
+      {data.linkHealthy && <span class="flex items-center gap-1"><span class="text-emerald-500">&#10003;</span> Link healthy</span>}
+    </div>
+  </article>
+</PageLayout>

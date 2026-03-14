@@ -1,0 +1,70 @@
+name: unDraw
+url: https://undraw.co/illustrations
+slug: undraw
+pitch: MIT-licensed, constantly updated collection of beautiful SVG illustrations with on-page color customization.
+summary: >
+  unDraw by Katerina Limpitsouni is one of the most popular open-source illustration libraries on
+  the web. It offers a continuously growing collection of SVG illustrations covering hundreds of
+  concepts from technology and business to everyday life. The key feature is real-time color
+  customization directly on the website, letting you match your brand palette before downloading.
+  All illustrations are MIT-licensed, meaning full commercial use with no attribution required.
+  The consistent flat art style ensures visual harmony when using multiple illustrations together.
+status: active
+
+priceModel: free
+license: MIT
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+  - png
+customization: color-swap
+styleTags:
+  - minimal
+  - corporate
+  - geometric
+useCases:
+  - hero
+  - onboarding
+  - empty-state
+  - "404"
+  - dashboard
+  - landing-page
+  - presentation
+  - saas
+  - startup
+  - marketing
+workflows:
+  - web-app
+  - landing-page
+  - dashboard
+  - onboarding
+  - presentation
+  - developer-ready
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: false
+
+bestFor: Developers and startups who want a massive, free, MIT-licensed illustration library with instant color theming.
+watchOut: Extremely popular, so your site may look similar to thousands of others. The flat style is recognizable at a glance.
+verdict: The gold standard for free SVG illustrations. The MIT license, constant updates, and color picker make it hard to beat for most use cases.
+
+previewImage: /previews/undraw.svg
+previewAlt: A collection of flat-style SVG illustrations with customizable accent colors
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - manypixels-gallery
+  - storyset
+  - humaaans
+  - illlustrations
+  - 404-illustrations
+dateAdded: 2020-05-12

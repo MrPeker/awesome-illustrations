@@ -1,0 +1,56 @@
+name: 404 Illustrations
+url: https://error404.fun
+slug: 404-illustrations
+pitch: Royalty-free catchy illustrations designed specifically for 404 error pages and missing-content states.
+summary: >
+  404 Illustrations provides a curated set of free, royalty-free illustrations purpose-built for
+  error and "page not found" pages. The collection features a range of creative, attention-grabbing
+  scenes that turn frustrating dead ends into delightful moments. All assets are available for
+  download in SVG and PNG formats without requiring attribution, making them ideal for quick
+  drop-in use on any web project.
+status: active
+
+priceModel: free
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+  - png
+customization: none
+styleTags:
+  - playful
+  - character-driven
+  - minimal
+useCases:
+  - "404"
+  - empty-state
+  - landing-page
+workflows:
+  - web-app
+  - landing-page
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: false
+
+bestFor: Teams that need a quick, polished 404 page without spending time on custom illustration work.
+watchOut: Very narrow scope; only useful for error pages. No customization options or color theming.
+verdict: A niche but excellent free resource if you need a 404 page that actually delights users instead of frustrating them.
+
+previewImage: /previews/404-illustrations.svg
+previewAlt: A playful illustration of a broken page representing a 404 error
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - undraw
+  - illlustrations
+  - storyset
+dateAdded: 2020-05-12

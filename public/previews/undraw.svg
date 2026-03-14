@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#134e4a"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="710" cy="100" r="43" fill="#14b8a6" opacity="0.28"/>
+  <circle cx="100" cy="410" r="36" fill="#2dd4bf" opacity="0.2"/>
+  <rect x="580" y="370" width="74" height="74" rx="15" fill="#5eead4" opacity="0.12" transform="rotate(15 617 407)"/>
+  <rect x="120" y="80" width="58" height="58" rx="12" fill="#14b8a6" opacity="0.2" transform="rotate(-22 149 109)"/>
+  <circle cx="370" cy="435" r="20" fill="#99f6e4" opacity="0.1"/>
+  <circle cx="520" cy="70" r="14" fill="#2dd4bf" opacity="0.16"/>
+  <text x="400" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" fill="#ccfbf1" letter-spacing="0.5">unDraw</text>
+  <rect x="335" y="260" width="130" height="3" rx="1.5" fill="#2dd4bf" opacity="0.5"/>
+  <text x="400" y="295" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#5eead4" opacity="0.7">illustration resource</text>
+</svg>

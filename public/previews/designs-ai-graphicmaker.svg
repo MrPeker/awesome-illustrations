@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#78350f"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="130" cy="110" r="40" fill="#f59e0b" opacity="0.28"/>
+  <circle cx="660" cy="400" r="48" fill="#fbbf24" opacity="0.2"/>
+  <rect x="620" y="70" width="70" height="70" rx="14" fill="#fcd34d" opacity="0.12" transform="rotate(28 655 105)"/>
+  <rect x="90" y="350" width="64" height="64" rx="13" fill="#f59e0b" opacity="0.18" transform="rotate(-14 122 382)"/>
+  <circle cx="440" cy="430" r="21" fill="#fef3c7" opacity="0.1"/>
+  <circle cx="290" cy="80" r="16" fill="#fbbf24" opacity="0.15"/>
+  <text x="400" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700" fill="#fef3c7" letter-spacing="0.5">Designs.ai GraphicMaker</text>
+  <rect x="260" y="260" width="280" height="3" rx="1.5" fill="#fbbf24" opacity="0.5"/>
+  <text x="400" y="295" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#fcd34d" opacity="0.7">illustration resource</text>
+</svg>

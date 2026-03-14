@@ -1,0 +1,61 @@
+name: illlustrations
+url: https://illlustrations.co
+slug: illlustrations
+pitch: 100 beautiful open-source illustrations in a consistent hand-drawn style, free for any project.
+summary: >
+  illlustrations (with three Ls) offers a set of 100 open-source illustrations covering a wide
+  range of everyday topics including technology, work-from-home, COVID-related scenes, and general
+  lifestyle. The illustrations feature a distinctive hand-drawn aesthetic with bold outlines and
+  warm color palettes. Assets are available in SVG, PNG, and AI formats. The entire collection is
+  MIT-licensed and free for both personal and commercial use without attribution.
+status: active
+
+priceModel: free
+license: MIT
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+  - png
+  - ai-sketch-source
+customization: none
+styleTags:
+  - hand-drawn
+  - playful
+  - character-driven
+useCases:
+  - hero
+  - onboarding
+  - empty-state
+  - landing-page
+  - presentation
+  - marketing
+workflows:
+  - web-app
+  - landing-page
+  - presentation
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: true
+
+bestFor: Developers and designers who want a consistent, hand-drawn illustration set they can drop in quickly with zero licensing worries.
+watchOut: Fixed set of 100 illustrations with no customization. The hand-drawn style may not fit every brand identity.
+verdict: A solid free collection with a charming hand-drawn style. The MIT license and AI source files make it especially developer-friendly.
+
+previewImage: /previews/illlustrations.svg
+previewAlt: Hand-drawn illustration of a person working at a desk with a laptop
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - undraw
+  - smash-illustrations
+  - manypixels-gallery
+dateAdded: 2020-05-12

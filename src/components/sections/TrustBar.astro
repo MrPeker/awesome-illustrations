@@ -1,0 +1,33 @@
+---
+import { getCollection } from 'astro:content';
+
+const allResources = await getCollection('resources');
+const active = allResources.filter((r) => r.data.status === 'active');
+const free = active.filter((r) => r.data.priceModel === 'free' || r.data.priceModel === 'open-source');
+const verified = active.filter((r) => r.data.pricingVerified && r.data.licenseVerified);
+const commercial = active.filter((r) => r.data.commercialUse);
+
+const stats = [
+  { value: active.length, label: 'Curated resources' },
+  { value: free.length, label: 'Free & open source' },
+  { value: verified.length, label: 'Verified listings' },
+  { value: commercial.length, label: 'Commercial-safe' },
+];
+---
+
+<section class="container-page py-12 md:py-16">
+  <div class="rounded-2xl bg-surface-50 dark:bg-surface-900 border border-surface-200 dark:border-surface-800 p-8 md:p-12">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      {stats.map(({ value, label }) => (
+        <div>
+          <p class="text-3xl md:text-4xl font-bold text-brand-600 dark:text-brand-400">{value}</p>
+          <p class="mt-1 text-sm text-surface-500 dark:text-surface-400">{label}</p>
+        </div>
+      ))}
+    </div>
+
+    <p class="mt-8 text-center text-sm text-surface-400 dark:text-surface-500 max-w-lg mx-auto">
+      Every resource is reviewed for quality, licensing accuracy, and relevance. We do not host illustration files — we help you discover and compare the right sources.
+    </p>
+  </div>
+</section>

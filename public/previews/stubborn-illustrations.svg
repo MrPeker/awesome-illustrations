@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="130" cy="100" r="44" fill="#60a5fa" opacity="0.25"/>
+  <circle cx="680" cy="400" r="52" fill="#93c5fd" opacity="0.18"/>
+  <rect x="600" y="65" width="80" height="80" rx="16" fill="#bfdbfe" opacity="0.1" transform="rotate(12 640 105)"/>
+  <rect x="80" y="360" width="62" height="62" rx="12" fill="#60a5fa" opacity="0.2" transform="rotate(-20 111 391)"/>
+  <circle cx="460" cy="435" r="22" fill="#dbeafe" opacity="0.08"/>
+  <circle cx="300" cy="80" r="15" fill="#93c5fd" opacity="0.14"/>
+  <text x="400" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700" fill="#dbeafe" letter-spacing="0.5">Stubborn Illustrations</text>
+  <rect x="270" y="260" width="260" height="3" rx="1.5" fill="#93c5fd" opacity="0.5"/>
+  <text x="400" y="295" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#bfdbfe" opacity="0.7">illustration resource</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="150" cy="100" r="45" fill="#10b981" opacity="0.25"/>
+  <circle cx="670" cy="380" r="55" fill="#34d399" opacity="0.2"/>
+  <rect x="620" y="80" width="70" height="70" rx="14" fill="#6ee7b7" opacity="0.12" transform="rotate(25 655 115)"/>
+  <rect x="100" y="360" width="65" height="65" rx="13" fill="#10b981" opacity="0.18" transform="rotate(-20 132 392)"/>
+  <circle cx="450" cy="420" r="22" fill="#a7f3d0" opacity="0.1"/>
+  <circle cx="300" cy="90" r="16" fill="#34d399" opacity="0.15"/>
+  <text x="400" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" fill="#d1fae5" letter-spacing="0.5">Humaaans</text>
+  <rect x="320" y="260" width="160" height="3" rx="1.5" fill="#34d399" opacity="0.5"/>
+  <text x="400" y="295" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#6ee7b7" opacity="0.7">illustration resource</text>
+</svg>

@@ -1,0 +1,39 @@
+---
+import { getCollection } from 'astro:content';
+import Card from '@/components/ui/Card.astro';
+
+const allResources = await getCollection('resources');
+const recent = allResources
+  .filter((r) => r.data.status === 'active')
+  .sort((a, b) => new Date(b.data.dateAdded).getTime() - new Date(a.data.dateAdded).getTime())
+  .slice(0, 4);
+---
+
+<section class="container-page py-12 md:py-16">
+  <div class="flex items-center justify-between mb-6">
+    <h2 class="text-lg font-semibold text-surface-900 dark:text-surface-50">Recently added</h2>
+    <a href="/new" class="text-sm font-medium text-brand-600 dark:text-brand-400 hover:underline">
+      See all updates &rarr;
+    </a>
+  </div>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+    {recent.map((resource) => (
+      <Card
+        name={resource.data.name}
+        slug={resource.data.slug}
+        pitch={resource.data.pitch}
+        priceModel={resource.data.priceModel}
+        formats={resource.data.formats}
+        styleTags={resource.data.styleTags}
+        bestFor={resource.data.bestFor}
+        previewImage={resource.data.previewImage}
+        previewAlt={resource.data.previewAlt}
+        animationSupport={resource.data.animationSupport}
+        threeDSupport={resource.data.threeDSupport}
+        figmaSupport={resource.data.figmaSupport}
+        commercialUse={resource.data.commercialUse}
+      />
+    ))}
+  </div>
+</section>

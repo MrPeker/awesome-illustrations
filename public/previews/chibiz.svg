@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6b21a8"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="150" cy="95" r="42" fill="#c084fc" opacity="0.25"/>
+  <circle cx="665" cy="410" r="50" fill="#d8b4fe" opacity="0.18"/>
+  <rect x="590" y="70" width="72" height="72" rx="14" fill="#e9d5ff" opacity="0.1" transform="rotate(18 626 106)"/>
+  <rect x="95" y="360" width="58" height="58" rx="12" fill="#c084fc" opacity="0.2" transform="rotate(-22 124 389)"/>
+  <circle cx="440" cy="435" r="20" fill="#f3e8ff" opacity="0.08"/>
+  <circle cx="280" cy="80" r="13" fill="#d8b4fe" opacity="0.14"/>
+  <text x="400" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" fill="#f3e8ff" letter-spacing="0.5">Chibiz</text>
+  <rect x="345" y="260" width="110" height="3" rx="1.5" fill="#d8b4fe" opacity="0.5"/>
+  <text x="400" y="295" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#e9d5ff" opacity="0.7">3D illustration resource</text>
+</svg>

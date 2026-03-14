@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#92400e"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="700" cy="100" r="44" fill="#f59e0b" opacity="0.28"/>
+  <circle cx="105" cy="405" r="36" fill="#fbbf24" opacity="0.2"/>
+  <rect x="580" y="365" width="74" height="74" rx="15" fill="#fcd34d" opacity="0.1" transform="rotate(14 617 402)"/>
+  <rect x="110" y="80" width="58" height="58" rx="12" fill="#f59e0b" opacity="0.2" transform="rotate(-24 139 109)"/>
+  <circle cx="370" cy="440" r="20" fill="#fef3c7" opacity="0.08"/>
+  <circle cx="520" cy="75" r="14" fill="#fbbf24" opacity="0.14"/>
+  <text x="400" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" fill="#fef3c7" letter-spacing="0.5">Emojiz</text>
+  <rect x="345" y="260" width="110" height="3" rx="1.5" fill="#fbbf24" opacity="0.5"/>
+  <text x="400" y="295" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#fcd34d" opacity="0.7">3D illustration resource</text>
+</svg>

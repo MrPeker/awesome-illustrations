@@ -1,0 +1,64 @@
+name: Characterz
+url: https://characterz.design
+slug: characterz
+pitch: 9,000+ customizable diverse 3D character illustrations with Blender source files and modular mix-and-match.
+summary: >
+  Characterz is a massive 3D character illustration library with over 9,000 customizable
+  characters. The collection features diverse body types, skin tones, hairstyles, outfits, and
+  poses rendered in a friendly, soft 3D style. Blender source files are included for full
+  customization of materials, lighting, poses, and accessories. The modular system lets you mix
+  and match body parts, clothing, and props to create unique characters. This is the flagship
+  product from the ThreeDee Design family, which also offers Chibiz, Handz, Robotz, and other
+  3D packs.
+status: active
+
+priceModel: paid
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 3d-illustration
+formats:
+  - png
+  - blender-3d-source
+customization: full-3d-editing
+styleTags:
+  - soft-3d
+  - character-driven
+  - playful
+useCases:
+  - hero
+  - onboarding
+  - landing-page
+  - presentation
+  - marketing
+  - saas
+  - education
+workflows:
+  - web-app
+  - landing-page
+  - presentation
+
+animationSupport: false
+threeDSupport: true
+figmaSupport: false
+sourceFilesAvailable: true
+
+bestFor: Teams that need massive diversity in 3D characters with full Blender customization for brand-specific looks.
+watchOut: Requires Blender skills for full customization. The 9,000+ count includes permutations, not entirely unique designs.
+verdict: The most comprehensive 3D character library available. The diversity and Blender source files make it worth the investment for serious projects.
+
+previewImage: /previews/characterz.svg
+previewAlt: Diverse 3D character illustrations with various body types, outfits, and poses
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - chibiz
+  - illustrationz
+  - handz
+  - robotz
+dateAdded: 2020-05-12

@@ -1,0 +1,75 @@
+---
+const currentYear = new Date().getFullYear();
+
+const footerLinks = {
+  Discover: [
+    { href: '/browse', label: 'Browse All' },
+    { href: '/browse?priceModel=free', label: 'Free Resources' },
+    { href: '/browse?priceModel=open-source', label: 'Open Source' },
+    { href: '/browse?threeDSupport=true', label: '3D Illustrations' },
+    { href: '/browse?animationSupport=true', label: 'Animated' },
+    { href: '/browse?figmaSupport=true', label: 'Figma-Ready' },
+  ],
+  Learn: [
+    { href: '/collections', label: 'Collections' },
+    { href: '/guides', label: 'Guides' },
+    { href: '/compare', label: 'Compare Resources' },
+    { href: '/new', label: 'New & Updated' },
+  ],
+  Project: [
+    { href: '/about', label: 'About & Methodology' },
+    { href: '/submit', label: 'Submit a Resource' },
+    { href: 'https://github.com/MrPeker/awesome-illustrations', label: 'GitHub' },
+    { href: 'https://github.com/MrPeker/awesome-illustrations/issues', label: 'Report an Issue' },
+  ],
+};
+---
+
+<footer class="mt-auto border-t border-surface-200 dark:border-surface-800 bg-surface-50 dark:bg-surface-900">
+  <div class="container-page py-12 md:py-16">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+      <div class="col-span-2 md:col-span-1">
+        <a href="/" class="flex items-center gap-2 font-semibold text-lg tracking-tight text-surface-900 dark:text-surface-50">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="text-brand-500">
+            <rect x="2" y="2" width="8" height="8" rx="2" fill="currentColor" opacity="0.8" />
+            <rect x="14" y="2" width="8" height="8" rx="2" fill="currentColor" opacity="0.5" />
+            <rect x="2" y="14" width="8" height="8" rx="2" fill="currentColor" opacity="0.5" />
+            <rect x="14" y="14" width="8" height="8" rx="2" fill="currentColor" opacity="0.3" />
+          </svg>
+          Awesome Illustrations
+        </a>
+        <p class="mt-3 text-sm text-surface-500 dark:text-surface-400 leading-relaxed">
+          Curated directory for finding high-quality illustration resources. We help you discover, compare, and choose.
+        </p>
+      </div>
+
+      {Object.entries(footerLinks).map(([heading, links]) => (
+        <div>
+          <h3 class="text-sm font-semibold text-surface-900 dark:text-surface-100 mb-3">{heading}</h3>
+          <ul class="space-y-2">
+            {links.map(({ href, label }) => (
+              <li>
+                <a
+                  href={href}
+                  class="text-sm text-surface-500 dark:text-surface-400 hover:text-brand-600 dark:hover:text-brand-400 transition-colors"
+                  {...(href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                >
+                  {label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+
+    <div class="mt-10 pt-6 border-t border-surface-200 dark:border-surface-800 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p class="text-xs text-surface-400 dark:text-surface-500">
+        &copy; {currentYear} Awesome Illustrations. Open source under MIT license.
+      </p>
+      <p class="text-xs text-surface-400 dark:text-surface-500">
+        Not a marketplace. A curated discovery tool.
+      </p>
+    </div>
+  </div>
+</footer>

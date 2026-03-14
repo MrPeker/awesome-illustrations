@@ -1,0 +1,67 @@
+name: Story Set
+url: https://storyset.com/
+slug: storyset
+pitch: Edit and animate customizable illustrations for free, with multiple art styles and export to GIF or video.
+summary: >
+  Story Set by Freepik offers a large collection of illustrations in multiple visual styles
+  (Rafiki, Bro, Amico, Pana, Cuate) that you can customize and animate directly in the browser.
+  You can show or hide individual layers, change colors, pick background options, and then animate
+  the scene with entrance effects. Exports are available as SVG, PNG, or animated GIF. The entire
+  library is free for personal and commercial use with attribution. It is one of the few free
+  illustration tools that combine customization with animation capabilities.
+status: active
+
+priceModel: free
+license: attribution-required
+commercialUse: true
+attributionRequired: true
+
+type: animated-illustration
+formats:
+  - svg
+  - png
+  - gif
+customization: animated-customization
+styleTags:
+  - playful
+  - minimal
+  - character-driven
+  - corporate
+useCases:
+  - hero
+  - onboarding
+  - empty-state
+  - "404"
+  - landing-page
+  - presentation
+  - marketing
+  - social-content
+workflows:
+  - web-app
+  - landing-page
+  - presentation
+  - social-content
+
+animationSupport: true
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: false
+
+bestFor: Teams that want both static and animated illustrations with multiple style options, all from one free tool.
+watchOut: Attribution is required for the free tier. Animation exports are GIF-only, not Lottie or code-based.
+verdict: One of the most feature-rich free illustration tools available. The animation support and multiple art styles set it apart from competitors.
+
+previewImage: /previews/storyset.svg
+previewAlt: Customizable and animated illustration scenes in multiple art styles
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - undraw
+  - manypixels-gallery
+  - blush
+  - ouch-by-icons8
+dateAdded: 2020-05-12

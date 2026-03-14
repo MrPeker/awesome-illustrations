@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14532d"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="700" cy="95" r="48" fill="#22c55e" opacity="0.25"/>
+  <circle cx="110" cy="400" r="40" fill="#4ade80" opacity="0.2"/>
+  <rect x="575" y="355" width="76" height="76" rx="15" fill="#86efac" opacity="0.1" transform="rotate(14 613 393)"/>
+  <rect x="100" y="80" width="60" height="60" rx="12" fill="#22c55e" opacity="0.2" transform="rotate(-24 130 110)"/>
+  <circle cx="400" cy="440" r="20" fill="#bbf7d0" opacity="0.1"/>
+  <circle cx="530" cy="70" r="14" fill="#4ade80" opacity="0.15"/>
+  <text x="400" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700" fill="#dcfce7" letter-spacing="0.5">Pandemic Illustrations</text>
+  <rect x="270" y="260" width="260" height="3" rx="1.5" fill="#4ade80" opacity="0.5"/>
+  <text x="400" y="295" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#86efac" opacity="0.7">illustration resource</text>
+</svg>

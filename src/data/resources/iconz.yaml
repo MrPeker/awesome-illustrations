@@ -1,0 +1,62 @@
+name: Iconz
+url: https://iconz.design
+slug: iconz
+pitch: 460+ 3D icons rendered in multiple angles and materials for modern web and app interfaces.
+summary: >
+  Iconz provides a library of 460+ 3D icons rendered with professional lighting, materials, and
+  multiple viewing angles. The icons cover common categories including business, technology,
+  communication, finance, social media, and e-commerce. Each icon is available in several material
+  variants (glossy, matte, gradient) and camera angles, multiplying the effective asset count.
+  Blender source files are included for full customization. The soft 3D style matches current
+  design trends and pairs well with other ThreeDee Design products.
+status: active
+
+priceModel: paid
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 3d-illustration
+formats:
+  - png
+  - blender-3d-source
+customization: full-3d-editing
+styleTags:
+  - soft-3d
+  - minimal
+  - geometric
+useCases:
+  - dashboard
+  - landing-page
+  - saas
+  - ecommerce
+  - marketing
+  - presentation
+workflows:
+  - web-app
+  - landing-page
+  - dashboard
+  - presentation
+
+animationSupport: false
+threeDSupport: true
+figmaSupport: false
+sourceFilesAvailable: true
+
+bestFor: Products and marketing sites that want trendy 3D icons with material variety and multi-angle renders.
+watchOut: Icons only, not full illustrations. Requires Blender for customization. PNG-only output without vector flexibility.
+verdict: A comprehensive 3D icon set with impressive material and angle variety. Worth it if your design direction calls for 3D UI elements.
+
+previewImage: /previews/iconz.svg
+previewAlt: 3D rendered icons in various materials and angles showing common interface symbols
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - shape-so
+  - emojiz
+  - illustrationz
+dateAdded: 2020-05-12

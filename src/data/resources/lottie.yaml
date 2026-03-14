@@ -1,0 +1,62 @@
+name: Lottie
+url: https://airbnb.design/lottie
+slug: lottie
+pitch: Multi-platform animation library by Airbnb that renders After Effects animations natively in apps and web.
+summary: >
+  Lottie is an open-source animation library originally created by Airbnb that renders Adobe
+  After Effects animations in real time on iOS, Android, web, and other platforms. It uses JSON
+  files exported from After Effects via the Bodymovin plugin, enabling designers to create complex
+  animations that developers can implement as easily as static images. Lottie supports vector
+  animations, image-based animations, and basic expressions. It has become the industry standard
+  for shipping production-quality animations in mobile and web apps, with official libraries for
+  all major platforms.
+status: active
+
+priceModel: open-source
+license: Apache-2.0
+commercialUse: true
+attributionRequired: false
+
+type: motion-library
+formats:
+  - lottie-json
+  - dotlottie
+customization: animated-customization
+styleTags:
+  - minimal
+  - abstract
+  - geometric
+useCases:
+  - onboarding
+  - empty-state
+  - dashboard
+  - landing-page
+  - saas
+  - ai-devtools
+workflows:
+  - web-app
+  - dashboard
+  - onboarding
+  - developer-ready
+
+animationSupport: true
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: true
+
+bestFor: Development teams that need to ship high-quality, designer-created animations without building them in code.
+watchOut: Requires After Effects and the Bodymovin plugin for creation. Not all AE features are supported by the renderer.
+verdict: The industry standard for app and web animations. If you need smooth, scalable animations in production, Lottie is the tool to use.
+
+previewImage: /previews/lottie.svg
+previewAlt: The Lottie logo representing the multi-platform animation rendering library
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - lottiefiles
+  - shape-so
+dateAdded: 2020-05-12

@@ -1,0 +1,73 @@
+name: Storytale
+url: https://storytale.io/
+slug: storytale
+pitch: Hundreds of high-quality illustrations for web and app projects, updated weekly with new packs and styles.
+summary: >
+  Storytale is a premium illustration platform offering hundreds of curated illustration packs
+  across a wide variety of styles, from flat vector to textured, 3D, and character-driven
+  artwork. The library is updated weekly with new packs by professional illustrators. A
+  subscription model provides unlimited access to all packs, with each pack maintaining strong
+  internal style consistency. Export formats include SVG, PNG, AI, and Figma files. Storytale
+  positions itself as a one-stop shop for teams that need diverse, high-quality illustrations
+  without commissioning custom artwork.
+status: active
+
+priceModel: paid
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+  - png
+  - ai-sketch-source
+  - figma
+customization: editable-vector
+styleTags:
+  - minimal
+  - corporate
+  - playful
+  - character-driven
+  - hand-drawn
+  - geometric
+useCases:
+  - hero
+  - onboarding
+  - empty-state
+  - landing-page
+  - marketing
+  - saas
+  - startup
+  - presentation
+  - social-content
+workflows:
+  - web-app
+  - landing-page
+  - presentation
+  - social-content
+  - figma-ready
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: true
+sourceFilesAvailable: true
+
+bestFor: Teams and agencies that need a continuously growing library of diverse, professional illustrations across many styles.
+watchOut: Subscription model means ongoing costs. The sheer volume can make it hard to maintain visual consistency across a project.
+verdict: The Netflix of illustration libraries. Weekly updates and style variety make it the strongest paid option for teams with diverse needs.
+
+previewImage: /previews/storytale.svg
+previewAlt: A diverse collection of professional illustrations in various artistic styles
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - get-illustrations-bundle
+  - ouch-by-icons8
+  - blush
+  - handsome-illustrations
+dateAdded: 2020-05-12

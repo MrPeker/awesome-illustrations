@@ -1,0 +1,63 @@
+name: ManyPixels Illustration Gallery
+url: https://www.manypixels.co/gallery
+slug: manypixels-gallery
+pitch: A huge, searchable collection of royalty-free illustrations with on-page color customization.
+summary: >
+  ManyPixels Illustration Gallery offers a large, continuously updated collection of royalty-free
+  vector illustrations organized by category and searchable by keyword. A standout feature is the
+  built-in color picker that lets you re-theme every illustration to match your brand before
+  downloading. Assets are available in SVG and PNG formats. The gallery is free for both personal
+  and commercial use. ManyPixels also runs a design-as-a-service business, but the gallery is
+  entirely free with no strings attached.
+status: active
+
+priceModel: free
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+  - png
+customization: color-swap
+styleTags:
+  - minimal
+  - corporate
+  - geometric
+useCases:
+  - hero
+  - onboarding
+  - empty-state
+  - landing-page
+  - presentation
+  - saas
+  - marketing
+workflows:
+  - web-app
+  - landing-page
+  - presentation
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: false
+
+bestFor: Teams that want a broad, brandable illustration library with instant color matching and zero cost.
+watchOut: Illustrations are widely used across the web, so uniqueness can be a concern. No Figma plugin or source files.
+verdict: One of the best free illustration galleries thanks to its size, searchability, and real-time color customization.
+
+previewImage: /previews/manypixels-gallery.svg
+previewAlt: A collection of flat-style vector illustrations with customizable colors
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - undraw
+  - storyset
+  - illlustrations
+  - designs-ai-graphicmaker
+dateAdded: 2020-05-12

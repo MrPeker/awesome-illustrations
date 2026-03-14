@@ -1,0 +1,58 @@
+---
+import { getCollection } from 'astro:content';
+import PageLayout from '@/layouts/PageLayout.astro';
+
+let allCollections: any[] = [];
+try {
+  allCollections = await getCollection('collections');
+} catch {
+  allCollections = [];
+}
+
+const placeholder = [
+  { title: 'Best Free SVG Illustration Libraries', slug: 'best-free-svg', description: 'The strongest free SVG illustration resources for developers and designers.' },
+  { title: 'Best 3D Illustration Packs', slug: 'best-3d-packs', description: 'Three-dimensional illustration libraries for modern product interfaces.' },
+  { title: 'Best Animated Illustration Resources', slug: 'best-animated', description: 'Motion-ready illustration assets for web, app, and marketing.' },
+  { title: 'Best Illustration Resources for SaaS', slug: 'best-for-saas', description: 'Curated picks for SaaS landing pages, dashboards, and onboarding flows.' },
+  { title: 'Best Figma-Ready Illustrations', slug: 'best-figma-ready', description: 'Illustration libraries with native Figma support and components.' },
+  { title: 'Best Open-Source Illustrations', slug: 'best-open-source', description: 'MIT, CC0, and permissively licensed illustration resources.' },
+  { title: 'Best Resources for 404 & Empty States', slug: 'best-for-empty-states', description: 'Illustrations perfect for error pages, empty states, and placeholder content.' },
+  { title: 'Best Character Illustration Libraries', slug: 'best-characters', description: 'People, characters, and avatar illustration resources for inclusive design.' },
+];
+
+const collections = allCollections.length > 0
+  ? allCollections.map((c) => ({ title: c.data.title, slug: c.data.slug, description: c.data.description }))
+  : placeholder;
+---
+
+<PageLayout
+  title="Collections"
+  description="Curated collections of illustration resources organized around real product needs."
+>
+  <section class="container-page py-10 md:py-14">
+    <div class="mb-8">
+      <h1 class="text-3xl md:text-4xl font-bold text-surface-900 dark:text-surface-50 tracking-tight">
+        Collections
+      </h1>
+      <p class="mt-2 text-surface-500 dark:text-surface-400">
+        Curated shortlists organized around real product needs and use cases.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      {collections.map(({ title, slug, description }) => (
+        <a
+          href={`/browse`}
+          class="group block p-6 rounded-xl border border-surface-200 dark:border-surface-800 bg-surface-0 dark:bg-surface-900 hover:border-brand-300 dark:hover:border-brand-700 hover:shadow-card transition-all"
+        >
+          <h2 class="text-lg font-semibold text-surface-900 dark:text-surface-50 group-hover:text-brand-600 dark:group-hover:text-brand-400 transition-colors mb-2">
+            {title}
+          </h2>
+          <p class="text-sm text-surface-500 dark:text-surface-400 leading-relaxed">
+            {description}
+          </p>
+        </a>
+      ))}
+    </div>
+  </section>
+</PageLayout>

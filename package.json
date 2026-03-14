@@ -1,13 +1,34 @@
 {
   "name": "awesome-illustrations",
-  "version": "1.0.0",
-  "main": "index.js",
+  "type": "module",
+  "version": "2.0.0",
+  "description": "Curated illustration discovery platform — find the right illustration resource for your next product",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "migrate": "tsx scripts/migrate-readme.ts"
+  },
   "repository": "https://github.com/MrPeker/awesome-illustrations.git",
-  "author": "Mehmet Ali Peker <maps6134@hotmail.com>",
+  "author": "Mehmet Ali Peker",
   "license": "MIT",
   "dependencies": {
-    "markdown-it": "^10.0.0",
-    "markdown-it-anchor": "^5.2.7",
-    "puppeteer": "^3.0.4"
+    "@astrojs/mdx": "^4.3.0",
+    "@astrojs/react": "^4.2.0",
+    "@astrojs/sitemap": "^3.3.0",
+    "astro": "^5.7.0",
+    "fuse.js": "^7.1.0",
+    "lucide-react": "^0.503.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "tailwindcss": "^4.1.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0"
   }
 }

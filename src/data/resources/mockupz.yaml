@@ -1,0 +1,60 @@
+name: Mockupz
+url: https://mockupz.design
+slug: mockupz
+pitch: Free 3D mockup scenes for showcasing app designs on devices with realistic materials and lighting.
+summary: >
+  Mockupz provides free 3D mockup scenes for presenting design work on realistic device frames
+  including phones, tablets, laptops, and desktops. The mockups feature modern device models
+  rendered with soft 3D materials and clean compositions. Pre-rendered PNG images are available
+  for quick use, and some mockups include editable source files. The collection is free for
+  personal and commercial use, making it a practical resource for portfolios, case studies,
+  landing pages, and pitch decks that need polished device presentations.
+status: active
+
+priceModel: freemium
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: mockup-scene-builder
+formats:
+  - png
+  - blender-3d-source
+customization: full-3d-editing
+styleTags:
+  - soft-3d
+  - minimal
+  - corporate
+useCases:
+  - hero
+  - landing-page
+  - presentation
+  - marketing
+  - saas
+workflows:
+  - landing-page
+  - presentation
+  - social-content
+
+animationSupport: false
+threeDSupport: true
+figmaSupport: false
+sourceFilesAvailable: true
+
+bestFor: Designers and founders who need device mockups for landing pages and pitch decks without firing up a 3D tool.
+watchOut: Limited to device mockups; not a general illustration library. Some scenes require Blender for screen replacement.
+verdict: A solid free mockup resource. The 3D quality is impressive for a free offering, and the device variety covers most common needs.
+
+previewImage: /previews/mockupz.svg
+previewAlt: 3D device mockups showing phones and laptops with soft lighting
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - handz
+  - fontz
+  - robotz
+dateAdded: 2020-05-12

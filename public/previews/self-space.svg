@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4a1d96"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="130" cy="110" r="42" fill="#7c3aed" opacity="0.3"/>
+  <circle cx="680" cy="390" r="55" fill="#a78bfa" opacity="0.18"/>
+  <rect x="610" y="60" width="80" height="80" rx="16" fill="#c4b5fd" opacity="0.1" transform="rotate(12 650 100)"/>
+  <rect x="80" y="355" width="64" height="64" rx="13" fill="#7c3aed" opacity="0.2" transform="rotate(-18 112 387)"/>
+  <circle cx="350" cy="435" r="24" fill="#ddd6fe" opacity="0.08"/>
+  <circle cx="490" cy="80" r="16" fill="#a78bfa" opacity="0.14"/>
+  <text x="400" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" fill="#ede9fe" letter-spacing="0.5">Self Space</text>
+  <rect x="325" y="260" width="150" height="3" rx="1.5" fill="#a78bfa" opacity="0.5"/>
+  <text x="400" y="295" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#c4b5fd" opacity="0.7">illustration resource</text>
+</svg>

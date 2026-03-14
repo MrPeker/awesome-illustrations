@@ -1,0 +1,62 @@
+name: Handz
+url: https://handz.design
+slug: handz
+pitch: Free library of 320+ diverse 3D hand illustrations with 12 gestures, skin tones, and Blender source files.
+summary: >
+  Handz is a free 3D illustration library featuring 320+ hand gesture illustrations. The collection
+  offers 12 different gestures across multiple skin tones and sleeve styles, creating a diverse
+  and inclusive set. All hands are rendered in a friendly, soft 3D style. Pre-rendered PNG images
+  are available for immediate use, and Blender source files are included for full customization
+  of materials, lighting, and angles. The library is free for both personal and commercial use,
+  making it one of the most generous free 3D illustration resources available.
+status: active
+
+priceModel: freemium
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 3d-illustration
+formats:
+  - png
+  - blender-3d-source
+customization: full-3d-editing
+styleTags:
+  - soft-3d
+  - playful
+  - minimal
+useCases:
+  - hero
+  - onboarding
+  - landing-page
+  - presentation
+  - saas
+  - marketing
+workflows:
+  - web-app
+  - landing-page
+  - presentation
+
+animationSupport: false
+threeDSupport: true
+figmaSupport: false
+sourceFilesAvailable: true
+
+bestFor: Any project needing 3D hand gestures with diversity in skin tones. Especially strong for onboarding and feature callouts.
+watchOut: Only hands, not full characters. Requires Blender for customization beyond the pre-rendered angles.
+verdict: The best free 3D hand illustration library available. Inclusive skin tones and Blender source files make it genuinely useful.
+
+previewImage: /previews/handz.svg
+previewAlt: Diverse 3D hand illustrations showing various gestures and skin tones
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - characterz
+  - fontz
+  - robotz
+  - mockupz
+dateAdded: 2020-05-12

@@ -1,0 +1,63 @@
+name: Ouch! by Icons8
+url: https://icons8.com/ouch
+slug: ouch-by-icons8
+pitch: Stylish, curated illustration packs by professional artists for better UX, from the Icons8 team.
+summary: >
+  Ouch! is the illustration arm of Icons8, offering curated packs of illustrations by professional
+  artists in various styles. Each pack maintains internal consistency, and the collection spans
+  styles from flat vector to textured, editorial, and character-driven artwork. Free PNG downloads
+  are available with an Icons8 link attribution, while SVG exports and attribution-free use require
+  a paid subscription. The library is continuously updated with new packs and integrates with the
+  broader Icons8 ecosystem of icons, photos, and design tools.
+status: active
+
+priceModel: freemium
+license: custom-commercial
+commercialUse: true
+attributionRequired: true
+
+type: 2d-illustration
+formats:
+  - svg
+  - png
+customization: none
+styleTags:
+  - playful
+  - character-driven
+  - editorial
+  - minimal
+useCases:
+  - hero
+  - onboarding
+  - empty-state
+  - landing-page
+  - marketing
+  - saas
+workflows:
+  - web-app
+  - landing-page
+  - presentation
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: false
+
+bestFor: Teams that want professionally curated illustration packs with strong art direction and stylistic consistency.
+watchOut: Free tier requires attribution links. SVG exports locked behind paid plan. Each pack is small individually.
+verdict: High-quality curated illustrations with strong art direction. The attribution requirement on free use is the main trade-off.
+
+previewImage: /previews/ouch-by-icons8.svg
+previewAlt: A curated collection of stylish illustrations in various artistic styles
+
+lastVerified: 2026-03-14
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - blush
+  - storyset
+  - storytale
+  - undraw
+dateAdded: 2020-05-12
