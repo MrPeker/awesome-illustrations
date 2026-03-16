@@ -6,85 +6,83 @@ import PageLayout from '@/layouts/PageLayout.astro';
   title="About & Methodology"
   description="How we curate, verify, and maintain the Awesome Illustrations directory."
 >
-  <section class="container-page py-10 md:py-14 max-w-3xl">
-    <h1 class="text-3xl md:text-4xl font-bold text-surface-900 dark:text-surface-50 tracking-tight mb-4">
+  <section class="container-page py-14 md:py-20 max-w-3xl">
+    <h1 class="font-display text-4xl md:text-5xl text-surface-900 dark:text-surface-50 font-bold tracking-tight mb-3">
       About & Methodology
     </h1>
-    <p class="text-lg text-surface-500 dark:text-surface-400 leading-relaxed mb-10">
+    <p class="text-lg text-surface-500 dark:text-surface-400 leading-relaxed mb-14 font-light">
       We do not host illustration files. We help you discover, compare, and choose the right sources faster.
     </p>
 
-    <div class="prose prose-surface dark:prose-invert max-w-none space-y-8">
+    <div class="space-y-12">
       <div>
-        <h2 class="text-xl font-semibold text-surface-900 dark:text-surface-50 mb-3">Project story</h2>
+        <h2 class="font-display text-xl text-surface-900 dark:text-surface-50 font-semibold mb-3">Project story</h2>
         <p class="text-surface-600 dark:text-surface-400 leading-relaxed">
           Awesome Illustrations started as a curated awesome-list on GitHub — a simple README linking to illustration resources. As the design tool and asset landscape grew, a flat list became harder to navigate. This rebuild transforms the project into a structured discovery platform where every resource has verified metadata, editorial context, and clear comparison dimensions.
         </p>
       </div>
 
       <div>
-        <h2 class="text-xl font-semibold text-surface-900 dark:text-surface-50 mb-3">How resources are reviewed</h2>
-        <ul class="space-y-2 text-surface-600 dark:text-surface-400">
-          <li>Every resource is manually visited and evaluated before inclusion</li>
-          <li>Pricing, licensing, and format information is verified against the source</li>
-          <li>Editorial notes (best for, watch out, verdict) are written to help real decision-making</li>
-          <li>Resources that become inactive or misleading are marked and eventually removed</li>
+        <h2 class="font-display text-xl text-surface-900 dark:text-surface-50 font-semibold mb-4">How resources are reviewed</h2>
+        <ul class="space-y-3 text-surface-600 dark:text-surface-400">
+          {[
+            'Every resource is manually visited and evaluated before inclusion',
+            'Pricing, licensing, and format information is verified against the source',
+            'Editorial notes are written to help real decision-making',
+            'Resources that become inactive or misleading are marked and eventually removed',
+          ].map((text) => (
+            <li class="flex items-start gap-3">
+              <span class="mt-[0.35rem] w-1.5 h-1.5 rounded-full bg-brand-500 shrink-0"></span>
+              <span>{text}</span>
+            </li>
+          ))}
         </ul>
       </div>
 
       <div>
-        <h2 class="text-xl font-semibold text-surface-900 dark:text-surface-50 mb-3">Curation criteria</h2>
-        <ul class="space-y-2 text-surface-600 dark:text-surface-400">
-          <li><strong>Quality:</strong> Illustrations should meet a professional standard suitable for real products</li>
-          <li><strong>Usefulness:</strong> The resource should solve a real design or development need</li>
-          <li><strong>Clarity:</strong> Licensing and pricing must be clearly stated on the source website</li>
-          <li><strong>Distinctiveness:</strong> Resources should be meaningfully different from existing entries</li>
-          <li><strong>Maintenance:</strong> Active projects are preferred over abandoned ones</li>
-        </ul>
-      </div>
-
-      <div>
-        <h2 class="text-xl font-semibold text-surface-900 dark:text-surface-50 mb-3">Verification signals</h2>
-        <p class="text-surface-600 dark:text-surface-400 leading-relaxed mb-3">
-          Each resource entry includes trust indicators:
-        </p>
+        <h2 class="font-display text-xl text-surface-900 dark:text-surface-50 font-semibold mb-4">Curation criteria</h2>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div class="flex items-start gap-2 p-3 rounded-lg bg-surface-50 dark:bg-surface-800/50 border border-surface-100 dark:border-surface-800">
-            <span class="text-emerald-500 mt-0.5 shrink-0">&#10003;</span>
-            <div>
-              <p class="text-sm font-medium text-surface-800 dark:text-surface-200">Link healthy</p>
-              <p class="text-xs text-surface-500">The resource URL loads successfully</p>
+          {[
+            { label: 'Quality', desc: 'Illustrations should meet a professional standard suitable for real products' },
+            { label: 'Usefulness', desc: 'The resource should solve a real design or development need' },
+            { label: 'Clarity', desc: 'Licensing and pricing must be clearly stated on the source website' },
+            { label: 'Distinctiveness', desc: 'Resources should be meaningfully different from existing entries' },
+          ].map(({ label, desc }) => (
+            <div class="p-4 rounded-xl bg-surface-50/70 dark:bg-surface-800/25 border border-surface-100 dark:border-surface-800/40">
+              <p class="text-sm font-semibold text-surface-800 dark:text-surface-200 mb-1">{label}</p>
+              <p class="text-sm text-surface-500 dark:text-surface-400 leading-relaxed">{desc}</p>
             </div>
-          </div>
-          <div class="flex items-start gap-2 p-3 rounded-lg bg-surface-50 dark:bg-surface-800/50 border border-surface-100 dark:border-surface-800">
-            <span class="text-emerald-500 mt-0.5 shrink-0">&#10003;</span>
-            <div>
-              <p class="text-sm font-medium text-surface-800 dark:text-surface-200">Pricing verified</p>
-              <p class="text-xs text-surface-500">Price model matches the source</p>
-            </div>
-          </div>
-          <div class="flex items-start gap-2 p-3 rounded-lg bg-surface-50 dark:bg-surface-800/50 border border-surface-100 dark:border-surface-800">
-            <span class="text-emerald-500 mt-0.5 shrink-0">&#10003;</span>
-            <div>
-              <p class="text-sm font-medium text-surface-800 dark:text-surface-200">License verified</p>
-              <p class="text-xs text-surface-500">License type confirmed on source</p>
-            </div>
-          </div>
-          <div class="flex items-start gap-2 p-3 rounded-lg bg-surface-50 dark:bg-surface-800/50 border border-surface-100 dark:border-surface-800">
-            <span class="text-emerald-500 mt-0.5 shrink-0">&#10003;</span>
-            <div>
-              <p class="text-sm font-medium text-surface-800 dark:text-surface-200">Last verified date</p>
-              <p class="text-xs text-surface-500">When the entry was last checked</p>
-            </div>
-          </div>
+          ))}
         </div>
       </div>
 
       <div>
-        <h2 class="text-xl font-semibold text-surface-900 dark:text-surface-50 mb-3">Open source</h2>
+        <h2 class="font-display text-xl text-surface-900 dark:text-surface-50 font-semibold mb-4">Verification signals</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          {[
+            { label: 'Link healthy', desc: 'The resource URL loads successfully' },
+            { label: 'Pricing verified', desc: 'Price model matches the source' },
+            { label: 'License verified', desc: 'License type confirmed on source' },
+            { label: 'Last verified date', desc: 'When the entry was last checked' },
+          ].map(({ label, desc }) => (
+            <div class="flex items-start gap-3 p-4 rounded-xl bg-surface-50/70 dark:bg-surface-800/25 border border-surface-100 dark:border-surface-800/40">
+              <span class="mt-0.5 w-5 h-5 rounded-lg bg-emerald-50 dark:bg-emerald-900/15 flex items-center justify-center shrink-0">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+              </span>
+              <div>
+                <p class="text-sm font-semibold text-surface-800 dark:text-surface-200">{label}</p>
+                <p class="text-xs text-surface-500 dark:text-surface-400 mt-0.5">{desc}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div>
+        <h2 class="font-display text-xl text-surface-900 dark:text-surface-50 font-semibold mb-3">Open source</h2>
         <p class="text-surface-600 dark:text-surface-400 leading-relaxed">
           This project is open source under the MIT license. The directory content is contributed by the community and maintained by the project team. Contributions are welcome via
-          <a href="https://github.com/MrPeker/awesome-illustrations" target="_blank" rel="noopener noreferrer" class="text-brand-600 dark:text-brand-400 hover:underline">GitHub</a>.
+          <a href="https://github.com/MrPeker/awesome-illustrations" target="_blank" rel="noopener noreferrer" class="text-brand-600 dark:text-brand-400 hover:underline font-medium">GitHub</a>.
         </p>
       </div>
     </div>

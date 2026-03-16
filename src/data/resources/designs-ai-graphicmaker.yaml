@@ -1,5 +1,5 @@
 name: Designs.ai Graphicmaker
-url: https://designs.ai/graphicmaker
+url: https://designs.ai
 slug: designs-ai-graphicmaker
 pitch: Browse and customize SVG illustrations with instant color changes to match your brand identity.
 summary: >
@@ -46,7 +46,7 @@ bestFor: Marketers and content creators who need quick, brandable illustrations 
 watchOut: Part of a larger AI platform; the free tier may have limitations. Some illustrations feel generic compared to curated libraries.
 verdict: A convenient free option for quick illustration needs, especially if you already use other Designs.ai tools.
 
-previewImage: /previews/designs-ai-graphicmaker.svg
+previewImage: /previews/designs-ai-graphicmaker.png
 previewAlt: SVG illustrations with a color customization interface
 
 lastVerified: 2026-03-14

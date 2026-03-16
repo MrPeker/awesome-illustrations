@@ -25,27 +25,34 @@ const guides = allGuides.length > 0
   title="Guides"
   description="Practical guides for choosing and using illustration resources effectively."
 >
-  <section class="container-page py-10 md:py-14">
-    <div class="mb-8">
-      <h1 class="text-3xl md:text-4xl font-bold text-surface-900 dark:text-surface-50 tracking-tight">
+  <section class="container-page py-14 md:py-20">
+    <div class="mb-10">
+      <h1 class="font-display text-4xl md:text-5xl text-surface-900 dark:text-surface-50 font-bold tracking-tight">
         Guides
       </h1>
-      <p class="mt-2 text-surface-500 dark:text-surface-400">
-        Practical, design-literate guides for choosing and using illustration resources effectively.
+      <p class="mt-2 text-surface-500 dark:text-surface-400 text-lg font-light">
+        Practical guides for choosing and using illustration resources effectively.
       </p>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-      {guides.map(({ title, slug, description }) => (
-        <div class="group block p-6 rounded-xl border border-surface-200 dark:border-surface-800 bg-surface-0 dark:bg-surface-900">
-          <span class="text-xs font-semibold text-brand-600 dark:text-brand-400 uppercase tracking-wider">Guide</span>
-          <h2 class="mt-2 text-lg font-semibold text-surface-900 dark:text-surface-50 leading-snug">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      {guides.map(({ title, description }) => (
+        <div class="group p-6 md:p-8 rounded-xl border border-surface-200/60 dark:border-surface-800/50 bg-surface-0 dark:bg-surface-900/60">
+          <div class="flex items-center gap-2.5 mb-4">
+            <div class="w-8 h-8 rounded-lg bg-brand-50 dark:bg-brand-900/15 flex items-center justify-center">
+              <svg class="w-4 h-4 text-brand-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" /></svg>
+            </div>
+            <span class="text-[0.6875rem] font-semibold text-brand-600 dark:text-brand-400 uppercase tracking-[0.12em]">Guide</span>
+          </div>
+          <h2 class="text-xl font-semibold text-surface-900 dark:text-surface-50 leading-snug mb-2">
             {title}
           </h2>
-          <p class="mt-2 text-sm text-surface-500 dark:text-surface-400 leading-relaxed">
+          <p class="text-sm text-surface-500 dark:text-surface-400 leading-relaxed mb-4">
             {description}
           </p>
-          <p class="mt-3 text-xs text-surface-400 dark:text-surface-500 italic">Coming soon</p>
+          <span class="inline-flex items-center px-3 py-1 rounded-lg bg-surface-100 dark:bg-surface-800/50 text-xs font-medium text-surface-400 dark:text-surface-500">
+            Coming soon
+          </span>
         </div>
       ))}
     </div>

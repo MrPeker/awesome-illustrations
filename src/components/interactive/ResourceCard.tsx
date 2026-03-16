@@ -1,11 +1,11 @@
 import type { Resource } from '@/lib/types';
 
 const priceConfig: Record<string, { label: string; className: string }> = {
-  free: { label: 'Free', className: 'bg-emerald-50 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-400' },
-  'open-source': { label: 'Open Source', className: 'bg-emerald-50 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-400' },
-  freemium: { label: 'Freemium', className: 'bg-amber-50 text-amber-700 dark:bg-amber-900/30 dark:text-amber-400' },
-  paid: { label: 'Paid', className: 'bg-violet-50 text-violet-700 dark:bg-violet-900/30 dark:text-violet-400' },
-  mixed: { label: 'Mixed', className: 'bg-surface-100 text-surface-700 dark:bg-surface-800 dark:text-surface-300' },
+  free: { label: 'Free', className: 'bg-emerald-500 text-white' },
+  'open-source': { label: 'Open Source', className: 'bg-emerald-500 text-white' },
+  freemium: { label: 'Freemium', className: 'bg-amber-500 text-white' },
+  paid: { label: 'Paid', className: 'bg-surface-900/85 text-white dark:bg-surface-100/90 dark:text-surface-900' },
+  mixed: { label: 'Mixed', className: 'bg-surface-500/85 text-white' },
 };
 
 const formatLabels: Record<string, string> = {
@@ -25,63 +25,59 @@ export function ResourceCard({ resource }: Props) {
   return (
     <a
       href={`/resource/${resource.slug}`}
-      className="group block rounded-xl border border-surface-200 dark:border-surface-800 bg-surface-0 dark:bg-surface-900 shadow-card hover:shadow-card-hover transition-all duration-200 overflow-hidden"
+      className="group block rounded-xl bg-surface-0 dark:bg-surface-900/60 border border-surface-200/60 dark:border-surface-800/50 overflow-hidden transition-all duration-300 hover:shadow-card-hover hover:-translate-y-1 hover:border-surface-300/80 dark:hover:border-surface-700/80"
     >
-      <div className="aspect-[16/10] bg-surface-100 dark:bg-surface-800 overflow-hidden">
+      <div className="aspect-[3/2] bg-surface-100 dark:bg-surface-800/60 overflow-hidden relative">
         <img
           src={resource.previewImage}
           alt={resource.previewAlt}
-          className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
+          className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
           loading="lazy"
         />
-      </div>
-
-      <div className="p-4">
-        <div className="flex items-start justify-between gap-2 mb-2">
-          <h3 className="font-semibold text-surface-900 dark:text-surface-50 group-hover:text-brand-600 dark:group-hover:text-brand-400 transition-colors leading-tight">
-            {resource.name}
-          </h3>
-          <span className={`inline-flex items-center rounded-md font-semibold px-2 py-0.5 text-xs whitespace-nowrap shrink-0 ${price.className}`}>
+        <div className="absolute top-2.5 right-2.5">
+          <span className={`inline-flex items-center rounded-md font-semibold px-2 py-0.5 text-[0.6875rem] leading-none whitespace-nowrap backdrop-blur-sm ${price.className}`}>
             {price.label}
           </span>
         </div>
+      </div>
 
-        <p className="text-sm text-surface-500 dark:text-surface-400 leading-relaxed mb-3 line-clamp-2">
+      <div className="p-4">
+        <h3 className="font-semibold text-[0.9375rem] text-surface-900 dark:text-surface-50 group-hover:text-brand-600 dark:group-hover:text-brand-400 transition-colors leading-snug mb-1">
+          {resource.name}
+        </h3>
+
+        <p className="text-[0.8125rem] text-surface-500 dark:text-surface-400 leading-relaxed mb-3 line-clamp-2">
           {resource.pitch}
         </p>
 
-        <div className="flex flex-wrap gap-1 mb-3">
-          {resource.formats.slice(0, 4).map((f) => (
+        <div className="flex flex-wrap gap-1 mb-2.5">
+          {resource.formats.slice(0, 3).map((f) => (
             <span
               key={f}
-              className="inline-flex items-center rounded-md px-2 py-0.5 text-xs font-medium bg-surface-100 text-surface-600 dark:bg-surface-800 dark:text-surface-400"
+              className="inline-flex items-center rounded px-1.5 py-0.5 text-[0.6875rem] font-mono font-medium bg-surface-100 text-surface-500 dark:bg-surface-800/50 dark:text-surface-400 leading-4 tracking-wide"
             >
               {formatLabels[f] ?? f.toUpperCase()}
             </span>
           ))}
-          {resource.formats.length > 4 && (
-            <span className="text-xs text-surface-400 self-center">+{resource.formats.length - 4}</span>
+          {resource.formats.length > 3 && (
+            <span className="text-[0.6875rem] text-surface-400 self-center font-medium">+{resource.formats.length - 3}</span>
           )}
         </div>
 
-        <div className="flex flex-wrap gap-1">
+        <div className="flex flex-wrap gap-1.5">
           {resource.animationSupport && (
-            <span className="px-2 py-0.5 rounded-md text-xs font-medium bg-brand-100 text-brand-700 dark:bg-brand-900/40 dark:text-brand-300">Animated</span>
+            <span className="px-2 py-0.5 rounded-md text-[0.6875rem] leading-4 font-medium bg-brand-50 text-brand-700 dark:bg-brand-900/25 dark:text-brand-300">Animated</span>
           )}
           {resource.threeDSupport && (
-            <span className="px-2 py-0.5 rounded-md text-xs font-medium bg-brand-100 text-brand-700 dark:bg-brand-900/40 dark:text-brand-300">3D</span>
+            <span className="px-2 py-0.5 rounded-md text-[0.6875rem] leading-4 font-medium bg-brand-50 text-brand-700 dark:bg-brand-900/25 dark:text-brand-300">3D</span>
           )}
           {resource.figmaSupport && (
-            <span className="px-2 py-0.5 rounded-md text-xs font-medium bg-brand-100 text-brand-700 dark:bg-brand-900/40 dark:text-brand-300">Figma</span>
+            <span className="px-2 py-0.5 rounded-md text-[0.6875rem] leading-4 font-medium bg-brand-50 text-brand-700 dark:bg-brand-900/25 dark:text-brand-300">Figma</span>
           )}
           {resource.commercialUse && (
-            <span className="px-2 py-0.5 rounded-md text-xs font-medium bg-emerald-50 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-400">Commercial OK</span>
+            <span className="px-2 py-0.5 rounded-md text-[0.6875rem] leading-4 font-medium bg-emerald-50 text-emerald-700 dark:bg-emerald-900/20 dark:text-emerald-400">Commercial OK</span>
           )}
         </div>
-
-        <p className="mt-3 text-xs text-surface-400 dark:text-surface-500 line-clamp-1">
-          {resource.bestFor}
-        </p>
       </div>
     </a>
   );

@@ -7,17 +7,18 @@ interface Props {
 const { label, value } = Astro.props;
 
 const isPositive = ['Yes', 'Supported', 'Ready', 'Available'].includes(value);
-const isNegative = ['Not available'].includes(value);
+const isNegative = ['Not available', 'No'].includes(value);
 ---
 
-<div class="p-3 rounded-lg bg-surface-50 dark:bg-surface-800/50 border border-surface-100 dark:border-surface-800">
-  <p class="text-xs font-medium text-surface-400 dark:text-surface-500 uppercase tracking-wider mb-1">{label}</p>
+<div class="group p-4 rounded-xl bg-surface-50/70 dark:bg-surface-800/25 border border-surface-100 dark:border-surface-800/40 hover:border-surface-200 dark:hover:border-surface-700 transition-colors">
+  <p class="text-[0.6875rem] font-semibold text-surface-400 dark:text-surface-500 uppercase tracking-[0.12em] mb-1.5">{label}</p>
   <p class:list={[
     'text-sm font-medium capitalize',
     isPositive && 'text-emerald-600 dark:text-emerald-400',
-    isNegative && 'text-surface-400 dark:text-surface-500',
+    isNegative && 'text-surface-300 dark:text-surface-600',
     !isPositive && !isNegative && 'text-surface-800 dark:text-surface-200',
   ]}>
+    {isPositive && <span class="inline-block w-1.5 h-1.5 rounded-full bg-emerald-500 mr-1.5 relative top-[-1px]"></span>}
     {value}
   </p>
 </div>

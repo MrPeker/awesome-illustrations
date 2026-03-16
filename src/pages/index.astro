@@ -9,11 +9,22 @@ import TrustBar from '@/components/sections/TrustBar.astro';
 import SubmitCTA from '@/components/sections/SubmitCTA.astro';
 
 const allResources = await getCollection('resources');
-const activeCount = allResources.filter((r) => r.data.status === 'active').length;
+const active = allResources.filter((r) => r.data.status === 'active');
+const activeCount = active.length;
+
+const heroResources = active
+  .sort(() => 0.5 - Math.random())
+  .slice(0, 5)
+  .map((r) => ({
+    name: r.data.name,
+    slug: r.data.slug,
+    previewImage: r.data.previewImage,
+    previewAlt: r.data.previewAlt,
+  }));
 ---
 
 <PageLayout title="Find the right illustration resource for your next product">
-  <Hero resourceCount={activeCount} />
+  <Hero resourceCount={activeCount} showcaseResources={heroResources} />
   <QuickEntryGrid />
   <FeaturedResources />
   <TrustBar />

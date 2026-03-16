@@ -46,7 +46,7 @@ bestFor: Any project needing 3D hand gestures with diversity in skin tones. Espe
 watchOut: Only hands, not full characters. Requires Blender for customization beyond the pre-rendered angles.
 verdict: The best free 3D hand illustration library available. Inclusive skin tones and Blender source files make it genuinely useful.
 
-previewImage: /previews/handz.svg
+previewImage: /previews/handz.png
 previewAlt: Diverse 3D hand illustrations showing various gestures and skin tones
 
 lastVerified: 2026-03-14

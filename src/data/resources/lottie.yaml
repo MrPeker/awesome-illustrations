@@ -1,5 +1,5 @@
 name: Lottie
-url: https://airbnb.design/lottie
+url: https://lottiefiles.com/what-is-lottie
 slug: lottie
 pitch: Multi-platform animation library by Airbnb that renders After Effects animations natively in apps and web.
 summary: >
@@ -48,7 +48,7 @@ bestFor: Development teams that need to ship high-quality, designer-created anim
 watchOut: Requires After Effects and the Bodymovin plugin for creation. Not all AE features are supported by the renderer.
 verdict: The industry standard for app and web animations. If you need smooth, scalable animations in production, Lottie is the tool to use.
 
-previewImage: /previews/lottie.svg
+previewImage: /previews/lottie.png
 previewAlt: The Lottie logo representing the multi-platform animation rendering library
 
 lastVerified: 2026-03-14

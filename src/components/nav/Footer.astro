@@ -25,33 +25,36 @@ const footerLinks = {
 };
 ---
 
-<footer class="mt-auto border-t border-surface-200 dark:border-surface-800 bg-surface-50 dark:bg-surface-900">
-  <div class="container-page py-12 md:py-16">
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+<footer class="mt-auto border-t border-surface-200/40 dark:border-surface-800/40 bg-surface-50/60 dark:bg-surface-900/40">
+  <div class="container-page py-16 md:py-24">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-12 md:gap-8">
       <div class="col-span-2 md:col-span-1">
-        <a href="/" class="flex items-center gap-2 font-semibold text-lg tracking-tight text-surface-900 dark:text-surface-50">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="text-brand-500">
-            <rect x="2" y="2" width="8" height="8" rx="2" fill="currentColor" opacity="0.8" />
-            <rect x="14" y="2" width="8" height="8" rx="2" fill="currentColor" opacity="0.5" />
-            <rect x="2" y="14" width="8" height="8" rx="2" fill="currentColor" opacity="0.5" />
-            <rect x="14" y="14" width="8" height="8" rx="2" fill="currentColor" opacity="0.3" />
-          </svg>
-          Awesome Illustrations
+        <a href="/" class="group inline-flex items-center gap-2.5">
+          <div class="relative w-7 h-7">
+            <div class="absolute inset-0 rounded-lg bg-gradient-to-br from-brand-400 via-brand-500 to-brand-600"></div>
+            <div class="absolute inset-[3px] rounded-[5px] bg-surface-50 dark:bg-surface-900 flex items-center justify-center">
+              <svg width="12" height="12" viewBox="0 0 14 14" fill="none" class="text-brand-500">
+                <circle cx="5" cy="5" r="3.5" stroke="currentColor" stroke-width="1.5" fill="none" />
+                <circle cx="9" cy="9" r="3.5" stroke="currentColor" stroke-width="1.5" fill="none" opacity="0.5" />
+              </svg>
+            </div>
+          </div>
+          <span class="font-display text-lg text-surface-900 dark:text-surface-50 font-semibold">Awesome Illustrations</span>
         </a>
-        <p class="mt-3 text-sm text-surface-500 dark:text-surface-400 leading-relaxed">
-          Curated directory for finding high-quality illustration resources. We help you discover, compare, and choose.
+        <p class="mt-5 text-sm text-surface-400 dark:text-surface-500 leading-relaxed max-w-[18rem]">
+          A curated discovery tool for illustration resources. Not a marketplace — a guide to help you find and compare.
         </p>
       </div>
 
       {Object.entries(footerLinks).map(([heading, links]) => (
         <div>
-          <h3 class="text-sm font-semibold text-surface-900 dark:text-surface-100 mb-3">{heading}</h3>
-          <ul class="space-y-2">
+          <h3 class="text-[0.6875rem] font-semibold text-surface-400 dark:text-surface-500 uppercase tracking-[0.15em] mb-5">{heading}</h3>
+          <ul class="space-y-3">
             {links.map(({ href, label }) => (
               <li>
                 <a
                   href={href}
-                  class="text-sm text-surface-500 dark:text-surface-400 hover:text-brand-600 dark:hover:text-brand-400 transition-colors"
+                  class="text-[0.8125rem] text-surface-500 dark:text-surface-400 hover:text-surface-900 dark:hover:text-surface-100 transition-colors"
                   {...(href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                 >
                   {label}
@@ -63,12 +66,12 @@ const footerLinks = {
       ))}
     </div>
 
-    <div class="mt-10 pt-6 border-t border-surface-200 dark:border-surface-800 flex flex-col sm:flex-row items-center justify-between gap-3">
+    <div class="mt-16 pt-6 border-t border-surface-200/40 dark:border-surface-800/40 flex flex-col sm:flex-row items-center justify-between gap-3">
       <p class="text-xs text-surface-400 dark:text-surface-500">
-        &copy; {currentYear} Awesome Illustrations. Open source under MIT license.
+        &copy; {currentYear} Awesome Illustrations &middot; Open source under MIT
       </p>
-      <p class="text-xs text-surface-400 dark:text-surface-500">
-        Not a marketplace. A curated discovery tool.
+      <p class="text-xs text-surface-300 dark:text-surface-600 font-display font-medium tracking-wide">
+        Curated, not generated.
       </p>
     </div>
   </div>
