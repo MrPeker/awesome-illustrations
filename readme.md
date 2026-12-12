@@ -30,6 +30,7 @@ Completely free illustration sets for your next amazing thing
 - [Designs.ai Graphicmaker](https://designs.ai/graphicmaker) - Browse to find SVG images suitable for your design needs. Change the colors easily to show your brand identity.
 - [Story Set](https://storyset.com/) - Edit and animate customizable illustrations to enhance your projects totally free.
 - [Flowbite Illustrations](https://flowbite.com/illustrations/) - Open-source collection of 3D styles SVG illustrations available in dark and light mode
+- [Tattoo Stencil Online](https://tattoostencilonline.com/printable-tattoo-stencils) - 100 free printable fine-line flash illustrations and a browser-based photo-to-stencil thermal PDF converter
 
 ## Freemium Illustrations
 
