@@ -74,6 +74,7 @@ Various things which you will be happy to discover
 - [Lottie](https://airbnb.design/lottie) - Lottie is an multi-platform library that renders After Effects animations in real time, allowing apps to use animations as easily as they use static images
 - [LottieFiles](https://lottiefiles.com) - A collection of animations designed for Lottie
 - [Neural Network-Generated Illustrations](https://ai.googleblog.com/2017/05/neural-network-generated-illustrations.html) - AI generated illustrations for Allo from Google
+- [DrawMini](https://drawmini.com) - Free Paint-style drawing app in the browser for people without Windows, including Chromebooks. No account, local autosave, PNG export.
 
 ## Contribute
 
