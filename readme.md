@@ -21,6 +21,7 @@ Completely free illustration sets for your next amazing thing
 
 - [404 Illustrations](https://error404.fun) - Royalty free catchy illustrations for perfect 404 pages
 - [Black Illustrations](https://blackillustrations.com) - Beautiful illustrations of black people for your next project
+- [FamilyStories Avatars](https://github.com/vedadtaranin/familystories-avatars) - Mix and match Open Peeps portraits with 102 additional hairstyles, head coverings, glasses and facial hair options (CC BY 4.0 for additions)
 - [Humaaans](https://www.humaaans.com) - Mix-&-match illustrations of people with a design library
 - [illlustrations](https://illlustrations.co) - 100 awesome open-source illustrations also including COVID & WFH for your next project
 - [Illustration Gallery](https://www.manypixels.co/gallery) - A huge collection of royalty-free illustrations to power up your projects
