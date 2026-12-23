@@ -1,0 +1,30 @@
+name: Suggest a library
+description: Send a link. We check the library and add it.
+title: 'Library: '
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License page
+      description: The page that says how people can use the illustrations.
+      placeholder: https://
+  - type: textarea
+    id: reason
+    attributes:
+      label: What is different about it?
+      description: For example the style, the subject, or the file formats.
+  - type: checkboxes
+    id: details
+    attributes:
+      label: Details
+      options:
+        - label: I made this library or work on it.
+        - label: Some or all of the illustrations are made with AI.
+        - label: I own the artwork, and the directory can show one sample of it.

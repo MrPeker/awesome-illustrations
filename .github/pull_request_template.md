@@ -1,0 +1,4 @@
+- [ ] The library has its own YAML file in `src/data/resources/`.
+- [ ] I read the license page, and the license fields match it.
+- [ ] If AI made the artwork, `aiUse` says so.
+- [ ] I ran `npm run readme` and `npm test`.

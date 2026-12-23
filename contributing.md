@@ -1,25 +1,60 @@
 # Contribution Guidelines
 
-Please note that this project is released with a
-[Contributor Code of Conduct](code-of-conduct.md). By participating in this
-project you agree to abide by its terms.
+This project has a [Contributor Code of Conduct](code-of-conduct.md). By taking
+part, you agree to its terms.
 
----
+## Suggest a library without code
 
-Ensure your pull request adheres to the following guidelines:
+Open a [library suggestion](https://github.com/MrPeker/awesome-illustrations/issues/new?template=library.yml)
+and send the link. We check it and add it.
 
-- Make sure you take care of this
-- And this as well
-- And don't forget to check this
+## Add a library yourself
 
-Thank you for your suggestions!
+The website and the list in `readme.md` use the same data: one YAML file for each
+library in `src/data/resources/`. Do not edit the list in `readme.md` by hand.
 
+1. Copy a similar file, for example `src/data/resources/open-peeps.yaml`. Name it `<slug>.yaml`.
+2. Fill in the fields. `src/content.config.ts` lists each field and its allowed values.
+3. Read the license page of the library. Set `license`, `commercialUse`, and
+   `attributionRequired` from that page.
+4. Set `aiUse` to `assisted` or `generated` if AI made the artwork.
+5. Add a sample only if the license allows it (see below).
+6. Run the checks:
 
-## Updating your PR
+```bash
+npm install
+npm run readme
+npm test
+npm run build
+```
 
-A lot of times, making a PR adhere to the standards above can be difficult.
-If the maintainers notice anything that we'd like changed, we'll ask you to
-edit your PR before we merge it. There's no need to open a new PR, just edit
-the existing one. If you're not sure how to do that,
-[here is a guide](https://github.com/RichardLitt/knowledge/blob/master/github/amending-a-commit-guide.md)
-on the different ways you can update your PR so that we can merge it.
+### Samples
+
+A sample is one piece of artwork from the library, not a screenshot of its website.
+
+| Field | Value |
+|---|---|
+| `sampleImage` | `/samples/<slug>.webp`, 900 px or less on the longest side |
+| `sampleAlt` | A short description of the picture |
+| `sampleFit` | `contain` for artwork on white, `cover` for artwork that fills the frame |
+| `sampleCredit` | The credit line, if the license asks for one |
+| `accent` | A light background color. Black text must be readable on it |
+
+If the license does not allow a sample, leave these fields out. The site then shows the
+name of the library.
+
+### What we accept
+
+- The site is online and offers illustrations, not only icons or UI kits.
+- The price and the license are on the site.
+- The library is different from the ones in the list.
+
+## Maintenance
+
+| Command | What it does |
+|---|---|
+| `npm run links` | Checks every link. It also runs each Monday and opens an issue if a link is broken |
+| `npm run screenshots -- <slug>` | Captures the website preview of a library |
+| `npm run deploy` | Builds the site and deploys it to Cloudflare Workers |
+
+To hide a library, set `status` to `needs-review` or `archived`. Do not delete the file.
