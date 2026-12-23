@@ -23,6 +23,7 @@ Completely free illustration sets for your next amazing thing
 - [Humaaans](https://www.humaaans.com) - Mix-&-match illustrations of people with a design library
 - [illlustrations](https://illlustrations.co) - 100 awesome open-source illustrations also including COVID & WFH for your next project
 - [Illustration Gallery](https://www.manypixels.co/gallery) - A huge collection of royalty-free illustrations to power up your projects
+- [Pastelki](https://pastelki.club) - MIT licensed library of calm, flat SVG illustrations for children aged 2-6 (animals, food, vehicles, space and more), also on [GitHub](https://github.com/tobob/pastelki-assets)
 - [unDraw Illustrations](https://undraw.co/illustrations) - MIT licensed constantly updated collection of beautiful svg illustrations
 - [Designs.ai Graphicmaker](https://designs.ai/graphicmaker) - Browse to find SVG images suitable for your design needs. Change the colors easily to show your brand identity.
 - [Story Set](https://storyset.com/) - Edit and animate customizable illustrations to enhance your projects totally free.
