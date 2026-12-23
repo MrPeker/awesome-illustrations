@@ -1,65 +1,18 @@
 ---
-import { getCollection } from 'astro:content';
-import PageLayout from '@/layouts/PageLayout.astro';
+import PageIntro from '@/components/PageIntro.astro';
 import { CompareView } from '@/components/interactive/CompareView';
-import type { Resource } from '@/lib/types';
+import PageLayout from '@/layouts/PageLayout.astro';
+import { getActiveResources } from '@/lib/resources';
 
-const allResources = await getCollection('resources');
-
-const resources: Resource[] = allResources
-  .filter((r) => r.data.status === 'active')
-  .map((r) => ({
-    id: r.id,
-    name: r.data.name,
-    url: r.data.url,
-    slug: r.data.slug,
-    pitch: r.data.pitch,
-    summary: r.data.summary,
-    status: r.data.status,
-    priceModel: r.data.priceModel,
-    pricingNotes: r.data.pricingNotes,
-    license: r.data.license,
-    commercialUse: r.data.commercialUse,
-    attributionRequired: r.data.attributionRequired,
-    type: r.data.type,
-    formats: r.data.formats,
-    customization: r.data.customization,
-    styleTags: r.data.styleTags,
-    useCases: r.data.useCases,
-    workflows: r.data.workflows,
-    animationSupport: r.data.animationSupport,
-    threeDSupport: r.data.threeDSupport,
-    figmaSupport: r.data.figmaSupport,
-    sourceFilesAvailable: r.data.sourceFilesAvailable,
-    bestFor: r.data.bestFor,
-    watchOut: r.data.watchOut,
-    verdict: r.data.verdict,
-    previewImage: r.data.previewImage,
-    previewAlt: r.data.previewAlt,
-    lastVerified: r.data.lastVerified.toISOString(),
-    linkHealthy: r.data.linkHealthy,
-    pricingVerified: r.data.pricingVerified,
-    licenseVerified: r.data.licenseVerified,
-    alternatives: r.data.alternatives,
-    dateAdded: r.data.dateAdded.toISOString(),
-    submitterNote: r.data.submitterNote,
-  }));
+const resources = await getActiveResources();
 ---
 
 <PageLayout
-  title="Compare Resources"
-  description="Compare illustration resources side by side — pricing, licensing, formats, and more."
+  title="Compare illustration libraries"
+  description="Compare up to four illustration libraries side by side: price, license, formats, and limits."
 >
-  <section class="container-page py-14 md:py-20">
-    <div class="mb-10">
-      <h1 class="font-display text-4xl md:text-5xl text-surface-900 dark:text-surface-50 font-bold tracking-tight">
-        Compare resources
-      </h1>
-      <p class="mt-2 text-surface-500 dark:text-surface-400 text-lg font-light">
-        Select up to 4 resources to compare side by side. Pricing, licensing, formats, and editorial notes.
-      </p>
-    </div>
-
+  <section class="container-page pb-20">
+    <PageIntro title="Compare libraries">Choose up to four libraries. The table shows price, license, formats, and limits side by side.</PageIntro>
     <CompareView client:load resources={resources} />
   </section>
 </PageLayout>

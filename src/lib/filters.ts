@@ -44,6 +44,9 @@ export function applyFilters(
   if (filters.figmaSupport === true) {
     result = result.filter((r) => r.figmaSupport);
   }
+  if (filters.noCreditNeeded === true) {
+    result = result.filter((r) => !r.attributionRequired);
+  }
 
   return sortResources(result, filters.sort);
 }
@@ -102,6 +105,7 @@ export function filtersToParams(filters: FilterState): string {
   if (filters.animationSupport === true) params.set('animated', '1');
   if (filters.threeDSupport === true) params.set('3d', '1');
   if (filters.figmaSupport === true) params.set('figma', '1');
+  if (filters.noCreditNeeded === true) params.set('nocredit', '1');
 
   return params.toString();
 }
@@ -122,7 +126,21 @@ export function paramsToFilters(search: string): FilterState {
     animationSupport: params.get('animated') === '1' ? true : null,
     threeDSupport: params.get('3d') === '1' ? true : null,
     figmaSupport: params.get('figma') === '1' ? true : null,
+    noCreditNeeded: params.get('nocredit') === '1' ? true : null,
   };
+}
+
+export const MAX_COMPARED_RESOURCES = 4;
+
+export function slugsToParams(slugs: string[]): string {
+  return slugs.length ? new URLSearchParams({ slugs: slugs.join(',') }).toString() : '';
+}
+
+export function paramsToSlugs(search: string, knownSlugs: string[]): string[] {
+  const requested = new URLSearchParams(search).get('slugs')?.split(',') ?? [];
+  return [...new Set(requested)]
+    .filter((slug) => knownSlugs.includes(slug))
+    .slice(0, MAX_COMPARED_RESOURCES);
 }
 
 export function getActiveFilterCount(filters: FilterState): number {
@@ -137,5 +155,6 @@ export function getActiveFilterCount(filters: FilterState): number {
   if (filters.animationSupport === true) count++;
   if (filters.threeDSupport === true) count++;
   if (filters.figmaSupport === true) count++;
+  if (filters.noCreditNeeded === true) count++;
   return count;
 }

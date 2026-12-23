@@ -1,78 +1,29 @@
 ---
-import { getCollection } from 'astro:content';
+import PageIntro from '@/components/PageIntro.astro';
+import SubmitBand from '@/components/SubmitBand.astro';
+import { ResourceCard } from '@/components/interactive/ResourceCard';
 import PageLayout from '@/layouts/PageLayout.astro';
-import Card from '@/components/ui/Card.astro';
+import { dateLabel } from '@/lib/labels';
+import { getActiveResources } from '@/lib/resources';
 
-const allResources = await getCollection('resources');
+const RECENT_DATES = 2;
 
-const active = allResources
-  .filter((r) => r.data.status === 'active')
-  .sort((a, b) => new Date(b.data.dateAdded).getTime() - new Date(a.data.dateAdded).getTime());
-
-const recentlyVerified = [...allResources]
-  .filter((r) => r.data.status === 'active')
-  .sort((a, b) => new Date(b.data.lastVerified).getTime() - new Date(a.data.lastVerified).getTime())
-  .slice(0, 8);
+const resources = await getActiveResources();
+const byDate = Map.groupBy(resources, ({ dateAdded }) => dateAdded);
+const recentGroups = [...byDate].sort(([a], [b]) => b.localeCompare(a)).slice(0, RECENT_DATES);
 ---
 
-<PageLayout
-  title="What's New"
-  description="Recently added and recently verified illustration resources."
->
-  <section class="container-page py-14 md:py-20">
-    <div class="mb-10">
-      <h1 class="font-display text-4xl md:text-5xl text-surface-900 dark:text-surface-50 font-bold tracking-tight">
-        What's new
-      </h1>
-      <p class="mt-2 text-surface-500 dark:text-surface-400 text-lg font-light">
-        The latest additions and recently verified resources.
-      </p>
-    </div>
-
-    <div class="mb-20">
-      <h2 class="font-display text-2xl text-surface-900 dark:text-surface-50 font-bold tracking-tight mb-6">Recently added</h2>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
-        {active.slice(0, 9).map((resource) => (
-          <Card
-            name={resource.data.name}
-            slug={resource.data.slug}
-            pitch={resource.data.pitch}
-            priceModel={resource.data.priceModel}
-            formats={resource.data.formats}
-            styleTags={resource.data.styleTags}
-            bestFor={resource.data.bestFor}
-            previewImage={resource.data.previewImage}
-            previewAlt={resource.data.previewAlt}
-            animationSupport={resource.data.animationSupport}
-            threeDSupport={resource.data.threeDSupport}
-            figmaSupport={resource.data.figmaSupport}
-            commercialUse={resource.data.commercialUse}
-          />
-        ))}
+<PageLayout title="New libraries" description="The newest illustration libraries in the directory.">
+  <section class="container-page pb-20">
+    <PageIntro title="New libraries">The newest additions, with the date we checked and added them.</PageIntro>
+    {recentGroups.map(([date, libraries]) => (
+      <div class="mb-16">
+        <h2 class="display mb-6 border-t border-line pt-4 text-3xl">{dateLabel(date)}</h2>
+        <div class="grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          {libraries.map((resource) => <ResourceCard resource={resource} />)}
+        </div>
       </div>
-    </div>
-
-    <div>
-      <h2 class="font-display text-2xl text-surface-900 dark:text-surface-50 font-bold tracking-tight mb-6">Recently verified</h2>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5">
-        {recentlyVerified.map((resource) => (
-          <Card
-            name={resource.data.name}
-            slug={resource.data.slug}
-            pitch={resource.data.pitch}
-            priceModel={resource.data.priceModel}
-            formats={resource.data.formats}
-            styleTags={resource.data.styleTags}
-            bestFor={resource.data.bestFor}
-            previewImage={resource.data.previewImage}
-            previewAlt={resource.data.previewAlt}
-            animationSupport={resource.data.animationSupport}
-            threeDSupport={resource.data.threeDSupport}
-            figmaSupport={resource.data.figmaSupport}
-            commercialUse={resource.data.commercialUse}
-          />
-        ))}
-      </div>
-    </div>
+    ))}
   </section>
+  <SubmitBand />
 </PageLayout>

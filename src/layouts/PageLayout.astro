@@ -13,8 +13,9 @@ const { title, description, ogImage } = Astro.props;
 ---
 
 <BaseLayout title={title} description={description} ogImage={ogImage}>
+  <a href="#main" class="btn sr-only z-10 focus:not-sr-only focus:absolute focus:left-4 focus:top-3">Skip to content</a>
   <Header />
-  <main class="flex-1">
+  <main id="main" class="flex-1">
     <slot />
   </main>
   <Footer />

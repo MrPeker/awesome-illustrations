@@ -1,0 +1,54 @@
+name: Illos
+url: https://illos.dev
+slug: illos
+pitch: "Animated SVG illustrations, templates, and components for product and developer sites."
+summary: "Illos is a library of technical illustrations for product sites: isometric servers, charts, interface parts, and an interactive globe. Each item is a plain SVG or a React component, so it needs no animation player. A free set covers personal and commercial work. A one-time payment opens the full library, more styles, and skills for coding agents."
+status: active
+
+priceModel: freemium
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: animated-illustration
+formats:
+  - svg
+customization: editable-vector
+styleTags:
+  - isometric
+  - geometric
+  - high-contrast
+useCases:
+  - saas
+  - ai-devtools
+  - landing-page
+  - hero
+  - startup
+workflows:
+  - landing-page
+  - developer-ready
+  - web-app
+
+animationSupport: true
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: true
+
+bestFor: "Developer tools and SaaS sites that want animated technical graphics without a Lottie player."
+watchOut: "The look is dark and technical. Many of the larger pieces need the paid plan."
+verdict: "A strong choice for developer products. The animated SVG files stay small and easy to edit."
+
+# No sample: the site's terms do not allow it.
+accent: "#7fe6d2"
+pricingNotes: "87 illustrations are free. A one-time payment opens the full library."
+
+lastVerified: 2026-12-22
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - shape-so
+  - lottiefiles
+  - flowbite-illustrations
+dateAdded: 2026-12-22

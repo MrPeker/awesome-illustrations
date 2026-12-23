@@ -50,7 +50,12 @@ verdict: One of the best free illustration galleries thanks to its size, searcha
 previewImage: /previews/manypixels-gallery.png
 previewAlt: A collection of flat-style vector illustrations with customizable colors
 
-lastVerified: 2026-03-14
+sampleImage: /samples/manypixels-gallery.webp
+sampleAlt: Person cheering beside a giant open envelope
+sampleFit: contain
+accent: "#d9c8ff"
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true

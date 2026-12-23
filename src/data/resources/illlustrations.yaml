@@ -1,17 +1,16 @@
 name: illlustrations
 url: https://illlustrations.co
 slug: illlustrations
-pitch: 100 beautiful open-source illustrations in a consistent hand-drawn style, free for any project.
+pitch: 120+ free CC0 illustrations in a consistent hand-drawn style, plus paid Pro packs.
 summary: >
-  illlustrations (with three Ls) offers a set of 100 open-source illustrations covering a wide
-  range of everyday topics including technology, work-from-home, COVID-related scenes, and general
-  lifestyle. The illustrations feature a distinctive hand-drawn aesthetic with bold outlines and
-  warm color palettes. Assets are available in SVG, PNG, and AI formats. The entire collection is
-  MIT-licensed and free for both personal and commercial use without attribution.
+  illlustrations (with three Ls) started as a challenge to draw 100 illustrations in 100 days. The
+  original set now has more than 120 drawings of objects, work scenes, and technology in one
+  hand-drawn style. These files are in the public domain under CC0, so you can use and change them
+  without credit. The site also sells newer packs and a character builder under its own license.
 status: active
 
-priceModel: free
-license: MIT
+priceModel: freemium
+license: CC0
 commercialUse: true
 attributionRequired: false
 
@@ -44,12 +43,18 @@ sourceFilesAvailable: true
 
 bestFor: Developers and designers who want a consistent, hand-drawn illustration set they can drop in quickly with zero licensing worries.
 watchOut: Fixed set of 100 illustrations with no customization. The hand-drawn style may not fit every brand identity.
-verdict: A solid free collection with a charming hand-drawn style. The MIT license and AI source files make it especially developer-friendly.
+verdict: A solid free set with a charming hand-drawn style. The CC0 files are easy to use anywhere. Check the license of each Pro pack.
 
 previewImage: /previews/illlustrations.png
 previewAlt: Hand-drawn illustration of a person working at a desk with a laptop
 
-lastVerified: 2026-03-14
+sampleImage: /samples/illlustrations.webp
+sampleAlt: Coffee, pencils and color swatches seen from above
+sampleFit: cover
+accent: "#fbbf2d"
+pricingNotes: "The original 120+ illustrations are free under CC0. Pro packs have their own license and start at $8 per month."
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true

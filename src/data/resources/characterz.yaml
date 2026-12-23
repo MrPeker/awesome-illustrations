@@ -51,7 +51,12 @@ verdict: The most comprehensive 3D character library available. The diversity an
 previewImage: /previews/characterz.png
 previewAlt: Diverse 3D character illustrations with various body types, outfits, and poses
 
-lastVerified: 2026-03-14
+sampleImage: /samples/characterz.webp
+sampleAlt: Group of 3D cartoon grandparents
+sampleFit: cover
+accent: "#bfe3b4"
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true
@@ -61,4 +66,4 @@ alternatives:
   - illustrationz
   - handz
   - robotz
-dateAdded: 2020-05-12
+dateAdded: 2026-03-13

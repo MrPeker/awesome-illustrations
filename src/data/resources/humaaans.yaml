@@ -52,7 +52,12 @@ verdict: A gold-standard free modular illustration library. The mix-and-match sy
 previewImage: /previews/humaaans.png
 previewAlt: Modular mix-and-match illustration of diverse people in various poses
 
-lastVerified: 2026-03-14
+sampleImage: /samples/humaaans.webp
+sampleAlt: Three flat figures walking
+sampleFit: contain
+accent: "#ffb3d1"
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true

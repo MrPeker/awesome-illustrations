@@ -1,5 +1,5 @@
 name: Black Illustrations
-url: https://blackillustrations.com
+url: https://www.blackillustrations.com
 slug: black-illustrations
 pitch: Beautiful, diverse illustrations of Black people for digital products, websites, and marketing materials.
 summary: >
@@ -10,7 +10,7 @@ summary: >
   work well for hero sections, onboarding flows, and marketing pages.
 status: active
 
-priceModel: free
+priceModel: freemium
 license: custom-commercial
 commercialUse: true
 attributionRequired: false
@@ -18,7 +18,8 @@ attributionRequired: false
 type: 2d-illustration
 formats:
   - png
-  - svg
+  - jpg
+  - ai-sketch-source
 customization: none
 styleTags:
   - character-driven
@@ -38,7 +39,7 @@ workflows:
 animationSupport: false
 threeDSupport: false
 figmaSupport: false
-sourceFilesAvailable: false
+sourceFilesAvailable: true
 
 bestFor: Teams seeking authentic, inclusive representation of Black people in their products and marketing.
 watchOut: Limited number of free illustrations; premium packs required for full breadth. No vector source files in free tier.
@@ -47,7 +48,13 @@ verdict: An important resource for inclusive design. The quality is high and the
 previewImage: /previews/black-illustrations.png
 previewAlt: Illustration of Black professionals in a modern workplace setting
 
-lastVerified: 2026-03-14
+sampleImage: /samples/black-illustrations.webp
+sampleAlt: Four flat scenes of Black people at home, at work and dressing up
+sampleFit: contain
+accent: "#ffe3a3"
+pricingNotes: "Some packs are free. Other packs start at $28, or $89 per quarter for all of them."
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true

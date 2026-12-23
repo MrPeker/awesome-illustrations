@@ -14,11 +14,12 @@ status: active
 priceModel: freemium
 license: custom-commercial
 commercialUse: true
-attributionRequired: false
+attributionRequired: true
 
 type: 2d-illustration
 formats:
   - png
+  - svg
 customization: none
 styleTags:
   - hand-drawn
@@ -42,13 +43,20 @@ figmaSupport: false
 sourceFilesAvailable: false
 
 bestFor: Creative brands and editorial projects that want to break away from generic, corporate illustration styles.
-watchOut: Very distinctive style that polarizes; not suitable for conservative or corporate brands. Free set is small.
+watchOut: The style is very distinctive and does not suit conservative brands. The free set is small and needs a credit link.
 verdict: A breath of fresh air in the illustration world. If the surrealist style fits your brand, nothing else compares.
 
 previewImage: /previews/absurd-design.png
 previewAlt: A surrealist hand-drawn illustration with impossible geometry and dreamlike elements
 
-lastVerified: 2026-03-14
+sampleImage: /samples/absurd-design.webp
+sampleAlt: Scribbled ink drawing of a long-necked bird
+sampleFit: contain
+accent: "#d3dbec"
+sampleCredit: "Illustration(s) from absurd.design"
+pricingNotes: "The free set needs a credit link. Members do not need to give credit."
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true

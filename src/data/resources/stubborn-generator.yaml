@@ -9,7 +9,7 @@ summary: >
   modern style. You can customize colors and export the result as SVG or PNG. The tool is free
   to use, though the related premium illustration pack (Stubborn Illustrations) offers pre-built
   scenes using the same character system.
-status: active
+status: archived
 
 priceModel: free
 license: custom-commercial
@@ -48,8 +48,8 @@ verdict: A fun, fast way to generate unique character illustrations for free. Pa
 previewImage: /previews/stubborn-generator.png
 previewAlt: Browser-based character generator showing a customizable illustrated person
 
-lastVerified: 2026-03-14
-linkHealthy: true
+lastVerified: 2026-12-22
+linkHealthy: false
 pricingVerified: true
 licenseVerified: true
 

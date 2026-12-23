@@ -20,6 +20,7 @@ type: animated-illustration
 formats:
   - png
   - gif
+  - mov
   - blender-3d-source
 customization: full-3d-editing
 styleTags:
@@ -47,7 +48,12 @@ verdict: A polished 3D emoji set with nice animations. The Blender source files 
 previewImage: /previews/emojiz.png
 previewAlt: Animated 3D emoji with glossy materials showing various expressions
 
-lastVerified: 2026-03-14
+sampleImage: /samples/emojiz.webp
+sampleAlt: 3D party emoji with a purple hat
+sampleFit: cover
+accent: "#f3e2b8"
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true
@@ -56,4 +62,4 @@ alternatives:
   - iconz
   - illustrationz
   - handz
-dateAdded: 2020-05-12
+dateAdded: 2026-03-13

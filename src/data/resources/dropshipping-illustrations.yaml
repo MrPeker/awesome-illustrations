@@ -21,9 +21,8 @@ type: animated-illustration
 formats:
   - svg
   - png
+  - gif
   - lottie-json
-  - figma
-  - ai-sketch-source
 customization: editable-vector
 styleTags:
   - playful
@@ -42,7 +41,7 @@ workflows:
 
 animationSupport: true
 threeDSupport: false
-figmaSupport: true
+figmaSupport: false
 sourceFilesAvailable: true
 
 bestFor: E-commerce and dropshipping businesses that need animated illustrations matching their domain perfectly.
@@ -52,7 +51,12 @@ verdict: A well-targeted pack for e-commerce projects. The included animations a
 previewImage: /previews/dropshipping-illustrations.png
 previewAlt: Animated illustrations showing e-commerce scenes like shopping and delivery
 
-lastVerified: 2026-03-14
+sampleImage: /samples/dropshipping-illustrations.webp
+sampleAlt: Line drawing of a checklist beside two shopping bags
+sampleFit: contain
+accent: "#ffd6c9"
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true

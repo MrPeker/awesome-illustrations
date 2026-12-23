@@ -15,6 +15,7 @@ status: active
 priceModel: freemium
 license: custom-commercial
 commercialUse: true
+commercialUseNote: Only with the Pro plan
 attributionRequired: false
 
 type: icon-illustration-hybrid
@@ -47,13 +48,17 @@ figmaSupport: false
 sourceFilesAvailable: false
 
 bestFor: Frontend developers who want icons and illustrations that export directly to React components or Lottie animations.
-watchOut: Free tier is limited. The geometric style leans more toward icons than full-scene illustrations.
+watchOut: The free plan is for personal projects only, and it has only PNG files. The geometric style is closer to icons than to full scenes.
 verdict: A uniquely developer-focused resource. The React and Lottie export paths are a genuine differentiator over traditional illustration libraries.
 
 previewImage: /previews/shape-so.png
 previewAlt: A grid of geometric icons and illustrations with color customization options
 
-lastVerified: 2026-03-14
+# No sample: the site's terms do not allow it.
+accent: "#c4ccff"
+pricingNotes: "The free plan has PNG files for personal use only. Commercial use needs Pro, from $59 per year."
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true

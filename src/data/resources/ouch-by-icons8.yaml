@@ -1,5 +1,5 @@
 name: Ouch! by Icons8
-url: https://icons8.com/ouch
+url: https://icons8.com/illustrations
 slug: ouch-by-icons8
 pitch: Stylish, curated illustration packs by professional artists for better UX, from the Icons8 team.
 summary: >
@@ -20,6 +20,7 @@ type: 2d-illustration
 formats:
   - svg
   - png
+  - lottie-json
 customization: none
 styleTags:
   - playful
@@ -50,7 +51,14 @@ verdict: High-quality curated illustrations with strong art direction. The attri
 previewImage: /previews/ouch-by-icons8.png
 previewAlt: A curated collection of stylish illustrations in various artistic styles
 
-lastVerified: 2026-03-14
+sampleImage: /samples/ouch-by-icons8.webp
+sampleAlt: Three illustrations in different 3D and flat styles
+sampleFit: cover
+accent: "#ffc9b8"
+sampleCredit: "Illustrations by Icons8 (icons8.com)"
+pricingNotes: "Free with a link to icons8.com. A paid plan removes the link."
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true

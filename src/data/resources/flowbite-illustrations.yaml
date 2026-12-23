@@ -14,11 +14,13 @@ status: active
 priceModel: free
 license: MIT
 commercialUse: true
-attributionRequired: false
+attributionRequired: true
 
 type: 2d-illustration
 formats:
   - svg
+  - png
+  - figma
 customization: color-swap
 styleTags:
   - soft-3d
@@ -40,7 +42,7 @@ workflows:
 
 animationSupport: false
 threeDSupport: false
-figmaSupport: false
+figmaSupport: true
 sourceFilesAvailable: false
 
 bestFor: Tailwind CSS and Flowbite users who want dark/light mode illustrations that match their design system out of the box.
@@ -50,7 +52,13 @@ verdict: A well-executed free set, especially valuable for Tailwind-based projec
 previewImage: /previews/flowbite-illustrations.png
 previewAlt: 3D-style SVG illustrations shown in both dark and light mode variants
 
-lastVerified: 2026-03-14
+sampleImage: /samples/flowbite-illustrations.webp
+sampleAlt: Two people about to join a giant plug and socket
+sampleFit: contain
+accent: "#c5d8ff"
+sampleCredit: "Illustration from Flowbite, MIT license"
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true
@@ -59,4 +67,4 @@ alternatives:
   - undraw
   - manypixels-gallery
   - handz
-dateAdded: 2020-05-12
+dateAdded: 2025-02-21

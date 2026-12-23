@@ -1,18 +1,18 @@
 name: unDraw
 url: https://undraw.co/illustrations
 slug: undraw
-pitch: MIT-licensed, constantly updated collection of beautiful SVG illustrations with on-page color customization.
+pitch: Free, constantly updated collection of beautiful SVG illustrations with on-page color customization.
 summary: >
-  unDraw by Katerina Limpitsouni is one of the most popular open-source illustration libraries on
+  unDraw by Katerina Limpitsouni is one of the most popular free illustration libraries on
   the web. It offers a continuously growing collection of SVG illustrations covering hundreds of
   concepts from technology and business to everyday life. The key feature is real-time color
   customization directly on the website, letting you match your brand palette before downloading.
-  All illustrations are MIT-licensed, meaning full commercial use with no attribution required.
+  Commercial use is free with no attribution, but the license forbids redistribution in packs.
   The consistent flat art style ensures visual harmony when using multiple illustrations together.
 status: active
 
 priceModel: free
-license: MIT
+license: custom-commercial
 commercialUse: true
 attributionRequired: false
 
@@ -49,14 +49,19 @@ threeDSupport: false
 figmaSupport: false
 sourceFilesAvailable: false
 
-bestFor: Developers and startups who want a massive, free, MIT-licensed illustration library with instant color theming.
+bestFor: Developers and startups who want a massive, free illustration library with instant color theming.
 watchOut: Extremely popular, so your site may look similar to thousands of others. The flat style is recognizable at a glance.
-verdict: The gold standard for free SVG illustrations. The MIT license, constant updates, and color picker make it hard to beat for most use cases.
+verdict: The gold standard for free SVG illustrations. The permissive license, constant updates, and color picker make it hard to beat for most use cases.
 
 previewImage: /previews/undraw.png
 previewAlt: A collection of flat-style SVG illustrations with customizable accent colors
 
-lastVerified: 2026-03-14
+sampleImage: /samples/undraw.webp
+sampleAlt: Woman with a laptop surrounded by social media icons
+sampleFit: contain
+accent: "#cdc9ff"
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true
@@ -66,5 +71,4 @@ alternatives:
   - storyset
   - humaaans
   - illlustrations
-  - 404-illustrations
 dateAdded: 2020-05-12

@@ -1,90 +1,58 @@
 ---
+import PageIntro from '@/components/PageIntro.astro';
+import SubmitBand from '@/components/SubmitBand.astro';
 import PageLayout from '@/layouts/PageLayout.astro';
+import { getActiveResources } from '@/lib/resources';
+
+const credits = (await getActiveResources()).filter(({ sampleCredit }) => sampleCredit);
+
+const criteria = [
+  { label: 'Quality', text: 'The drawings are good enough for a real product.' },
+  { label: 'Use', text: 'The library solves a real design or development need.' },
+  { label: 'Clear terms', text: 'The site states its price and its license.' },
+  { label: 'Difference', text: 'The library adds something the directory does not have.' },
+];
 ---
 
-<PageLayout
-  title="About & Methodology"
-  description="How we curate, verify, and maintain the Awesome Illustrations directory."
->
-  <section class="container-page py-14 md:py-20 max-w-3xl">
-    <h1 class="font-display text-4xl md:text-5xl text-surface-900 dark:text-surface-50 font-bold tracking-tight mb-3">
-      About & Methodology
-    </h1>
-    <p class="text-lg text-surface-500 dark:text-surface-400 leading-relaxed mb-14 font-light">
-      We do not host illustration files. We help you discover, compare, and choose the right sources faster.
-    </p>
+<PageLayout title="How we check libraries" description="How Awesome Illustrations selects, checks, and removes illustration libraries.">
+  <div class="container-page pb-20">
+    <PageIntro title="How we check libraries">We do not host illustration files. We show one sample of each library, state its terms, and link to the source.</PageIntro>
 
-    <div class="space-y-12">
-      <div>
-        <h2 class="font-display text-xl text-surface-900 dark:text-surface-50 font-semibold mb-3">Project story</h2>
-        <p class="text-surface-600 dark:text-surface-400 leading-relaxed">
-          Awesome Illustrations started as a curated awesome-list on GitHub — a simple README linking to illustration resources. As the design tool and asset landscape grew, a flat list became harder to navigate. This rebuild transforms the project into a structured discovery platform where every resource has verified metadata, editorial context, and clear comparison dimensions.
-        </p>
-      </div>
-
-      <div>
-        <h2 class="font-display text-xl text-surface-900 dark:text-surface-50 font-semibold mb-4">How resources are reviewed</h2>
-        <ul class="space-y-3 text-surface-600 dark:text-surface-400">
-          {[
-            'Every resource is manually visited and evaluated before inclusion',
-            'Pricing, licensing, and format information is verified against the source',
-            'Editorial notes are written to help real decision-making',
-            'Resources that become inactive or misleading are marked and eventually removed',
-          ].map((text) => (
-            <li class="flex items-start gap-3">
-              <span class="mt-[0.35rem] w-1.5 h-1.5 rounded-full bg-brand-500 shrink-0"></span>
-              <span>{text}</span>
-            </li>
+    <div class="grid gap-x-14 gap-y-12 lg:grid-cols-2">
+      <section>
+        <h2 class="display text-3xl">Before a library goes live</h2>
+        <p class="prose-width mt-4">We open the site, read the license page, and record the price, the license, the credit rules, and the file formats. If AI made the drawings, the library page says so.</p>
+      </section>
+      <section>
+        <h2 class="display text-3xl">After it goes live</h2>
+        <p class="prose-width mt-4">A script checks every link once a week and reports the broken ones. When a site closes or sends visitors somewhere else, we hide the library. Each library page shows the date of the last check.</p>
+      </section>
+      <section>
+        <h2 class="display text-3xl">What we look for</h2>
+        <dl class="mt-4 border-b border-line">
+          {criteria.map(({ label, text }) => (
+            <div class="grid grid-cols-[7.5rem_1fr] gap-4 border-t border-line py-3">
+              <dt class="font-bold">{label}</dt>
+              <dd>{text}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+      <section>
+        <h2 class="display text-3xl">The project</h2>
+        <p class="prose-width mt-4">Awesome Illustrations started in 2020 as a list on GitHub. The list and this site now use the same data, and anyone can suggest a change on <a href="https://github.com/MrPeker/awesome-illustrations" class="text-link">GitHub</a>.</p>
+        <p class="prose-width mt-4">Do you own a library and want to change or remove its sample? Open an issue on GitHub.</p>
+      </section>
+      <section>
+        <h2 class="display text-3xl">Artwork credits</h2>
+        <p class="prose-width mt-4">The style pictures on the home page come from Pastelki, Robotz, Open Peeps, Lottie, and Humaaans. We cut and scaled them to fit. These licenses ask for a credit line:</p>
+        <ul class="mt-4 border-b border-line">
+          {credits.map(({ slug, url, sampleCredit }) => (
+            <li class="border-t border-line py-3"><a href={url} rel="noopener" data-credit={slug} class="text-link">{sampleCredit}</a></li>
           ))}
         </ul>
-      </div>
-
-      <div>
-        <h2 class="font-display text-xl text-surface-900 dark:text-surface-50 font-semibold mb-4">Curation criteria</h2>
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          {[
-            { label: 'Quality', desc: 'Illustrations should meet a professional standard suitable for real products' },
-            { label: 'Usefulness', desc: 'The resource should solve a real design or development need' },
-            { label: 'Clarity', desc: 'Licensing and pricing must be clearly stated on the source website' },
-            { label: 'Distinctiveness', desc: 'Resources should be meaningfully different from existing entries' },
-          ].map(({ label, desc }) => (
-            <div class="p-4 rounded-xl bg-surface-50/70 dark:bg-surface-800/25 border border-surface-100 dark:border-surface-800/40">
-              <p class="text-sm font-semibold text-surface-800 dark:text-surface-200 mb-1">{label}</p>
-              <p class="text-sm text-surface-500 dark:text-surface-400 leading-relaxed">{desc}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-
-      <div>
-        <h2 class="font-display text-xl text-surface-900 dark:text-surface-50 font-semibold mb-4">Verification signals</h2>
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          {[
-            { label: 'Link healthy', desc: 'The resource URL loads successfully' },
-            { label: 'Pricing verified', desc: 'Price model matches the source' },
-            { label: 'License verified', desc: 'License type confirmed on source' },
-            { label: 'Last verified date', desc: 'When the entry was last checked' },
-          ].map(({ label, desc }) => (
-            <div class="flex items-start gap-3 p-4 rounded-xl bg-surface-50/70 dark:bg-surface-800/25 border border-surface-100 dark:border-surface-800/40">
-              <span class="mt-0.5 w-5 h-5 rounded-lg bg-emerald-50 dark:bg-emerald-900/15 flex items-center justify-center shrink-0">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-              </span>
-              <div>
-                <p class="text-sm font-semibold text-surface-800 dark:text-surface-200">{label}</p>
-                <p class="text-xs text-surface-500 dark:text-surface-400 mt-0.5">{desc}</p>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-
-      <div>
-        <h2 class="font-display text-xl text-surface-900 dark:text-surface-50 font-semibold mb-3">Open source</h2>
-        <p class="text-surface-600 dark:text-surface-400 leading-relaxed">
-          This project is open source under the MIT license. The directory content is contributed by the community and maintained by the project team. Contributions are welcome via
-          <a href="https://github.com/MrPeker/awesome-illustrations" target="_blank" rel="noopener noreferrer" class="text-brand-600 dark:text-brand-400 hover:underline font-medium">GitHub</a>.
-        </p>
-      </div>
+      </section>
     </div>
-  </section>
+  </div>
+  <SubmitBand />
 </PageLayout>

@@ -1,5 +1,5 @@
 name: Robotz
-url: https://threedee.design/cartoon-robot
+url: https://www.threedee.design/products/3d-models/cartoon-robot/
 slug: robotz
 pitch: Free modular 3D cartoon robot with customizable heads, bodies, and hands for playful tech projects.
 summary: >
@@ -11,7 +11,7 @@ summary: >
   Part of the ThreeDee Design family alongside Chibiz and other 3D packs.
 status: active
 
-priceModel: freemium
+priceModel: free
 license: custom-commercial
 commercialUse: true
 attributionRequired: false
@@ -19,6 +19,7 @@ attributionRequired: false
 type: 3d-illustration
 formats:
   - png
+  - figma
   - blender-3d-source
 customization: modular-composition
 styleTags:
@@ -37,7 +38,7 @@ workflows:
 
 animationSupport: false
 threeDSupport: true
-figmaSupport: false
+figmaSupport: true
 sourceFilesAvailable: true
 
 bestFor: Tech products and developer tools that want a friendly, playful 3D mascot character without commissioning custom art.
@@ -47,7 +48,12 @@ verdict: A fun, free 3D character that adds personality to tech products. The mo
 previewImage: /previews/robotz.png
 previewAlt: A customizable 3D cartoon robot with interchangeable parts
 
-lastVerified: 2026-03-14
+sampleImage: /samples/robotz.webp
+sampleAlt: 3D cartoon people and a white robot at a wall of screens
+sampleFit: cover
+accent: "#c9b6ff"
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true
@@ -56,4 +62,4 @@ alternatives:
   - chibiz
   - characterz
   - handz
-dateAdded: 2020-05-12
+dateAdded: 2026-03-13

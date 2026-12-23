@@ -47,7 +47,12 @@ verdict: A well-crafted chibi character system. If the art style matches your br
 previewImage: /previews/chibiz.png
 previewAlt: Cute chibi-style 3D characters with customizable outfits and accessories
 
-lastVerified: 2026-03-14
+sampleImage: /samples/chibiz.webp
+sampleAlt: Two big-headed 3D characters, one with a baseball bat
+sampleFit: contain
+accent: "#ff7043"
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true
@@ -56,4 +61,4 @@ alternatives:
   - characterz
   - illustrationz
   - robotz
-dateAdded: 2020-05-12
+dateAdded: 2026-03-13

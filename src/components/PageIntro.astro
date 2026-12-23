@@ -1,0 +1,12 @@
+---
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<div class="mb-9 pt-8 md:mb-12 md:pt-12">
+  <h1 class="display max-w-[20ch] text-[clamp(2.25rem,5vw,4.25rem)]">{title}</h1>
+  <p class="prose-width mt-4 text-lg"><slot /></p>
+</div>

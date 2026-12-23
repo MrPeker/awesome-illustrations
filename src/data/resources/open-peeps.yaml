@@ -1,0 +1,62 @@
+name: Open Peeps
+url: https://www.openpeeps.com
+slug: open-peeps
+pitch: "Hand-drawn black and white people that you build from mix-and-match parts, in the public domain."
+summary: "Open Peeps by Pablo Stanley is a hand-drawn library of people. You combine heads, faces, hair, and bodies to build a character that stands, sits, or appears as a bust. The drawings are black and white, so they fit most brand colors. The library is in the public domain under CC0: you can copy, change, and sell your work without permission or credit."
+status: active
+
+priceModel: free
+license: CC0
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+  - png
+  - figma
+  - ai-sketch-source
+customization: modular-composition
+styleTags:
+  - hand-drawn
+  - character-driven
+  - minimal
+useCases:
+  - onboarding
+  - landing-page
+  - empty-state
+  - startup
+  - presentation
+workflows:
+  - web-app
+  - landing-page
+  - figma-ready
+  - presentation
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: true
+sourceFilesAvailable: true
+
+bestFor: "Teams that want warm, hand-drawn people with no license limits."
+watchOut: "The set has only people, and many sites already use it."
+verdict: "The best public domain set of people. Mix parts once and reuse the cast everywhere."
+
+previewImage: /previews/open-peeps.png
+previewAlt: Open Peeps home page
+
+sampleImage: /samples/open-peeps.webp
+sampleAlt: Four black and white hand-drawn people
+sampleFit: contain
+accent: "#ffd21f"
+
+lastVerified: 2026-12-22
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - humaaans
+  - blush
+  - pastelki
+dateAdded: 2026-12-22

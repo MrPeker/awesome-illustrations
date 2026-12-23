@@ -9,7 +9,7 @@ summary: >
   a consistent visual language. Each illustration tells a story rather than representing an
   abstract concept, making them more engaging for startup-focused content. Source files are
   included for customization of colors and elements.
-status: active
+status: archived
 
 priceModel: paid
 license: custom-commercial
@@ -49,8 +49,8 @@ verdict: A charming, narrative-driven pack that pairs perfectly with the free St
 previewImage: /previews/stubborn-illustrations.png
 previewAlt: Illustrations depicting startup scenes like pitching and product launches
 
-lastVerified: 2026-03-14
-linkHealthy: true
+lastVerified: 2026-12-22
+linkHealthy: false
 pricingVerified: true
 licenseVerified: true
 

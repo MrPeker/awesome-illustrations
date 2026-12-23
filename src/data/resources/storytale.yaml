@@ -12,7 +12,7 @@ summary: >
   without commissioning custom artwork.
 status: active
 
-priceModel: paid
+priceModel: freemium
 license: custom-commercial
 commercialUse: true
 attributionRequired: false
@@ -60,7 +60,13 @@ verdict: The Netflix of illustration libraries. Weekly updates and style variety
 previewImage: /previews/storytale.png
 previewAlt: A diverse collection of professional illustrations in various artistic styles
 
-lastVerified: 2026-03-14
+sampleImage: /samples/storytale.webp
+sampleAlt: Pink 3D worm with one eye
+sampleFit: cover
+accent: "#a8d4ff"
+pricingNotes: "Some illustrations are free. Plans start at $19 per month."
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true
@@ -70,4 +76,4 @@ alternatives:
   - ouch-by-icons8
   - blush
   - handsome-illustrations
-dateAdded: 2020-05-12
+dateAdded: 2020-05-26

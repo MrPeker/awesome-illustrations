@@ -8,7 +8,7 @@ summary: >
   abstract concepts. Assets are available for download in SVG and PNG formats and can be used
   freely in personal and commercial projects. The consistent visual language across the set makes
   it easy to use multiple illustrations together without visual clashes.
-status: active
+status: archived
 
 priceModel: free
 license: custom-commercial
@@ -48,8 +48,8 @@ verdict: A generous free collection with broad category coverage. The consistent
 previewImage: /previews/smash-illustrations.png
 previewAlt: A set of colorful flat-style illustrations covering technology and business themes
 
-lastVerified: 2026-03-14
-linkHealthy: true
+lastVerified: 2026-12-22
+linkHealthy: false
 pricingVerified: true
 licenseVerified: true
 

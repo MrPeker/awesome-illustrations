@@ -52,7 +52,12 @@ verdict: A strong Craftwork pack with more personality than most illustration se
 previewImage: /previews/juicy-illustrations.png
 previewAlt: Vibrant and colorful character illustrations with bold compositions
 
-lastVerified: 2026-03-14
+sampleImage: /samples/juicy-illustrations.webp
+sampleAlt: Desktop computer drawn in thick outlines on blue
+sampleFit: cover
+accent: "#8c93ff"
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true

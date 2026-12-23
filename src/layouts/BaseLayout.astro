@@ -10,59 +10,56 @@ interface Props {
 
 const {
   title,
-  description = 'Curated illustration resources for apps, websites, and content teams. Compare formats, licensing, style, and customization.',
+  description = 'Compare illustration libraries by style, price, license, and file format.',
   ogImage = '/og/default.png',
 } = Astro.props;
 
-const canonicalUrl = new URL(Astro.url.pathname, Astro.site);
+const pageTitle = `${title} | Awesome Illustrations`;
+const canonicalUrl = new URL(Astro.url.pathname.replace(/\.html$/, ''), Astro.site);
+const ogImageUrl = new URL(ogImage, Astro.site);
 ---
 
 <!doctype html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="sitemap" href="/sitemap-index.xml" />
 
-    <title>{title} | Awesome Illustrations</title>
+    <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
 
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonicalUrl} />
-    <meta property="og:title" content={`${title} | Awesome Illustrations`} />
+    <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
-    <meta property="og:image" content={ogImage} />
+    <meta property="og:image" content={ogImageUrl} />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={`${title} | Awesome Illustrations`} />
+    <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={ogImage} />
-
-    <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
-    <link href="https://api.fontshare.com/v2/css?f[]=zodiak@400,500,600,700&f[]=switzer@400,500,600,700&display=swap" rel="stylesheet" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <meta name="twitter:image" content={ogImageUrl} />
 
     <ClientRouter />
 
     <script is:inline>
-      function applyTheme() {
-        const theme = (() => {
-          if (typeof localStorage !== 'undefined' && localStorage.getItem('theme')) {
-            return localStorage.getItem('theme');
-          }
-          return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-        })();
-        document.documentElement.classList.toggle('dark', theme === 'dark');
+      function readTheme() {
+        try {
+          const saved = localStorage.getItem('theme');
+          if (saved) return saved;
+        } catch {}
+        return 'light';
       }
-      applyTheme();
-      document.addEventListener('astro:after-swap', applyTheme);
+      function applyTheme(root) {
+        root.classList.toggle('dark', readTheme() === 'dark');
+      }
+      applyTheme(document.documentElement);
+      document.addEventListener('astro:before-swap', (event) => applyTheme(event.newDocument.documentElement));
     </script>
   </head>
-  <body class="min-h-screen flex flex-col bg-surface-0 dark:bg-surface-950 text-surface-900 dark:text-surface-100 font-sans antialiased">
+  <body class="flex min-h-screen flex-col">
     <slot />
   </body>
 </html>

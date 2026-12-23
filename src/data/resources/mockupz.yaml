@@ -11,7 +11,7 @@ summary: >
   landing pages, and pitch decks that need polished device presentations.
 status: active
 
-priceModel: freemium
+priceModel: free
 license: custom-commercial
 commercialUse: true
 attributionRequired: false
@@ -19,6 +19,7 @@ attributionRequired: false
 type: mockup-scene-builder
 formats:
   - png
+  - figma
   - blender-3d-source
 customization: full-3d-editing
 styleTags:
@@ -38,7 +39,7 @@ workflows:
 
 animationSupport: false
 threeDSupport: true
-figmaSupport: false
+figmaSupport: true
 sourceFilesAvailable: true
 
 bestFor: Designers and founders who need device mockups for landing pages and pitch decks without firing up a 3D tool.
@@ -48,7 +49,12 @@ verdict: A solid free mockup resource. The 3D quality is impressive for a free o
 previewImage: /previews/mockupz.png
 previewAlt: 3D device mockups showing phones and laptops with soft lighting
 
-lastVerified: 2026-03-14
+sampleImage: /samples/mockupz.webp
+sampleAlt: Phone mockup on a cane chair
+sampleFit: cover
+accent: "#bcd3c2"
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true
@@ -57,4 +63,4 @@ alternatives:
   - handz
   - fontz
   - robotz
-dateAdded: 2020-05-12
+dateAdded: 2026-03-13

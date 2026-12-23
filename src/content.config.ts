@@ -48,7 +48,7 @@ const resources = defineCollection({
   loader: glob({ pattern: '**/*.yaml', base: './src/data/resources' }),
   schema: z.object({
     name: z.string(),
-    url: z.string().url(),
+    url: z.url(),
     slug: z.string().regex(/^[a-z0-9-]+$/),
     pitch: z.string().max(160),
     summary: z.string().max(600),
@@ -58,6 +58,7 @@ const resources = defineCollection({
     pricingNotes: z.string().optional(),
     license: licenseType,
     commercialUse: z.boolean(),
+    commercialUseNote: z.string().optional(),
     attributionRequired: z.boolean(),
 
     type: resourceType,
@@ -76,8 +77,15 @@ const resources = defineCollection({
     watchOut: z.string().max(250),
     verdict: z.string().max(250),
 
-    previewImage: z.string(),
-    previewAlt: z.string(),
+    previewImage: z.string().optional(),
+    previewAlt: z.string().optional(),
+
+    sampleImage: z.string().optional(),
+    sampleAlt: z.string().optional(),
+    sampleCredit: z.string().optional(),
+    sampleFit: z.enum(['contain', 'cover']).default('contain'),
+    accent: z.string().regex(/^#[0-9a-f]{6}$/).default('#ffd21f'),
+    aiUse: z.enum(['assisted', 'generated']).optional(),
 
     lastVerified: z.coerce.date(),
     linkHealthy: z.boolean().default(true),
@@ -91,36 +99,4 @@ const resources = defineCollection({
   }),
 });
 
-const curatedCollections = defineCollection({
-  loader: glob({ pattern: '**/*.mdx', base: './src/data/collections' }),
-  schema: z.object({
-    title: z.string(),
-    slug: z.string(),
-    description: z.string().max(300),
-    audience: z.string(),
-    criteria: z.string(),
-    resourceSlugs: z.array(z.string()),
-    coverImage: z.string().optional(),
-    datePublished: z.coerce.date(),
-    dateUpdated: z.coerce.date().optional(),
-  }),
-});
-
-const guides = defineCollection({
-  loader: glob({ pattern: '**/*.mdx', base: './src/data/guides' }),
-  schema: z.object({
-    title: z.string(),
-    slug: z.string(),
-    description: z.string().max(300),
-    datePublished: z.coerce.date(),
-    dateUpdated: z.coerce.date().optional(),
-    relatedResources: z.array(z.string()).default([]),
-    relatedCollections: z.array(z.string()).default([]),
-  }),
-});
-
-export const collections = {
-  resources,
-  collections: curatedCollections,
-  guides,
-};
+export const collections = { resources };

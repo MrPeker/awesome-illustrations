@@ -1,17 +1,18 @@
 import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
-import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  site: 'https://awesome-illustrations.pages.dev',
+  site: 'https://awesome-illustrations.mrpeker.com',
   output: 'static',
+  // Match Cloudflare's URLs (/compare, not /compare/) so internal links do not redirect.
+  trailingSlash: 'never',
+  build: { format: 'file' },
 
   integrations: [
     react(),
-    mdx(),
-    sitemap(),
+    sitemap({ filter: (page) => !page.endsWith('/browse') }),
   ],
 
   vite: {

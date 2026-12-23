@@ -1,78 +1,19 @@
 ---
-const currentYear = new Date().getFullYear();
-
-const footerLinks = {
-  Discover: [
-    { href: '/browse', label: 'Browse All' },
-    { href: '/browse?priceModel=free', label: 'Free Resources' },
-    { href: '/browse?priceModel=open-source', label: 'Open Source' },
-    { href: '/browse?threeDSupport=true', label: '3D Illustrations' },
-    { href: '/browse?animationSupport=true', label: 'Animated' },
-    { href: '/browse?figmaSupport=true', label: 'Figma-Ready' },
-  ],
-  Learn: [
-    { href: '/collections', label: 'Collections' },
-    { href: '/guides', label: 'Guides' },
-    { href: '/compare', label: 'Compare Resources' },
-    { href: '/new', label: 'New & Updated' },
-  ],
-  Project: [
-    { href: '/about', label: 'About & Methodology' },
-    { href: '/submit', label: 'Submit a Resource' },
-    { href: 'https://github.com/MrPeker/awesome-illustrations', label: 'GitHub' },
-    { href: 'https://github.com/MrPeker/awesome-illustrations/issues', label: 'Report an Issue' },
-  ],
-};
+const links = [
+  { href: '/?price=free,open-source#libraries', label: 'Free libraries' },
+  { href: '/collections', label: 'Collections' },
+  { href: '/new', label: 'New libraries' },
+  { href: '/about', label: 'How we check' },
+  { href: '/submit', label: 'Submit a library' },
+  { href: 'https://github.com/MrPeker/awesome-illustrations', label: 'GitHub' },
+];
 ---
 
-<footer class="mt-auto border-t border-surface-200/40 dark:border-surface-800/40 bg-surface-50/60 dark:bg-surface-900/40">
-  <div class="container-page py-16 md:py-24">
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-12 md:gap-8">
-      <div class="col-span-2 md:col-span-1">
-        <a href="/" class="group inline-flex items-center gap-2.5">
-          <div class="relative w-7 h-7">
-            <div class="absolute inset-0 rounded-lg bg-gradient-to-br from-brand-400 via-brand-500 to-brand-600"></div>
-            <div class="absolute inset-[3px] rounded-[5px] bg-surface-50 dark:bg-surface-900 flex items-center justify-center">
-              <svg width="12" height="12" viewBox="0 0 14 14" fill="none" class="text-brand-500">
-                <circle cx="5" cy="5" r="3.5" stroke="currentColor" stroke-width="1.5" fill="none" />
-                <circle cx="9" cy="9" r="3.5" stroke="currentColor" stroke-width="1.5" fill="none" opacity="0.5" />
-              </svg>
-            </div>
-          </div>
-          <span class="font-display text-lg text-surface-900 dark:text-surface-50 font-semibold">Awesome Illustrations</span>
-        </a>
-        <p class="mt-5 text-sm text-surface-400 dark:text-surface-500 leading-relaxed max-w-[18rem]">
-          A curated discovery tool for illustration resources. Not a marketplace — a guide to help you find and compare.
-        </p>
-      </div>
-
-      {Object.entries(footerLinks).map(([heading, links]) => (
-        <div>
-          <h3 class="text-[0.6875rem] font-semibold text-surface-400 dark:text-surface-500 uppercase tracking-[0.15em] mb-5">{heading}</h3>
-          <ul class="space-y-3">
-            {links.map(({ href, label }) => (
-              <li>
-                <a
-                  href={href}
-                  class="text-[0.8125rem] text-surface-500 dark:text-surface-400 hover:text-surface-900 dark:hover:text-surface-100 transition-colors"
-                  {...(href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-                >
-                  {label}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))}
-    </div>
-
-    <div class="mt-16 pt-6 border-t border-surface-200/40 dark:border-surface-800/40 flex flex-col sm:flex-row items-center justify-between gap-3">
-      <p class="text-xs text-surface-400 dark:text-surface-500">
-        &copy; {currentYear} Awesome Illustrations &middot; Open source under MIT
-      </p>
-      <p class="text-xs text-surface-300 dark:text-surface-600 font-display font-medium tracking-wide">
-        Curated, not generated.
-      </p>
-    </div>
-  </div>
+<footer class="container-page flex flex-wrap items-baseline justify-between gap-x-8 gap-y-4 py-8">
+  <p class="max-w-md text-muted">Artwork belongs to each library. We show one sample and link to the source.</p>
+  <ul class="flex flex-wrap gap-x-6 gap-y-1">
+    {links.map(({ href, label }) => (
+      <li><a href={href} class="inline-block py-1.5 font-medium decoration-2 underline-offset-4 hover:underline">{label}</a></li>
+    ))}
+  </ul>
 </footer>

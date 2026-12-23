@@ -1,0 +1,55 @@
+name: Bird Illustrations
+url: https://birdillustrations.com
+slug: bird-illustrations
+pitch: "Sticker-style clipart for all 11,011 living bird species, free with credit."
+summary: "Bird Illustrations has one transparent picture for each living bird species, sorted by group, family, and name. Files are PNG or WebP with a white sticker outline. All pictures are AI-generated, and no bird expert checked them, so details can be wrong. The CC BY 4.0 license allows commercial use when you give credit."
+status: active
+
+priceModel: free
+license: CC-BY-4.0
+commercialUse: true
+attributionRequired: true
+
+type: 2d-illustration
+formats:
+  - png
+customization: none
+styleTags:
+  - high-contrast
+  - playful
+useCases:
+  - education
+  - presentation
+  - social-content
+workflows:
+  - presentation
+  - social-content
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: false
+aiUse: generated
+
+bestFor: "Slides, worksheets, and quizzes that need a specific bird."
+watchOut: "The pictures are AI-generated and not checked by experts. Do not use them to identify birds."
+verdict: "No other free set covers this many species. Good for friendly clipart, not for science."
+
+previewImage: /previews/bird-illustrations.png
+previewAlt: Bird Illustrations home page
+
+sampleImage: /samples/bird-illustrations.webp
+sampleAlt: Scarlet macaw with a white sticker outline
+sampleFit: contain
+accent: "#ffb199"
+sampleCredit: "Bird Illustrations, huashu-bird-sticker, CC BY 4.0"
+
+lastVerified: 2026-12-22
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - pastelki
+  - illlustrations
+dateAdded: 2026-12-22

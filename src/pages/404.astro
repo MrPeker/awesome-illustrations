@@ -1,0 +1,16 @@
+---
+import PageLayout from '@/layouts/PageLayout.astro';
+---
+
+<PageLayout title="Page not found" description="This page does not exist. See the illustration libraries instead.">
+  <section class="container-page py-6 md:py-10">
+    <div class="grid items-end gap-8 rounded-2xl bg-[#ffd23f] px-6 pt-10 text-print md:grid-cols-2 md:px-14 md:pt-14">
+      <div class="pb-6 md:pb-20">
+        <h1 class="display text-[clamp(2.5rem,6vw,5rem)]">Page not found</h1>
+        <p class="mt-4 max-w-[44ch] text-lg">The link is wrong, or the library is no longer in the directory.</p>
+        <a href="/" class="btn mt-7 bg-print text-white">See all libraries</a>
+      </div>
+      <img src="/styles/not-found.webp" alt="" class="mx-auto h-72 md:h-[30rem]" />
+    </div>
+  </section>
+</PageLayout>

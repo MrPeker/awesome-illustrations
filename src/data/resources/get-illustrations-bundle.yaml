@@ -11,10 +11,10 @@ summary: >
   one-time purchase, making it cost-effective for teams that need variety across many projects.
 status: active
 
-priceModel: paid
+priceModel: freemium
 license: custom-commercial
 commercialUse: true
-attributionRequired: false
+attributionRequired: true
 
 type: 2d-illustration
 formats:
@@ -58,7 +58,10 @@ verdict: The best value-for-money option if you need illustration variety at sca
 previewImage: /previews/get-illustrations-bundle.png
 previewAlt: A collage of diverse illustration styles from multiple themed packs
 
-lastVerified: 2026-03-14
+accent: "#c8f135"
+pricingNotes: "The free library needs a credit link. Full access starts at $99 per quarter and needs no credit."
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true

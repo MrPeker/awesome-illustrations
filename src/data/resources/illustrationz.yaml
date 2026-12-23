@@ -51,7 +51,12 @@ verdict: An impressive 3D character system with genuine depth. The combination c
 previewImage: /previews/illustrationz.png
 previewAlt: Diverse 3D character illustrations with modular customization options
 
-lastVerified: 2026-03-14
+sampleImage: /samples/illustrationz.webp
+sampleAlt: 3D man taking a selfie with a woman
+sampleFit: contain
+accent: "#9ad8ff"
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true
@@ -60,4 +65,4 @@ alternatives:
   - characterz
   - chibiz
   - handz
-dateAdded: 2020-05-12
+dateAdded: 2026-03-13

@@ -9,9 +9,9 @@ summary: >
   download it in seconds. Categories span business, technology, people, and abstract concepts.
   The free tier provides access to a substantial portion of the library, though some assets and
   features require a Designs.ai subscription.
-status: active
+status: needs-review
 
-priceModel: free
+priceModel: paid
 license: custom-commercial
 commercialUse: true
 attributionRequired: false
@@ -49,7 +49,10 @@ verdict: A convenient free option for quick illustration needs, especially if yo
 previewImage: /previews/designs-ai-graphicmaker.png
 previewAlt: SVG illustrations with a color customization interface
 
-lastVerified: 2026-03-14
+# No sample: the site's terms do not allow it.
+accent: "#cfc4ff"
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true
@@ -58,4 +61,4 @@ alternatives:
   - undraw
   - manypixels-gallery
   - storyset
-dateAdded: 2020-05-12
+dateAdded: 2020-05-13

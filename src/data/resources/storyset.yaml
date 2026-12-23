@@ -1,9 +1,9 @@
-name: Story Set
+name: Storyset
 url: https://storyset.com/
 slug: storyset
 pitch: Edit and animate customizable illustrations for free, with multiple art styles and export to GIF or video.
 summary: >
-  Story Set by Freepik offers a large collection of illustrations in multiple visual styles
+  Storyset by Freepik offers a large collection of illustrations in multiple visual styles
   (Rafiki, Bro, Amico, Pana, Cuate) that you can customize and animate directly in the browser.
   You can show or hide individual layers, change colors, pick background options, and then animate
   the scene with entrance effects. Exports are available as SVG, PNG, or animated GIF. The entire
@@ -54,7 +54,10 @@ verdict: One of the most feature-rich free illustration tools available. The ani
 previewImage: /previews/storyset.png
 previewAlt: Customizable and animated illustration scenes in multiple art styles
 
-lastVerified: 2026-03-14
+# No sample: the site's terms do not allow it.
+accent: "#ffc400"
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true
@@ -64,4 +67,4 @@ alternatives:
   - manypixels-gallery
   - blush
   - ouch-by-icons8
-dateAdded: 2020-05-12
+dateAdded: 2021-03-26

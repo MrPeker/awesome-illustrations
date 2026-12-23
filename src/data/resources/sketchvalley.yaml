@@ -1,0 +1,59 @@
+name: SketchValley
+url: https://sketchvalley.com
+slug: sketchvalley
+pitch: "470+ free SVG and PNG illustrations in flat, 3D, hand-drawn, and line styles."
+summary: "SketchValley offers free illustrations in several styles: flat scenes, 3D icons, sketches, and isometric sets. You can search by industry or category and download SVG or PNG files without an account. The license allows commercial work without credit. A few illustrations are marked Premium and have their own price."
+status: active
+
+priceModel: freemium
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+  - png
+customization: editable-vector
+styleTags:
+  - hand-drawn
+  - minimal
+  - soft-3d
+useCases:
+  - landing-page
+  - "404"
+  - startup
+  - marketing
+  - presentation
+workflows:
+  - landing-page
+  - presentation
+  - web-app
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: false
+
+bestFor: "Small projects that need a quick free SVG and can choose from several styles."
+watchOut: "Styles vary between sets, and the site mixes the library with many other tools."
+verdict: "Useful for a fast, free download. Pick one set and stay with it to keep a consistent look."
+
+previewImage: /previews/sketchvalley.png
+previewAlt: SketchValley home page
+
+sampleImage: /samples/sketchvalley.webp
+sampleAlt: Woman in purple sportswear stretching one leg
+sampleFit: contain
+accent: "#d3c4ff"
+
+lastVerified: 2026-12-22
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - undraw
+  - manypixels-gallery
+  - storyset
+dateAdded: 2026-12-22

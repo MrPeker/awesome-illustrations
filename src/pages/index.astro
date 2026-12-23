@@ -1,33 +1,16 @@
 ---
-import { getCollection } from 'astro:content';
+import SubmitBand from '@/components/SubmitBand.astro';
+import { LibraryFinder } from '@/components/interactive/LibraryFinder';
 import PageLayout from '@/layouts/PageLayout.astro';
-import Hero from '@/components/sections/Hero.astro';
-import QuickEntryGrid from '@/components/sections/QuickEntryGrid.astro';
-import FeaturedResources from '@/components/sections/FeaturedResources.astro';
-import RecentlyAdded from '@/components/sections/RecentlyAdded.astro';
-import TrustBar from '@/components/sections/TrustBar.astro';
-import SubmitCTA from '@/components/sections/SubmitCTA.astro';
+import { getActiveResources } from '@/lib/resources';
 
-const allResources = await getCollection('resources');
-const active = allResources.filter((r) => r.data.status === 'active');
-const activeCount = active.length;
-
-const heroResources = active
-  .sort(() => 0.5 - Math.random())
-  .slice(0, 5)
-  .map((r) => ({
-    name: r.data.name,
-    slug: r.data.slug,
-    previewImage: r.data.previewImage,
-    previewAlt: r.data.previewAlt,
-  }));
+const resources = await getActiveResources();
 ---
 
-<PageLayout title="Find the right illustration resource for your next product">
-  <Hero resourceCount={activeCount} showcaseResources={heroResources} />
-  <QuickEntryGrid />
-  <FeaturedResources />
-  <TrustBar />
-  <RecentlyAdded />
-  <SubmitCTA />
+<PageLayout
+  title="Free and paid illustrations for websites and apps"
+  description={`Compare ${resources.length} illustration libraries. See the style, the price, the license, and the file formats of each one.`}
+>
+  <LibraryFinder client:load resources={resources} />
+  <SubmitBand />
 </PageLayout>

@@ -53,7 +53,12 @@ verdict: High-quality Craftwork production. The included backgrounds and multi-f
 previewImage: /previews/handsome-illustrations.png
 previewAlt: Polished character illustrations with matching background scenes
 
-lastVerified: 2026-03-14
+sampleImage: /samples/handsome-illustrations.webp
+sampleAlt: A phone, a vase and a park bench in blue circles
+sampleFit: cover
+accent: "#c3c9f5"
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true

@@ -1,0 +1,55 @@
+name: Pastelki
+url: https://pastelki.club
+slug: pastelki
+pitch: "975 calm, flat SVG pictures for children aged 2 to 6, free under the MIT license."
+summary: "Pastelki is a free library of gentle SVG pictures for small children: animals, food, vehicles, space, home, and celebrations. All pictures share one style with thick outlines and soft colors, so they fit together on a page. The site also has coloring pages, stories, and a ZIP of the full set. The author writes the SVG files with AI help and approves each picture by hand."
+status: active
+
+priceModel: free
+license: MIT
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+customization: editable-vector
+styleTags:
+  - playful
+  - minimal
+useCases:
+  - education
+  - social-content
+  - presentation
+workflows:
+  - web-app
+  - presentation
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: true
+aiUse: assisted
+
+bestFor: "Picture books, worksheets, and apps for young children that need one consistent style."
+watchOut: "The style is only for small children. The pictures are made with AI help."
+verdict: "The clearest license and the most consistent set for children. Easy to use in products you sell."
+
+previewImage: /previews/pastelki.png
+previewAlt: Pastelki home page
+
+sampleImage: /samples/pastelki.webp
+sampleAlt: Sheep, hedgehog, bee and duck in a meadow
+sampleFit: cover
+accent: "#7edcc6"
+
+lastVerified: 2026-12-22
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - illlustrations
+  - open-peeps
+  - undraw
+dateAdded: 2026-12-22

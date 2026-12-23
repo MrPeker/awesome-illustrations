@@ -1,7 +1,7 @@
-import Fuse from 'fuse.js';
+import Fuse, { type IFuseOptions } from 'fuse.js';
 import type { Resource } from './types';
 
-const fuseOptions: Fuse.IFuseOptions<Resource> = {
+const fuseOptions: IFuseOptions<Resource> = {
   keys: [
     { name: 'name', weight: 0.35 },
     { name: 'pitch', weight: 0.25 },

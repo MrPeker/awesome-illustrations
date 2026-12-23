@@ -54,7 +54,12 @@ verdict: The best illustration marketplace for customizable content. The Figma p
 previewImage: /previews/blush.png
 previewAlt: Customizable illustration showing mix-and-match character components
 
-lastVerified: 2026-03-14
+sampleImage: /samples/blush.webp
+sampleAlt: Grid of small holiday icons on red
+sampleFit: cover
+accent: "#8fe388"
+
+lastVerified: 2026-12-22
 linkHealthy: true
 pricingVerified: true
 licenseVerified: true
