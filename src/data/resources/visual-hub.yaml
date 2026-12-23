@@ -1,0 +1,57 @@
+name: Visual Hub
+url: https://visual-hub.net
+slug: visual-hub
+pitch: "Thousands of free scenes in many painted and drawn styles, for slides, blog posts, and school or office documents."
+summary: "Visual Hub has thousands of scenes about business, IT, school, health, home, and food. The styles range from gouache and colored pencil to anime and paper cut-out. All pictures are AI-generated, and the operator says that each one is checked by hand before it goes live. You can use and edit the files in commercial work without credit or an account. You cannot sell or redistribute them as they are."
+status: active
+
+priceModel: free
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - webp
+customization: none
+styleTags:
+  - hand-drawn
+  - editorial
+  - character-driven
+useCases:
+  - presentation
+  - education
+  - social-content
+  - health
+workflows:
+  - presentation
+  - social-content
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: false
+aiUse: generated
+
+bestFor: "Slides, newsletters, and blog posts that need a specific everyday scene."
+watchOut: "All pictures are AI-generated, and the only format is WebP. Look for wrong details before you publish."
+verdict: "Very wide choice of everyday topics. Good for documents, less so for a brand with its own style."
+
+previewImage: /previews/visual-hub.png
+previewAlt: Visual Hub home page
+
+sampleImage: /samples/visual-hub.webp
+sampleAlt: Painted scene of an office worker with a mug who looks out of a window at sunrise
+sampleFit: cover
+accent: "#f3d3a6"
+
+lastVerified: 2026-12-23
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - bird-illustrations
+  - sketchvalley
+  - undraw
+dateAdded: 2026-12-23

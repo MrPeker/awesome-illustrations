@@ -35,6 +35,7 @@ Completely free illustration sets for your next amazing thing
 - [Storyset](https://storyset.com/) - Edit and animate customizable illustrations for free, with multiple art styles and export to GIF or video. Credit required.
 - [svgapp Mascot Library](https://svgapp.ai/library/) - Animal mascots in many poses, plus 245 small objects, as free MIT-licensed SVG files. AI-generated.
 - [unDraw](https://undraw.co/illustrations) - Free, constantly updated collection of beautiful SVG illustrations with on-page color customization.
+- [Visual Hub](https://visual-hub.net) - Thousands of free scenes in many painted and drawn styles, for slides, blog posts, and school or office documents. AI-generated.
 
 ## Freemium Illustrations
 
