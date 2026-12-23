@@ -31,6 +31,7 @@ Completely free illustration sets for your next amazing thing
 - [SketchValley](https://sketchvalley.com/) – 1,000+ free SVG & PNG illustrations — flat, 3D, hand-drawn & minimal styles. No attribution required, instant download.
 - [Illustration.so](https://illustration.so) - 600+ FREE Illustrations For Your Next Project
 - [Flowbite Illustrations](https://flowbite.com/illustrations/) - Open-source collection of 3D styles SVG illustrations available in dark and light mode
+- [Visual Hub](https://visual-hub.net) - Free AI-generated illustrations for business documents, blogs, IT and education, in 12 styles. No attribution required, commercial use allowed
 - [Bird Illustrations](https://birdillustrations.com) - Free transparent PNG & WebP clipart covering all 11,011 living bird species (CC BY 4.0)
 - [svgapp Mascot Library](https://svgapp.ai/library/) - Free animated SVG mascot characters in many poses, free for commercial use without attribution
 
