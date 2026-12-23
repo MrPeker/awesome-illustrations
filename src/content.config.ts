@@ -16,8 +16,8 @@ const resourceType = z.enum([
 ]);
 
 const format = z.enum([
-  'svg', 'png', 'gif', 'jpg', 'lottie-json', 'dotlottie',
-  'rive', 'mp4', 'mov', 'figma', 'ai-sketch-source',
+  'svg', 'png', 'webp', 'gif', 'jpg', 'lottie-json', 'dotlottie',
+  'rive', 'mp4', 'mov', 'webm', 'figma', 'ai-sketch-source',
   'blender-3d-source', 'spline',
 ]);
 

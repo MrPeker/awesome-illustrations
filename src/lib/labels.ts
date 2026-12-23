@@ -23,10 +23,12 @@ const LICENSE_LABELS: Record<string, string> = {
 const FORMAT_LABELS: Record<string, string> = {
   svg: 'SVG',
   png: 'PNG',
+  webp: 'WebP',
   gif: 'GIF',
   jpg: 'JPG',
   mp4: 'MP4',
   mov: 'MOV',
+  webm: 'WebM',
   'lottie-json': 'Lottie',
   dotlottie: 'dotLottie',
   rive: 'Rive',
