@@ -1,0 +1,60 @@
+name: Illustration.so
+url: https://illustration.so
+slug: illustration-so
+pitch: "35 free packs with 600+ flat, minimal, and black-and-white illustrations as SVG and PNG."
+summary: "Illustration.so is a free library by the website builder Dorik. It has 35 packs, and each pack keeps one style: flat color, minimal, or black and white. Many packs show people at work or in daily life. You can edit the SVG files and use them in commercial and client projects without credit. You cannot sell or redistribute the files."
+status: active
+
+priceModel: free
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+  - png
+customization: editable-vector
+styleTags:
+  - minimal
+  - playful
+  - character-driven
+  - corporate
+useCases:
+  - landing-page
+  - startup
+  - onboarding
+  - marketing
+  - presentation
+workflows:
+  - landing-page
+  - web-app
+  - presentation
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: false
+
+bestFor: "Landing pages that need a full set of scenes in one matching style."
+watchOut: "You cannot use the files in a service that competes with Dorik, such as a website builder."
+verdict: "A simple free choice: pick one pack, and every picture in it matches."
+
+previewImage: /previews/illustration-so.png
+previewAlt: Illustration.so home page
+
+sampleImage: /samples/illustration-so.webp
+sampleAlt: Four flat drawings of people in red shirts, from the Fables pack
+sampleFit: cover
+accent: "#c4ecff"
+
+lastVerified: 2026-12-23
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - undraw
+  - manypixels-gallery
+  - storyset
+dateAdded: 2026-12-23

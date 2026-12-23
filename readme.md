@@ -25,6 +25,7 @@ Completely free illustration sets for your next amazing thing
 - [FamilyStories Avatars](https://github.com/vedadtaranin/familystories-avatars) - Hand-drawn portraits that extend Open Peeps with more hairstyles, head coverings, glasses, and beards. Credit required.
 - [Flowbite Illustrations](https://flowbite.com/illustrations/) - Open-source 3D-style SVG illustrations available in both dark and light mode for web projects. Credit required.
 - [Humaaans](https://www.humaaans.com) - Mix-and-match modular illustration library of people with customizable hairstyles, clothing, and poses.
+- [Illustration.so](https://illustration.so) - 35 free packs with 600+ flat, minimal, and black-and-white illustrations as SVG and PNG.
 - [Lottie](https://lottie.airbnb.tech) - Multi-platform animation library by Airbnb that renders After Effects animations natively in apps and web.
 - [ManyPixels Illustration Gallery](https://www.manypixels.co/gallery) - A huge, searchable collection of royalty-free illustrations with on-page color customization.
 - [Mockupz](https://mockupz.design) - Free 3D mockup scenes for showcasing app designs on devices with realistic materials and lighting.
