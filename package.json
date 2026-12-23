@@ -35,7 +35,6 @@
     "@tailwindcss/vite": "4.3.5",
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
-    "playwright": "1.62.1",
     "sharp": "0.35.6",
     "tailwindcss": "4.3.5",
     "tsx": "^4.19.0",
