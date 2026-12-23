@@ -1,0 +1,58 @@
+name: svgapp Mascot Library
+url: https://svgapp.ai/library/
+slug: svgapp
+pitch: "Animal mascots in many poses, plus 245 small objects, as free MIT-licensed SVG files."
+summary: "The svgapp library has 14 animal mascots and 161 poses, sorted by moment: onboarding, loading, success, and error. Some poses also come as WebM video with a transparent background. It also has 245 small objects, such as flowers and holiday items, in line art, flat, and 3D styles. The site says that its assets are AI-generated and MIT-licensed."
+status: active
+
+priceModel: free
+pricingNotes: "The library is free. The mascot generator on the same site has paid plans from €26 per month."
+license: MIT
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+  - webm
+customization: editable-vector
+styleTags:
+  - playful
+  - character-driven
+useCases:
+  - onboarding
+  - empty-state
+  - "404"
+  - startup
+workflows:
+  - web-app
+  - onboarding
+
+animationSupport: true
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: false
+aiUse: generated
+
+bestFor: "Apps that want one cheerful mascot across onboarding, loading, and error screens."
+watchOut: "The art is AI-generated. The mascot pages say only “free to use”, so check the license of each file."
+verdict: "Few free sets give one character so many poses. Pick a mascot and keep it across the product."
+
+previewImage: /previews/svgapp.png
+previewAlt: svgapp mascot library page
+
+sampleImage: /samples/svgapp.webp
+sampleAlt: Red panda mascot in a green hoodie
+sampleFit: contain
+accent: "#bfe8b8"
+
+lastVerified: 2026-12-23
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - pastelki
+  - robotz
+  - illos
+dateAdded: 2026-12-23

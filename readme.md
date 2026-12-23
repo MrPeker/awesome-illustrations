@@ -32,6 +32,7 @@ Completely free illustration sets for your next amazing thing
 - [Pastelki](https://pastelki.club) - 975 calm, flat SVG pictures for children aged 2 to 6, free under the MIT license. Made with AI help.
 - [Robotz](https://www.threedee.design/products/3d-models/cartoon-robot/) - Free modular 3D cartoon robot with customizable heads, bodies, and hands for playful tech projects.
 - [Storyset](https://storyset.com/) - Edit and animate customizable illustrations for free, with multiple art styles and export to GIF or video. Credit required.
+- [svgapp Mascot Library](https://svgapp.ai/library/) - Animal mascots in many poses, plus 245 small objects, as free MIT-licensed SVG files. AI-generated.
 - [unDraw](https://undraw.co/illustrations) - Free, constantly updated collection of beautiful SVG illustrations with on-page color customization.
 
 ## Freemium Illustrations
