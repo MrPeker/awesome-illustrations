@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "mkdir -p redirect-only && echo moved > redirect-only/moved.txt",
+  "outputDirectory": "redirect-only",
+  "redirects": [
+    { "source": "/(.*)", "destination": "https://awesome-illustrations.mrpeker.com/", "statusCode": 301 }
+  ]
+}
