@@ -3,9 +3,13 @@ import type { GetStaticPaths } from 'astro';
 import { LibrarySample } from '@/components/interactive/LibrarySample';
 import { PriceTag } from '@/components/interactive/PriceTag';
 import { ResourceCard } from '@/components/interactive/ResourceCard';
+import Breadcrumbs from '@/components/seo/Breadcrumbs.astro';
+import JsonLd from '@/components/seo/JsonLd.astro';
 import PageLayout from '@/layouts/PageLayout.astro';
+import { answerQuestions } from '@/lib/answers';
+import { COLLECTIONS } from '@/lib/collections';
 import {
-  aiUseLabel, commercialUseLabel, customizationLabel, dateLabel, formatList, licenseLabel, siteName, tagLabel, typeLabel,
+  aiUseLabel, commercialUseLabel, creditLabel, customizationLabel, dateLabel, formatList, licenseLabel, licenseUrl, priceLabel, siteName, tagLabel, typeLabel,
 } from '@/lib/labels';
 import { getActiveResources } from '@/lib/resources';
 import type { Resource } from '@/lib/types';
@@ -31,6 +35,8 @@ interface Props {
 const { resource, alternatives } = Astro.props;
 
 const site = siteName(resource.url);
+const answers = answerQuestions(resource, alternatives);
+const collections = COLLECTIONS.filter(({ matches }) => matches(resource));
 
 const keyFacts = [
   { label: 'Commercial use', value: commercialUseLabel(resource) },
@@ -58,9 +64,9 @@ const tags = [
 ];
 ---
 
-<PageLayout title={resource.name} description={resource.pitch}>
+<PageLayout title={`${resource.name}: price, license, and alternatives`} description={`${resource.pitch} ${priceLabel(resource.priceModel)}. ${creditLabel(resource)}.`}>
   <article class="container-page pb-20">
-    <a href="/" class="text-link inline-block py-4">All libraries</a>
+    <Breadcrumbs parents={[{ href: '/', label: 'All libraries' }]} current={resource.name} />
 
     <div class="grid items-start gap-8 lg:grid-cols-[1.5fr_1fr] lg:gap-14">
       <figure>
@@ -100,6 +106,16 @@ const tags = [
             </div>
           ))}
         </dl>
+
+        <h2 class="display mt-14 text-3xl">Short answers</h2>
+        <div class="mt-5 grid gap-6">
+          {answers.map(({ question, answer }) => (
+            <div>
+              <h3 class="text-xl font-bold tracking-tight">{question}</h3>
+              <p class="prose-width mt-1.5">{answer}</p>
+            </div>
+          ))}
+        </div>
       </div>
 
       <div>
@@ -122,6 +138,14 @@ const tags = [
             </ul>
           </div>
         ))}
+        {collections.length > 0 && (
+          <div class="mt-7">
+            <h3 class="font-semibold">In these collections</h3>
+            <ul class="mt-2.5 flex flex-wrap gap-1.5">
+              {collections.map(({ slug, label }) => <li><a href={`/collections/${slug}`} class="chip">{label}</a></li>)}
+            </ul>
+          </div>
+        )}
         <p class="mt-7 text-muted">
           We checked the link, price, and license on <time datetime={resource.lastVerified.slice(0, 10)}>{dateLabel(resource.lastVerified)}</time>. Read the license on the site before you use the files.
         </p>
@@ -139,11 +163,27 @@ const tags = [
 
     {alternatives.length > 0 && (
       <section class="mt-14 lg:mt-20">
-        <h2 class="display mb-7 text-3xl md:text-4xl">Similar libraries</h2>
+        <h2 class="display mb-7 text-3xl md:text-4xl">Alternatives to {resource.name}</h2>
         <div class="grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {alternatives.map((alternative) => <ResourceCard resource={alternative} />)}
         </div>
       </section>
     )}
   </article>
+  <JsonLd data={{
+    '@type': 'WebPage',
+    name: `${resource.name}: price, license, and alternatives`,
+    url: new URL(`/resource/${resource.slug}`, Astro.site).href,
+    dateModified: resource.lastVerified.slice(0, 10),
+    about: {
+      '@type': 'CreativeWork',
+      name: resource.name,
+      url: resource.url,
+      description: resource.pitch,
+      genre: typeLabel(resource.type),
+      license: licenseUrl(resource.license),
+      isAccessibleForFree: resource.priceModel !== 'paid',
+      encodingFormat: formatList(resource.formats),
+    },
+  }} />
 </PageLayout>

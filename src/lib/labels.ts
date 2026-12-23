@@ -66,6 +66,15 @@ const AI_USE_LABELS: Record<string, string> = {
 
 export const priceLabel = (value: string) => PRICE_LABELS[value] ?? value;
 export const licenseLabel = (value: string) => LICENSE_LABELS[value] ?? value;
+const LICENSE_URLS: Record<string, string> = {
+  MIT: 'https://opensource.org/license/mit',
+  'Apache-2.0': 'https://www.apache.org/licenses/LICENSE-2.0',
+  CC0: 'https://creativecommons.org/publicdomain/zero/1.0/',
+  'CC-BY-4.0': 'https://creativecommons.org/licenses/by/4.0/',
+  'CC-BY-SA-4.0': 'https://creativecommons.org/licenses/by-sa/4.0/',
+};
+
+export const licenseUrl = (value: string): string | undefined => LICENSE_URLS[value];
 export const formatLabel = (value: string) => FORMAT_LABELS[value] ?? value.toUpperCase();
 export const typeLabel = (value: string) => TYPE_LABELS[value] ?? value;
 export const customizationLabel = (value: string) => CUSTOMIZATION_LABELS[value] ?? value;

@@ -12,7 +12,8 @@
     "readme": "tsx scripts/readme.ts",
     "links": "tsx scripts/check-links.ts",
     "screenshots": "tsx scripts/capture-screenshots.ts",
-    "deploy": "cf deploy --profile personal"
+    "deploy": "cf deploy --profile personal",
+    "indexnow": "tsx scripts/indexnow.ts"
   },
   "repository": "https://github.com/MrPeker/awesome-illustrations.git",
   "author": "Mehmet Ali Peker",

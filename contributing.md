@@ -56,5 +56,6 @@ name of the library.
 | `npm run links` | Checks every link. It also runs each Monday and opens an issue if a link is broken |
 | `npm run screenshots -- <slug>` | Captures the website preview of a library. Cloudflare opens the site in a remote browser, so you need the `cf` command and a Cloudflare sign-in |
 | `npm run deploy` | Builds the site and deploys it to Cloudflare Workers |
+| `npm run indexnow` | After a deploy, tells Bing and other search engines which pages to read again |
 
 To hide a library, set `status` to `needs-review` or `archived`. Do not delete the file.

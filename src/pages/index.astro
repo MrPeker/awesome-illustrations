@@ -1,16 +1,59 @@
 ---
 import SubmitBand from '@/components/SubmitBand.astro';
 import { LibraryFinder } from '@/components/interactive/LibraryFinder';
+import JsonLd from '@/components/seo/JsonLd.astro';
 import PageLayout from '@/layouts/PageLayout.astro';
+import { COLLECTIONS } from '@/lib/collections';
 import { getActiveResources } from '@/lib/resources';
 
 const resources = await getActiveResources();
+const freeCount = resources.filter(({ priceModel }) => priceModel === 'free' || priceModel === 'open-source').length;
+const siteUrl = new URL('/', Astro.site).href;
 ---
 
 <PageLayout
-  title="Free and paid illustrations for websites and apps"
-  description={`Compare ${resources.length} illustration libraries. See the style, the price, the license, and the file formats of each one.`}
+  title="Free and paid illustration libraries for websites and apps"
+  description={`Compare ${resources.length} illustration libraries by style, price, license, and file format. ${freeCount} are free. See which ones need a credit line.`}
 >
   <LibraryFinder client:load resources={resources} />
+
+  <section class="container-page pb-16 md:pb-20">
+    <h2 class="display text-3xl md:text-4xl">Start with what you need</h2>
+    <ul class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {COLLECTIONS.map(({ slug, label, description, matches }) => (
+        <li>
+          <a href={`/collections/${slug}`} class="group block h-full rounded-2xl bg-sunken p-5 hover:bg-line">
+            <span class="flex items-baseline justify-between gap-4 text-xl font-bold tracking-tight">
+              <span class="underline-offset-4 group-hover:underline">{label}</span>
+              <span class="font-medium tabular-nums text-muted">{resources.filter(matches).length}</span>
+            </span>
+            <span class="mt-1.5 block">{description}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
   <SubmitBand />
+  <JsonLd data={{
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        '@id': `${siteUrl}#website`,
+        name: 'Awesome Illustrations',
+        url: siteUrl,
+        description: 'A directory that compares illustration libraries by style, price, license, and file format.',
+        inLanguage: 'en',
+        publisher: { '@id': `${siteUrl}#organization` },
+      },
+      {
+        '@type': 'Organization',
+        '@id': `${siteUrl}#organization`,
+        name: 'Awesome Illustrations',
+        url: siteUrl,
+        logo: new URL('/icon-512.png', Astro.site).href,
+        sameAs: ['https://github.com/MrPeker/awesome-illustrations'],
+      },
+    ],
+  }} />
 </PageLayout>

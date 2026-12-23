@@ -1,0 +1,21 @@
+---
+import JsonLd from './JsonLd.astro';
+
+interface Props {
+  parents: { href: string; label: string }[];
+  current: string;
+}
+
+const { parents, current } = Astro.props;
+const steps = [...parents.map(({ href, label }) => ({ name: label, item: new URL(href, Astro.site).href })), { name: current }];
+---
+
+<nav aria-label="Breadcrumb" class="py-4">
+  <ol class="flex flex-wrap gap-x-2">
+    {parents.map(({ href, label }) => (
+      <li class="after:ml-2 after:text-muted after:content-['/']"><a href={href} class="text-link">{label}</a></li>
+    ))}
+    <li aria-current="page" class="text-muted">{current}</li>
+  </ol>
+</nav>
+<JsonLd data={{ '@type': 'BreadcrumbList', itemListElement: steps.map((step, index) => ({ '@type': 'ListItem', position: index + 1, ...step })) }} />

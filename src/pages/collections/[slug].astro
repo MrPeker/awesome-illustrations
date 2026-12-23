@@ -1,0 +1,111 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { LibrarySample } from '@/components/interactive/LibrarySample';
+import { PriceTag } from '@/components/interactive/PriceTag';
+import Breadcrumbs from '@/components/seo/Breadcrumbs.astro';
+import JsonLd from '@/components/seo/JsonLd.astro';
+import PageLayout from '@/layouts/PageLayout.astro';
+import { COLLECTIONS, answerText, joinNames, type Collection } from '@/lib/collections';
+import { dateLabel, formatList, licenseLabel } from '@/lib/labels';
+import { getActiveResources } from '@/lib/resources';
+import type { Resource } from '@/lib/types';
+
+const NAMES_IN_ANSWER = 6;
+
+export const getStaticPaths = (async () => {
+  const resources = await getActiveResources();
+  return COLLECTIONS.map((collection) => ({ params: { slug: collection.slug }, props: { collection, resources } }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  collection: Collection;
+  resources: Resource[];
+}
+
+const { collection, resources } = Astro.props;
+const { slug, label, title, description, fact, query, matches, questions } = collection;
+
+const libraries = resources.filter(matches);
+const named = libraries.slice(0, NAMES_IN_ANSWER);
+const restCount = libraries.length - named.length;
+const names = restCount > 0 ? `${named.map(({ name }) => name).join(', ')}, and ${restCount} more` : joinNames(named);
+const lastChecked = libraries.map(({ lastVerified }) => lastVerified).sort().at(-1)!;
+const others = COLLECTIONS.filter((other) => other.slug !== slug);
+---
+
+<PageLayout title={title} description={`${description} ${libraries.length} libraries compared by price, license, credit, and files.`}>
+  <article class="container-page pb-20">
+    <Breadcrumbs parents={[{ href: '/', label: 'All libraries' }, { href: '/collections', label: 'Collections' }]} current={label} />
+
+    <h1 class="display mt-3 max-w-[28ch] text-[clamp(2.1rem,4.2vw,3.5rem)]">{title}</h1>
+    <p class="prose-width mt-5 text-lg">{libraries.length} libraries here {fact}: {names}.</p>
+    <p class="mt-2 text-muted">Last check of prices and licenses: <time datetime={lastChecked.slice(0, 10)}>{dateLabel(lastChecked)}</time>.</p>
+
+    <table class="mt-9 w-full text-left">
+      <thead class="text-muted">
+        <tr>
+          <th scope="col" class="py-3 pr-4 font-medium">Library</th>
+          <th scope="col" class="py-3 pr-4 font-medium">Price</th>
+          <th scope="col" class="py-3 pr-4 font-medium max-md:hidden">License</th>
+          <th scope="col" class="py-3 pr-4 font-medium">Credit</th>
+          <th scope="col" class="py-3 pr-4 font-medium max-md:hidden">Files</th>
+          <th scope="col" class="py-3 font-medium max-lg:hidden">Best for</th>
+        </tr>
+      </thead>
+      <tbody>
+        {libraries.map((library) => (
+          <tr class="border-t border-line align-middle">
+            <th scope="row" class="py-3 pr-4 font-normal">
+              <a href={`/resource/${library.slug}`} class="group flex gap-x-4 gap-y-2 max-sm:flex-col sm:items-center">
+                <LibrarySample resource={library} className="h-20 w-28 shrink-0 rounded-xl" isDecorative />
+                <span class="text-lg font-bold leading-tight tracking-tight underline-offset-4 group-hover:underline">{library.name}</span>
+              </a>
+            </th>
+            <td class="py-3 pr-4"><PriceTag priceModel={library.priceModel} /></td>
+            <td class="py-3 pr-4 max-md:hidden">{licenseLabel(library.license)}</td>
+            <td class="py-3 pr-4 sm:whitespace-nowrap">{library.attributionRequired ? 'Required' : 'Not needed'}</td>
+            <td class="py-3 pr-4 max-md:hidden">{formatList(library.formats)}</td>
+            <td class="max-w-[22rem] py-3 text-[0.9375rem] max-lg:hidden">{library.bestFor}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    {query && <p class="mt-6"><a href={`/?${query}#libraries`} class="text-link">Filter this list by style, price, or file type</a></p>}
+
+    <section class="mt-14 lg:mt-20">
+      <h2 class="display text-3xl md:text-4xl">Good to know</h2>
+      <div class="mt-6 grid gap-x-14 gap-y-8 md:grid-cols-2">
+        {questions.map((item) => (
+          <div>
+            <h3 class="text-xl font-bold tracking-tight">{item.question}</h3>
+            <p class="prose-width mt-2">{answerText(item, resources)}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="mt-14 lg:mt-20">
+      <h2 class="display text-3xl md:text-4xl">Other collections</h2>
+      <ul class="mt-6 flex flex-wrap gap-2">
+        {others.map((other) => <li><a href={`/collections/${other.slug}`} class="chip">{other.label}</a></li>)}
+      </ul>
+    </section>
+  </article>
+  <JsonLd data={{
+    '@type': 'CollectionPage',
+    name: title,
+    description,
+    url: new URL(`/collections/${slug}`, Astro.site).href,
+    dateModified: lastChecked.slice(0, 10),
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: libraries.length,
+      itemListElement: libraries.map((library, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: library.name,
+        url: new URL(`/resource/${library.slug}`, Astro.site).href,
+      })),
+    },
+  }} />
+</PageLayout>

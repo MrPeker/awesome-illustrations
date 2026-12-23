@@ -14,7 +14,10 @@ const {
   ogImage = '/og/default.png',
 } = Astro.props;
 
-const pageTitle = `${title} | Awesome Illustrations`;
+// Search results cut long titles, so the site name is added only when it fits.
+const MAX_TITLE_LENGTH = 65;
+const titleWithSite = `${title} | Awesome Illustrations`;
+const pageTitle = titleWithSite.length > MAX_TITLE_LENGTH ? title : titleWithSite;
 const canonicalUrl = new URL(Astro.url.pathname.replace(/(\/index)?\.html$/, ''), Astro.site);
 const ogImageUrl = new URL(ogImage, Astro.site);
 ---
@@ -25,6 +28,7 @@ const ogImageUrl = new URL(ogImage, Astro.site);
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="sitemap" href="/sitemap-index.xml" />
 
     <title>{pageTitle}</title>
@@ -32,6 +36,7 @@ const ogImageUrl = new URL(ogImage, Astro.site);
     <link rel="canonical" href={canonicalUrl} />
 
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Awesome Illustrations" />
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />

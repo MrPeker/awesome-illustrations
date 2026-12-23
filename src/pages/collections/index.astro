@@ -3,34 +3,33 @@ import PageIntro from '@/components/PageIntro.astro';
 import { LibrarySample } from '@/components/interactive/LibrarySample';
 import PageLayout from '@/layouts/PageLayout.astro';
 import { COLLECTIONS } from '@/lib/collections';
-import { applyFilters, paramsToFilters } from '@/lib/filters';
 import { getActiveResources } from '@/lib/resources';
 
 const SAMPLES_PER_COLLECTION = 4;
 
 const resources = await getActiveResources();
 const collections = COLLECTIONS.map((collection, index) => {
-  const libraries = applyFilters(resources, paramsToFilters(collection.query));
+  const libraries = resources.filter(collection.matches);
   // Start at a different library in each row so the rows do not show the same samples.
   const offset = (index * 3) % Math.max(libraries.length, 1);
   return {
     ...collection,
-    href: `/?${collection.query}#libraries`,
+    href: `/collections/${collection.slug}`,
     count: libraries.length,
     samples: [...libraries.slice(offset), ...libraries.slice(0, offset)].slice(0, SAMPLES_PER_COLLECTION),
   };
 });
 ---
 
-<PageLayout title="Collections" description="Illustration libraries grouped by what your project needs.">
+<PageLayout title="Illustration libraries by license, format, and style" description="Free SVG, open license, 3D, animated, Figma, and more: illustration libraries grouped by what your project needs.">
   <section class="container-page pb-20">
     <PageIntro title="Collections">Libraries grouped by what your project needs.</PageIntro>
     <ul class="border-b border-line">
-      {collections.map(({ title, description, href, count, samples }) => (
+      {collections.map(({ label, description, href, count, samples }) => (
         <li>
           <a href={href} class="group grid items-center gap-5 border-t border-line py-6 lg:grid-cols-[1fr_auto]">
             <div>
-              <h2 class="display text-2xl underline-offset-4 group-hover:underline md:text-3xl">{title}</h2>
+              <h2 class="display text-2xl underline-offset-4 group-hover:underline md:text-3xl">{label}</h2>
               <p class="mt-2">{description}</p>
               <p class="mt-1 text-muted">{count} libraries</p>
             </div>
