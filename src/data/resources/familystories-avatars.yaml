@@ -1,0 +1,55 @@
+name: FamilyStories Avatars
+url: https://github.com/vedadtaranin/familystories-avatars
+slug: familystories-avatars
+pitch: "Hand-drawn portraits that extend Open Peeps with more hairstyles, head coverings, glasses, and beards."
+summary: "FamilyStories Avatars builds round or square portraits from parts. It adds 54 hairstyles and head coverings, 29 glasses, and 19 beards to Open Peeps by Pablo Stanley, plus 11 decorative frames. You set the hair, beard, skin, and clothing colors in JavaScript, and the library returns an SVG file. The original Open Peeps art stays CC0. The added art is CC BY 4.0, so you must give credit."
+status: active
+
+priceModel: free
+license: CC-BY-4.0
+commercialUse: true
+attributionRequired: true
+
+type: generator-builder
+formats:
+  - svg
+customization: modular-composition
+styleTags:
+  - hand-drawn
+  - character-driven
+useCases:
+  - onboarding
+  - dashboard
+  - saas
+workflows:
+  - web-app
+  - developer-ready
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: true
+
+bestFor: "Apps that need a friendly avatar for people of any age when there is no photo."
+watchOut: "You need JavaScript to make the portraits. The project started in December 2026, so it has no track record yet."
+verdict: "The widest free choice of ages, hair, and head coverings in this style. Give credit and test it first."
+
+previewImage: /previews/familystories-avatars.png
+previewAlt: FamilyStories Avatars project page on GitHub
+
+sampleImage: /samples/familystories-avatars.webp
+sampleAlt: Six round portraits with different hair, glasses, head coverings, and decorative frames
+sampleFit: cover
+accent: "#ffe2bd"
+sampleCredit: "FamilyStories Avatars by Vedad Taranin and FamilyStories, CC BY 4.0, based on Open Peeps by Pablo Stanley. We changed the layout."
+
+lastVerified: 2026-12-23
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - open-peeps
+  - blush
+  - humaaans
+dateAdded: 2026-12-23

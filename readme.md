@@ -22,6 +22,7 @@ Website: [awesome-illustrations.mrpeker.com](https://awesome-illustrations.mrpek
 Completely free illustration sets for your next amazing thing
 
 - [Bird Illustrations](https://birdillustrations.com) - Sticker-style clipart for all 11,011 living bird species, free with credit. Credit required. AI-generated.
+- [FamilyStories Avatars](https://github.com/vedadtaranin/familystories-avatars) - Hand-drawn portraits that extend Open Peeps with more hairstyles, head coverings, glasses, and beards. Credit required.
 - [Flowbite Illustrations](https://flowbite.com/illustrations/) - Open-source 3D-style SVG illustrations available in both dark and light mode for web projects. Credit required.
 - [Humaaans](https://www.humaaans.com) - Mix-and-match modular illustration library of people with customizable hairstyles, clothing, and poses.
 - [Lottie](https://lottie.airbnb.tech) - Multi-platform animation library by Airbnb that renders After Effects animations natively in apps and web.
