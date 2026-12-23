@@ -15,7 +15,7 @@ const {
 } = Astro.props;
 
 const pageTitle = `${title} | Awesome Illustrations`;
-const canonicalUrl = new URL(Astro.url.pathname.replace(/\.html$/, ''), Astro.site);
+const canonicalUrl = new URL(Astro.url.pathname.replace(/(\/index)?\.html$/, ''), Astro.site);
 const ogImageUrl = new URL(ogImage, Astro.site);
 ---
 

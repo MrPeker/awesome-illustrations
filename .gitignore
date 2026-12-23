@@ -8,3 +8,4 @@ dist/
 .playwright-mcp/
 .claude/
 .wrangler/
+.cloudflare/

@@ -12,7 +12,7 @@
     "readme": "tsx scripts/readme.ts",
     "links": "tsx scripts/check-links.ts",
     "screenshots": "tsx scripts/capture-screenshots.ts",
-    "deploy": "npm run build && wrangler deploy"
+    "deploy": "cf deploy --profile personal"
   },
   "repository": "https://github.com/MrPeker/awesome-illustrations.git",
   "author": "Mehmet Ali Peker",
