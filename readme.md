@@ -39,6 +39,7 @@ Completely free illustration sets for your next amazing thing
 - [svgapp Mascot Library](https://svgapp.ai/library/) - Animal mascots in many poses, plus 245 small objects, as free MIT-licensed SVG files. AI-generated.
 - [unDraw](https://undraw.co/illustrations) - Free, constantly updated collection of beautiful SVG illustrations with on-page color customization.
 - [Visual Hub](https://visual-hub.net) - Thousands of free scenes in many painted and drawn styles, for slides, blog posts, and school or office documents. AI-generated.
+- [Wobblekin](https://wobblekin.hritikkumar.me/illustrations/) - 350+ animated SVG stickers of animals, people, food, and scenes, each in 18 drawn styles, under the MIT license. Made with AI help.
 
 ## Freemium Illustrations
 

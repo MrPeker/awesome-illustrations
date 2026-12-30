@@ -1,0 +1,58 @@
+name: Wobblekin
+url: https://wobblekin.hritikkumar.me/illustrations/
+slug: wobblekin
+pitch: "350+ animated SVG stickers of animals, people, food, and scenes, each in 18 drawn styles, under the MIT license."
+summary: "Wobblekin is a free library of more than 350 SVG drawings in 20 groups, from animals and people to wide scenes for the top of a page. Each drawing moves a little, and the motion stops for people who ask for less motion. You can redraw every picture in 18 styles, such as crayon, pixel, and stained glass, and copy it as SVG, React, Vue, or CSS. The editor also has eight live 3D styles. The author writes the drawings as code with AI help."
+status: active
+
+priceModel: free
+license: MIT
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+customization: editable-vector
+styleTags:
+  - playful
+  - character-driven
+useCases:
+  - landing-page
+  - empty-state
+  - "404"
+  - onboarding
+  - social-content
+workflows:
+  - web-app
+  - landing-page
+  - developer-ready
+
+animationSupport: true
+threeDSupport: false
+figmaSupport: false
+sourceFilesAvailable: true
+aiUse: assisted
+
+bestFor: "Friendly products that want small moving pictures in one style, with no script to install."
+watchOut: "The project started in December 2026 and changes often. The pictures are made with AI help."
+verdict: "Free animated SVG files are rare, and one drawing in 18 styles is rarer. Save a copy of the files that you use."
+
+previewImage: /previews/wobblekin.png
+previewAlt: Wobblekin illustrations page
+
+sampleImage: /samples/wobblekin.webp
+sampleAlt: Big purple monster with small animals on its head and a person with a laptop on its arm
+sampleFit: cover
+accent: "#cfe6ff"
+
+lastVerified: 2026-12-30
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - pastelki
+  - svgapp
+  - storyset
+dateAdded: 2026-12-30
