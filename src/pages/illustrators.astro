@@ -1,0 +1,58 @@
+---
+import PageIntro from '@/components/PageIntro.astro';
+import SubmitBand from '@/components/SubmitBand.astro';
+import { LibrarySample } from '@/components/interactive/LibrarySample';
+import JsonLd from '@/components/seo/JsonLd.astro';
+import PageLayout from '@/layouts/PageLayout.astro';
+import { getIllustrators } from '@/lib/illustrators';
+import { siteName } from '@/lib/labels';
+
+const illustrators = await getIllustrators();
+const description = 'Meet the people who draw the illustration libraries on this site, and see their work.';
+---
+
+<PageLayout title="The illustrators behind the libraries" description={description}>
+  <section class="container-page pb-20">
+    <PageIntro title="Illustrators">Behind many of these libraries is one person who drew it all, and often gave it away. These are some of the people to thank.</PageIntro>
+
+    <ul class="border-b border-line">
+      {illustrators.map(({ name, slug, role, url, praise, libraries }) => (
+        <li id={slug} class="grid scroll-mt-6 items-start gap-7 border-t border-line py-9 lg:grid-cols-[1fr_1.25fr] lg:gap-14 lg:py-12">
+          <div>
+            <h2 class="display text-3xl md:text-4xl">{name}</h2>
+            <p class="mt-2 text-muted">{role}</p>
+            <p class="prose-width mt-4 text-lg">{praise}</p>
+            <p class="mt-4"><a href={url} rel="noopener" class="text-link">More on {siteName(url)}</a></p>
+          </div>
+          <ul class:list={['grid gap-x-3 gap-y-5', libraries.length > 1 && 'grid-cols-2 sm:grid-cols-3']}>
+            {libraries.map(({ resource, credit }) => (
+              <li>
+                <a href={`/resource/${resource.slug}`} class="group block">
+                  <LibrarySample resource={resource} className={libraries.length > 1 ? 'aspect-square' : 'aspect-[2/1]'} isDecorative />
+                  <span class="mt-2 block font-bold tracking-tight underline-offset-4 group-hover:underline">{resource.name}</span>
+                  {credit === 'Founded by' && <span class="block text-sm text-muted">Founder</span>}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </li>
+      ))}
+    </ul>
+  </section>
+  <SubmitBand />
+  <JsonLd data={{
+    '@type': 'CollectionPage',
+    name: 'The illustrators behind the libraries',
+    description,
+    url: new URL('/illustrators', Astro.site).href,
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: illustrators.length,
+      itemListElement: illustrators.map(({ name, role, url }, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        item: { '@type': 'Person', name, description: role, url },
+      })),
+    },
+  }} />
+</PageLayout>

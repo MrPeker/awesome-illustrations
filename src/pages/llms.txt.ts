@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
-import { COLLECTIONS } from '@/lib/collections';
+import { COLLECTIONS, joinNames } from '@/lib/collections';
+import { getIllustrators } from '@/lib/illustrators';
 import { commercialUseLabel, creditLabel, formatList, licenseLabel, priceLabel } from '@/lib/labels';
 import { getActiveResources } from '@/lib/resources';
 
@@ -20,6 +21,10 @@ export const GET: APIRoute = async ({ site }) => {
     return `- [${resource.name}](${link(`/resource/${resource.slug}`)}): ${resource.pitch} ${facts.join('. ')}.`;
   });
 
+  const illustrators = (await getIllustrators()).map(
+    ({ slug, name, role, libraries }) => `- [${name}](${link(`/illustrators#${slug}`)}): ${role}. ${joinNames(libraries.map(({ resource }) => resource))}.`,
+  );
+
   return new Response(`# Awesome Illustrations
 
 > A directory that compares ${resources.length} illustration libraries by style, price, license, and file format. We read the price and the license on the site of each library.
@@ -31,6 +36,10 @@ ${collections.join('\n')}
 ## Libraries
 
 ${libraries.join('\n')}
+
+## Illustrators
+
+${illustrators.join('\n')}
 
 ## About
 

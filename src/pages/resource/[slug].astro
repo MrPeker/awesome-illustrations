@@ -8,6 +8,7 @@ import JsonLd from '@/components/seo/JsonLd.astro';
 import PageLayout from '@/layouts/PageLayout.astro';
 import { answerQuestions } from '@/lib/answers';
 import { COLLECTIONS } from '@/lib/collections';
+import { findMakers, getIllustrators } from '@/lib/illustrators';
 import {
   aiUseLabel, commercialUseLabel, creditLabel, customizationLabel, dateLabel, formatList, licenseLabel, licenseUrl, priceLabel, siteName, tagLabel, typeLabel,
 } from '@/lib/labels';
@@ -37,6 +38,7 @@ const { resource, alternatives } = Astro.props;
 const site = siteName(resource.url);
 const answers = answerQuestions(resource, alternatives);
 const collections = COLLECTIONS.filter(({ matches }) => matches(resource));
+const makers = findMakers(await getIllustrators(), resource.slug);
 
 const keyFacts = [
   { label: 'Commercial use', value: commercialUseLabel(resource) },
@@ -77,6 +79,9 @@ const tags = [
       <div>
         <h1 class="display text-[clamp(2.25rem,4vw,3.5rem)]">{resource.name}</h1>
         <p class="mt-3 text-lg">{resource.pitch}</p>
+        {makers.map(({ slug, name, credit }) => (
+          <p class="mt-2">{credit} <a href={`/illustrators#${slug}`} class="text-link">{name}</a></p>
+        ))}
         <div class="mt-5"><PriceTag priceModel={resource.priceModel} /></div>
         {resource.pricingNotes && <p class="mt-2">{resource.pricingNotes}</p>}
         <dl class="mt-5 border-b border-line">

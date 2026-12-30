@@ -99,4 +99,19 @@ const resources = defineCollection({
   }),
 });
 
-export const collections = { resources };
+const illustrators = defineCollection({
+  loader: glob({ pattern: '**/*.yaml', base: './src/data/illustrators' }),
+  schema: z.object({
+    name: z.string(),
+    slug: z.string().regex(/^[a-z0-9-]+$/),
+    role: z.string().max(60),
+    url: z.url(),
+    praise: z.string().max(240),
+    /** Slugs of the libraries that this person drew. */
+    made: z.array(z.string()).default([]),
+    /** Slugs of the libraries that this person started and that other artists also draw for. */
+    founded: z.array(z.string()).default([]),
+  }),
+});
+
+export const collections = { resources, illustrators };

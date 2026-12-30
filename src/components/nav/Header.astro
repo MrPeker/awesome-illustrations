@@ -2,6 +2,7 @@
 const navLinks = [
   { href: '/', label: 'All libraries' },
   { href: '/collections', label: 'Collections' },
+  { href: '/illustrators', label: 'Illustrators' },
   { href: '/compare', label: 'Compare' },
   { href: '/about', label: 'How we check' },
 ];
@@ -17,7 +18,7 @@ const isCurrent = (href: string) => (currentPath || '/') === href;
       <span>Awesome <br class="sm:hidden" />Illustrations</span>
     </a>
 
-    <nav aria-label="Main" class="hidden items-center gap-6 font-medium md:flex">
+    <nav aria-label="Main" class="hidden items-center gap-6 font-medium lg:flex">
       {navLinks.map(({ href, label }) => (
         <a
           href={href}
@@ -29,7 +30,7 @@ const isCurrent = (href: string) => (currentPath || '/') === href;
       ))}
     </nav>
 
-    <a href="/submit" class="btn btn-quiet max-md:hidden">Submit a library</a>
+    <a href="/submit" class="btn btn-quiet max-xl:hidden">Submit a library</a>
 
     <button id="theme-toggle" type="button" aria-label="Switch between light and dark" class="grid size-12 place-items-center rounded-xl bg-sunken hover:bg-line">
       <svg viewBox="0 0 20 20" class="size-5" aria-hidden="true">
@@ -38,10 +39,10 @@ const isCurrent = (href: string) => (currentPath || '/') === href;
       </svg>
     </button>
 
-    <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" class="btn btn-quiet md:hidden">Menu</button>
+    <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" class="btn btn-quiet lg:hidden">Menu</button>
   </div>
 
-  <nav id="mobile-menu" aria-label="Main" hidden class="container-page pb-4 md:hidden">
+  <nav id="mobile-menu" aria-label="Main" hidden class="container-page pb-4 lg:hidden">
     <ul class="border-t border-line">
       {[...navLinks, { href: '/submit', label: 'Submit a library' }].map(({ href, label }) => (
         <li class="border-b border-line">
