@@ -13,7 +13,7 @@ export interface Illustrator {
   libraries: { resource: Resource; credit: Credit }[];
 }
 
-/** Hidden libraries are left out, and so is a person with no active library. */
+/** Most libraries first, then by name. Hidden libraries are left out, and so is a person with no active library. */
 export async function getIllustrators(): Promise<Illustrator[]> {
   const active = new Map((await getActiveResources()).map((resource) => [resource.slug, resource]));
   const credited = (slugs: string[], credit: Credit) =>
@@ -28,7 +28,7 @@ export async function getIllustrators(): Promise<Illustrator[]> {
       libraries: [...credited(made, 'Made by'), ...credited(founded, 'Founded by')],
     }))
     .filter(({ libraries }) => libraries.length > 0)
-    .sort((a, b) => a.name.localeCompare(b.name));
+    .sort((a, b) => b.libraries.length - a.libraries.length || a.name.localeCompare(b.name));
 }
 
 export const findMakers = (illustrators: Illustrator[], librarySlug: string) =>
