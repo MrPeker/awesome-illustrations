@@ -1,0 +1,63 @@
+name: Avataaars
+url: https://avataaars.com
+slug: avataaars
+pitch: "Flat avatars that you build from hair, clothes, moods, and accessories, online or in Figma and Sketch."
+summary: "Avataaars by Pablo Stanley is a library of flat portraits that you build from parts. The online generator has 35 hairstyles and hats, 19 things to wear, and separate eyes, eyebrows, mouths, beards, and glasses. You choose the colors, put up to 8 people in one picture, and download an SVG or PNG file without an account. The full library is a Figma file and a Sketch file. It is free for personal and commercial use."
+status: active
+
+priceModel: free
+pricingNotes: "The generator is free. The Figma and Sketch files are on Gumroad, where you choose the price and can enter $0."
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: generator-builder
+formats:
+  - svg
+  - png
+  - figma
+  - ai-sketch-source
+customization: modular-composition
+styleTags:
+  - character-driven
+  - playful
+  - minimal
+useCases:
+  - onboarding
+  - dashboard
+  - saas
+  - startup
+  - presentation
+workflows:
+  - web-app
+  - dashboard
+  - onboarding
+  - figma-ready
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: true
+sourceFilesAvailable: true
+
+bestFor: "Apps and mockups that need many different profile pictures in one style."
+watchOut: "It draws only the head and shoulders. The style is well known, and the license is one sentence that does not mention resale."
+verdict: "The classic avatar set. The generator makes a good profile picture in a minute, with no account."
+
+previewImage: /previews/avataaars.png
+previewAlt: Avataaars home page
+
+sampleImage: /samples/avataaars.webp
+sampleAlt: Three rows of flat portraits with different hair, glasses, hats, and clothes
+sampleFit: cover
+accent: "#cbb8ff"
+
+lastVerified: 2026-12-30
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - familystories-avatars
+  - bottts
+  - open-peeps
+dateAdded: 2026-12-30

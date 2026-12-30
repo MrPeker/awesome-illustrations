@@ -56,11 +56,11 @@ export const COLLECTIONS: Collection[] = [
     questions: [
       {
         question: 'Can I resell these pictures?',
-        answer: 'Not as they are. unDraw does not let you share its pictures as a pack, and Illustration.so and Visual Hub do not let you resell the files. You can use them inside a product or a client project. Humaaans and Open Peeps have no such limit.',
+        answer: 'Not as they are. unDraw does not let you share its pictures as a pack, and Illustration.so and Visual Hub do not let you resell the files. You can use them inside a product or a client project. Humaaans, Open Peeps, and Open Doodles have no such limit.',
       },
       {
         question: 'Which license is the safest choice?',
-        answer: 'CC0. It puts the work in the public domain, so you can copy, change, and sell it without permission or credit. Humaaans and Open Peeps use CC0.',
+        answer: 'CC0. It puts the work in the public domain, so you can copy, change, and sell it without permission or credit. Humaaans, Open Peeps, and Open Doodles use CC0.',
       },
       {
         question: 'Which free libraries need a credit line?',

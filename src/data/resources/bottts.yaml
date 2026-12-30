@@ -1,0 +1,60 @@
+name: Bottts
+url: https://bottts.com
+slug: bottts
+pitch: "Colorful flat robots that you build from antennas, sensors, and accessories in Figma or Sketch."
+summary: "Bottts by Pablo Stanley is a library of flat robots that you build from parts. You mix frames, antennas, sensors, and accessories, and you can change every color. The download has a Figma library with swap menus and examples, and the original Sketch file. Most robots are only a head, so they work well as avatars. It is free for personal and commercial use."
+status: active
+
+priceModel: free
+pricingNotes: "The files are on Gumroad, where you choose the price and can enter $0."
+license: custom-commercial
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - figma
+  - ai-sketch-source
+customization: modular-composition
+styleTags:
+  - character-driven
+  - playful
+  - geometric
+useCases:
+  - ai-devtools
+  - onboarding
+  - dashboard
+  - empty-state
+  - saas
+workflows:
+  - web-app
+  - dashboard
+  - figma-ready
+
+animationSupport: false
+threeDSupport: false
+figmaSupport: true
+sourceFilesAvailable: true
+
+bestFor: "Bots, AI assistants, and developer tools that need a friendly face."
+watchOut: "There are no ready SVG or PNG files, so you need Figma or Sketch to export them. The license is one sentence that does not mention resale."
+verdict: "The quickest way to give each bot or agent its own face. Use it with Avataaars when you also need people."
+
+previewImage: /previews/bottts.png
+previewAlt: Bottts home page
+
+sampleImage: /samples/bottts.webp
+sampleAlt: Five rows of flat robot heads in different shapes and colors
+sampleFit: contain
+accent: "#9fe5ee"
+
+lastVerified: 2026-12-30
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - avataaars
+  - robotz
+  - humaaans
+dateAdded: 2026-12-30

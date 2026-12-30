@@ -21,7 +21,9 @@ Website: [awesome-illustrations.mrpeker.com](https://awesome-illustrations.mrpek
 
 Completely free illustration sets for your next amazing thing
 
+- [Avataaars](https://avataaars.com) - Flat avatars that you build from hair, clothes, moods, and accessories, online or in Figma and Sketch.
 - [Bird Illustrations](https://birdillustrations.com) - Sticker-style clipart for all 11,011 living bird species, free with credit. Credit required. AI-generated.
+- [Bottts](https://bottts.com) - Colorful flat robots that you build from antennas, sensors, and accessories in Figma or Sketch.
 - [FamilyStories Avatars](https://github.com/vedadtaranin/familystories-avatars) - Hand-drawn portraits that extend Open Peeps with more hairstyles, head coverings, glasses, and beards. Credit required.
 - [Flowbite Illustrations](https://flowbite.com/illustrations/) - Open-source 3D-style SVG illustrations available in both dark and light mode for web projects. Credit required.
 - [Humaaans](https://www.humaaans.com) - Mix-and-match modular illustration library of people with customizable hairstyles, clothing, and poses.
@@ -29,6 +31,7 @@ Completely free illustration sets for your next amazing thing
 - [Lottie](https://lottie.airbnb.tech) - Multi-platform animation library by Airbnb that renders After Effects animations natively in apps and web.
 - [ManyPixels Illustration Gallery](https://www.manypixels.co/gallery) - A huge, searchable collection of royalty-free illustrations with on-page color customization.
 - [Mockupz](https://mockupz.design) - Free 3D mockup scenes for showcasing app designs on devices with realistic materials and lighting.
+- [Open Doodles](https://www.opendoodles.com) - Loose, sketchy drawings of people who dance, read, and carry giant coffee cups, in the public domain.
 - [Open Peeps](https://www.openpeeps.com) - Hand-drawn black and white people that you build from mix-and-match parts, in the public domain.
 - [Pastelki](https://pastelki.club) - 975 calm, flat SVG pictures for children aged 2 to 6, free under the MIT license. Made with AI help.
 - [Robotz](https://www.threedee.design/products/3d-models/cartoon-robot/) - Free modular 3D cartoon robot with customizable heads, bodies, and hands for playful tech projects.

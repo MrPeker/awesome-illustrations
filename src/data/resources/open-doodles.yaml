@@ -1,0 +1,65 @@
+name: Open Doodles
+url: https://www.opendoodles.com
+slug: open-doodles
+pitch: "Loose, sketchy drawings of people who dance, read, and carry giant coffee cups, in the public domain."
+summary: "Open Doodles by Pablo Stanley is a set of 33 sketchy drawings of people in daily life. Each drawing comes as SVG and PNG, and 4 of them are also animated GIF files. The download adds 19 ready compositions, the original Sketch file, and a Figma library with color themes. The set is in the public domain under CC0: you can copy, change, and sell your work without permission or credit."
+status: active
+
+priceModel: free
+pricingNotes: "You can download single drawings on the site. The full pack is on Gumroad, where you choose the price and can enter $0."
+license: CC0
+commercialUse: true
+attributionRequired: false
+
+type: 2d-illustration
+formats:
+  - svg
+  - png
+  - gif
+  - figma
+  - ai-sketch-source
+customization: editable-vector
+styleTags:
+  - hand-drawn
+  - character-driven
+  - playful
+useCases:
+  - landing-page
+  - empty-state
+  - onboarding
+  - startup
+  - presentation
+  - social-content
+workflows:
+  - web-app
+  - landing-page
+  - figma-ready
+  - presentation
+
+animationSupport: true
+threeDSupport: false
+figmaSupport: true
+sourceFilesAvailable: true
+
+bestFor: "Pages that need energy and humor, with no license limits."
+watchOut: "The set has 33 drawings, and only 4 of them move. You cannot swap heads or poses as you can in Open Peeps."
+verdict: "The liveliest public domain set of people. Pick one, change the accent color, and publish it."
+
+previewImage: /previews/open-doodles.png
+previewAlt: Open Doodles home page
+
+sampleImage: /samples/open-doodles.webp
+sampleAlt: Sketchy drawing of a woman who sits on the floor and reads next to a plant
+sampleFit: contain
+accent: "#ffb3c1"
+
+lastVerified: 2026-12-30
+linkHealthy: true
+pricingVerified: true
+licenseVerified: true
+
+alternatives:
+  - open-peeps
+  - humaaans
+  - absurd-design
+dateAdded: 2026-12-30
